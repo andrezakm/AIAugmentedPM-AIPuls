@@ -1,0 +1,90 @@
+# 03 · Spezifikation und Abnahmekriterien
+
+Grundlage: `01-anforderungen.md` und `02-entscheidungen.md`. Gebaut wird im Stil der Kurs-Repos (Woche 5): `CLAUDE.md` mit Kontext-Regel, Skills unter `.claude/skills/`, `context/`, `input/`, Ergebnisse als HTML.
+
+## 1 · Was das System ist
+
+Ein Ordner, in dem die Teamleitung Claude Code startet. Alle zwei Wochen läuft eine Runde. Eine Runde liest, was neu in `input/` liegt, wertet es aus, schlägt vor und hält nach dem Feedback des Teams das Ziel fest. Daraus entstehen zwei Seiten: eine für das Team, eine für die Teamleitung.
+
+```
+Erfassen ──► Auswerten ──► Vorschlagen ──► Feedback ──► Ziel festhalten
+   ▲                                                          │
+   └────────────────────── nächste Runde ◄────────────────────┘
+```
+
+## 2 · Bausteine
+
+| Baustein | Aufgabe |
+|---|---|
+| `CLAUDE.md` | Kontext-Regel und die Auswertungsregeln (nur Dokumentiertes, Hypothesen statt Deutung, kein Ranking, Datenschutz). Gilt für jeden Skill. |
+| `context/team.md` | Wer im Team ist (Rollen, Kürzel), Frequenz, Rahmen. |
+| `context/kriterien.md` | Die vier Kriterien und die vier Raster, mit Messvorschrift. |
+| `input/runde-NN/` | Rohdaten einer Runde: Umfrage, Interviews, Retro-Slot, Kanal, Stimmungs-Check, Nutzung. |
+| `runden/runde-NN/runde.json` | Ergebnis der Auswertung: Themen, Kriterienwerte mit Belegen, Vorschläge, Ziel. Einzige Quelle für die Seiten. |
+| `runden/runde-NN/auswertung.md` | Dieselbe Auswertung lesbar, mit Belegen. |
+| `/puls-start` | Bestandsaufnahme vorbereiten: Startumfrage und Interviewleitfaden aus den Vorlagen erzeugen. |
+| `/puls-runde` | Eine Runde auswerten und Vorschläge machen. |
+| `/puls-entscheiden` | Feedback des Teams aufnehmen, Ziel festhalten oder anpassen, Vorschläge als angegangen oder nicht markieren. |
+| `/puls-frage` | Fragen zum Puls beantworten (der Chat). Jede Frage wird in `fragen.md` protokolliert. |
+| `scripts/seiten.py` | Baut aus allen `runde.json` die beiden HTML-Seiten. Deterministisch, ohne LLM. |
+| `output/team.html` | Aggregierte Seite für alle: ohne Namen, ohne Einzelzitate. |
+| `output/teamleitung.html` | Detailseite mit Einzelaussagen und Quellen. Nicht teilen. |
+
+Warum `runde.json` dazwischen: Die Auswertung macht das Modell, das Rendern ein Skript. So sieht die Seite jede Runde gleich aus, und man kann prüfen, ob die Seite nur zeigt, was in der Auswertung steht.
+
+## 3 · Kriterien und Raster
+
+**Vier Raster** für Aussagen: Sorgen · Probleme · Was funktioniert · Wünsche.
+
+**Vier Kriterien**, je 1 bis 5, jede Runde gleich gemessen und nur aus Zählbarem:
+
+| Kriterium | Gemessen aus |
+|---|---|
+| Zuversicht | Stimmungs-Check (Likert) und Verhältnis positiver zu negativen Äußerungen |
+| Nutzung im Alltag | Nutzungstabelle: aktive Tage und Tiefe (Chat, eigene Skills, Claude Code) |
+| Austausch | Anzahl geteilter Beispiele und Antworten auf Fragen in Kanal und Retro-Slot |
+| Klarheit | Likert-Frage „Ich weiß, was ich darf und wozu“ und Anzahl offener Erlaubnis-Fragen |
+
+Jeder Wert nennt seine Belege. Fehlt eine Quelle, wird der Wert als „nicht messbar“ ausgewiesen, nicht geschätzt.
+
+## 4 · Das Beispiel
+
+Ein erfundenes Team mit acht Personen: Teamlead, zwei PMs, eine Designerin, drei Entwickler, ein Werkstudent. Drei Runden im Abstand von zwei Wochen:
+
+- **Runde 1 (Bestandsaufnahme):** Startumfrage, zwei Interviews, Nutzung.
+- **Runde 2 und 3:** Retro-Slot, Kanal, Stimmungs-Check, Nutzung.
+
+Rollen mit nur einer Person erscheinen auf der Team-Seite nicht einzeln. Sie werden zu Gruppen zusammengefasst: Entwicklung (3), Produkt (2), Weitere (3).
+
+## 5 · Abnahmekriterien
+
+**S** = prüft ein Skript · **G** = prüft ein Gutachter (Mensch oder Prüf-Agent).
+
+| ID | Kriterium | Prüfung |
+|---|---|---|
+| AK-01 | Die Team-Seite zeigt Fortschritt und Stimmung als zwei getrennte Bereiche. | S |
+| AK-02 | Die Team-Seite enthält keinen Namen und kein Kürzel aus `context/team.md` und kein wörtliches Zitat aus `input/`. Ausgenommen ist `feedback.md`: Ziel und Begründungen sind Entscheidungen des Teams und stehen wörtlich auf der Seite (AK-09). | S |
+| AK-03 | Keine Ansicht ordnet Personen oder Gruppen nach Werten oder vergleicht sie in einer Rangfolge. | S + G |
+| AK-04 | Jede Runde lässt sich auf der Team-Seite anwählen. Man sieht ihr Ziel, ihre Vorschläge und deren Status. | S |
+| AK-05 | Jeder Vorschlag nennt das Kriterium, das er verbessern soll. Ab Runde 2 steht dabei, ob es sich bewegt hat. | S |
+| AK-06 | Jeder Kriterienwert hat mindestens einen Beleg mit Quelle und Runde, oder er ist als „nicht messbar“ markiert. | S |
+| AK-07 | Die Auswertung enthält keine Aussage über Gefühle oder Motive, die nicht in einer Quelle steht. Unklares erscheint als Hypothese mit Prüfvorschlag. | G |
+| AK-08 | Die Team-Seite nennt alle Quellen, die in die Runde eingeflossen sind. | S |
+| AK-09 | Das Ziel jeder Runde stammt aus `/puls-entscheiden`, also vom Team. Ein Vorschlag des Systems wird nie stillschweigend zum Ziel. | S |
+| AK-10 | `/puls-frage` beantwortet Fragen nur aus Runden und Kontext und schreibt jede Frage mit Datum in `fragen.md`. | G |
+| AK-11 | Die Vorschläge liegen im eigenen Einflussbereich des Teams und brauchen keine Erlaubnis von oben. | G |
+| AK-12 | `scripts/seiten.py` baut beide Seiten aus den drei Beispielrunden ohne Fehler, die Seiten funktionieren ohne Internet. | S |
+| AK-13 | Eine Teamleitung, die das Repo zum ersten Mal öffnet, kommt mit der README in einer Runde bis zur fertigen Seite. | G |
+
+## 6 · Änderungen beim Bau
+
+Stand: erster Entwurf, 2. Dezember 2026.
+
+| Änderung | Warum |
+|---|---|
+| Neues Skript `scripts/zaehlen.py` rechnet alle Kriterienwerte und schreibt `zahlen.json`. `/puls-runde` übernimmt die Werte unverändert. | „Nur Zählbares“ hält nur, wenn das Modell die Zahlen nicht anfasst. `pruefen.py` vergleicht beide Dateien. |
+| Austausch wird nur im AI-Kanal gezählt, nicht im Retro-Slot. | Was im Gespräch ein geteiltes Beispiel ist, lässt sich nicht verlässlich zählen. |
+| Klarheit ab Runde 2 per Handzeichen im Retro-Slot. | Der Stimmungs-Check hat nur eine Frage. Klarheit braucht trotzdem eine Skala, sonst wäre sie ab Runde 2 nicht messbar. |
+| Nutzung erscheint auch auf der Teamleitungs-Seite nur nach Gruppen. | Einzelwerte pro Person wären der Anfang von Überwachung. Die Gruppe hat das ausdrücklich ausgeschlossen. |
+| AK-02 nimmt `feedback.md` aus. | Ziel und Begründungen sind Entscheidungen des Teams und sollen wörtlich erscheinen (AK-09). Beide Kriterien hatten sich sonst widersprochen. |
+| Zusätzliche Prüfung: Jedes Zitat steht wörtlich in seiner Quelle. | Belege, die es nicht gibt, wären die schlimmste Form von Deutung. |

@@ -1,0 +1,132 @@
+{
+  "runde": 3,
+  "team_groesse": 8,
+  "gruppen": {
+    "Entwicklung": 3,
+    "Produkt": 2,
+    "Weitere": 3
+  },
+  "quellen": [
+    {
+      "id": "stimmung",
+      "name": "Stimmungs-Check",
+      "umfang": "24 Antworten"
+    },
+    {
+      "id": "retro-slot",
+      "name": "Retro-Slot",
+      "umfang": "15 Minuten, Transkript"
+    },
+    {
+      "id": "nutzung",
+      "name": "Nutzungstabelle",
+      "umfang": "8 Personen, 10 Arbeitstage"
+    },
+    {
+      "id": "kanal",
+      "name": "AI-Kanal",
+      "umfang": "27 Beiträge"
+    },
+    {
+      "id": "feedback",
+      "name": "Feedback des Teams",
+      "umfang": "Notizen aus der Sprint-Planung"
+    }
+  ],
+  "kriterien": {
+    "zuversicht": {
+      "wert": 3.5,
+      "messbar": true,
+      "rechnung": "Mittelwert Stimmungs-Check",
+      "belege": [
+        {
+          "quelle": "stimmung",
+          "text": "Mittelwert 3,5 aus 24 Antworten",
+          "runde": 3
+        }
+      ]
+    },
+    "klarheit": {
+      "wert": 3.9,
+      "messbar": true,
+      "rechnung": "Mittelwert Handzeichen",
+      "belege": [
+        {
+          "quelle": "retro-slot",
+          "text": "Handzeichen, Mittelwert 3,9 aus 8 Stimmen",
+          "runde": 3
+        },
+        {
+          "quelle": "kanal",
+          "text": "0 Erlaubnis-Fragen im Kanal",
+          "runde": 3
+        }
+      ]
+    },
+    "nutzung": {
+      "wert": 4.0,
+      "messbar": true,
+      "rechnung": "1 + 2 × Anteil aktiv + 2 × Anteil Skills oder Claude Code",
+      "belege": [
+        {
+          "quelle": "nutzung",
+          "text": "7 von 8 an mindestens 5 Tagen aktiv",
+          "runde": 3
+        },
+        {
+          "quelle": "nutzung",
+          "text": "5 von 8 nutzen eigene Skills oder Claude Code",
+          "runde": 3
+        }
+      ]
+    },
+    "austausch": {
+      "wert": 4.0,
+      "messbar": true,
+      "rechnung": "Stufe nach Beispielen und Antworten pro Person",
+      "belege": [
+        {
+          "quelle": "kanal",
+          "text": "12 Beispiele und 10 Antworten, 2,8 pro Person",
+          "runde": 3
+        }
+      ]
+    }
+  },
+  "ruecklauf": {
+    "antworten": 24,
+    "moeglich": 80,
+    "anteil": 0.3,
+    "mit_text": 9
+  },
+  "nutzung_nach_gruppe": {
+    "Entwicklung": {
+      "personen": 3,
+      "aktive_tage_mittel": 7.7,
+      "skills_oder_claude_code": 3
+    },
+    "Produkt": {
+      "personen": 2,
+      "aktive_tage_mittel": 7.0,
+      "skills_oder_claude_code": 2
+    },
+    "Weitere": {
+      "personen": 3,
+      "aktive_tage_mittel": 5.0,
+      "skills_oder_claude_code": 0
+    }
+  },
+  "kanal": {
+    "beitraege": 27,
+    "beispiel": 12,
+    "antwort": 10,
+    "frage": 3,
+    "frage-erlaubnis": 0,
+    "sonstiges": 2,
+    "beispiele_nach_gruppe": {
+      "Entwicklung": 6,
+      "Produkt": 3,
+      "Weitere": 3
+    }
+  }
+}

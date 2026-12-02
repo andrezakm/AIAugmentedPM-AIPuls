@@ -1,0 +1,102 @@
+{
+  "runde": 1,
+  "team_groesse": 8,
+  "gruppen": {
+    "Entwicklung": 3,
+    "Produkt": 2,
+    "Weitere": 3
+  },
+  "quellen": [
+    {
+      "id": "startumfrage",
+      "name": "Startumfrage",
+      "umfang": "8 von 8 Antworten"
+    },
+    {
+      "id": "interview-01",
+      "name": "Interview 1",
+      "umfang": "1 Gespräch"
+    },
+    {
+      "id": "interview-02",
+      "name": "Interview 2",
+      "umfang": "1 Gespräch"
+    },
+    {
+      "id": "nutzung",
+      "name": "Nutzungstabelle",
+      "umfang": "8 Personen, 10 Arbeitstage"
+    },
+    {
+      "id": "feedback",
+      "name": "Feedback des Teams",
+      "umfang": "Notizen aus der Sprint-Planung"
+    }
+  ],
+  "kriterien": {
+    "zuversicht": {
+      "wert": 2.6,
+      "messbar": true,
+      "rechnung": "Mittelwert Startumfrage F1",
+      "belege": [
+        {
+          "quelle": "startumfrage",
+          "text": "Frage 1, Mittelwert 2,6 aus 8 Antworten",
+          "runde": 1
+        }
+      ]
+    },
+    "klarheit": {
+      "wert": 2.1,
+      "messbar": true,
+      "rechnung": "Mittelwert Startumfrage F2",
+      "belege": [
+        {
+          "quelle": "startumfrage",
+          "text": "Frage 2, Mittelwert 2,1 aus 8 Antworten",
+          "runde": 1
+        }
+      ]
+    },
+    "nutzung": {
+      "wert": 2.3,
+      "messbar": true,
+      "rechnung": "1 + 2 × Anteil aktiv + 2 × Anteil Skills oder Claude Code",
+      "belege": [
+        {
+          "quelle": "nutzung",
+          "text": "3 von 8 an mindestens 5 Tagen aktiv",
+          "runde": 1
+        },
+        {
+          "quelle": "nutzung",
+          "text": "2 von 8 nutzen eigene Skills oder Claude Code",
+          "runde": 1
+        }
+      ]
+    },
+    "austausch": {
+      "wert": null,
+      "messbar": false,
+      "grund": "Kein AI-Kanal in dieser Runde",
+      "belege": []
+    }
+  },
+  "nutzung_nach_gruppe": {
+    "Entwicklung": {
+      "personen": 3,
+      "aktive_tage_mittel": 5.0,
+      "skills_oder_claude_code": 2
+    },
+    "Produkt": {
+      "personen": 2,
+      "aktive_tage_mittel": 4.5,
+      "skills_oder_claude_code": 0
+    },
+    "Weitere": {
+      "personen": 3,
+      "aktive_tage_mittel": 2.7,
+      "skills_oder_claude_code": 0
+    }
+  }
+}

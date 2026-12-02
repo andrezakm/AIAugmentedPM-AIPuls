@@ -1,0 +1,612 @@
+{
+  "runde": 1,
+  "zeitraum": {
+    "von": "2026-08-24",
+    "bis": "2026-09-04"
+  },
+  "art": "Bestandsaufnahme",
+  "quellen": [
+    {
+      "id": "startumfrage",
+      "name": "Startumfrage",
+      "umfang": "8 von 8 Antworten"
+    },
+    {
+      "id": "interview-01",
+      "name": "Interview 1",
+      "umfang": "1 Gespräch"
+    },
+    {
+      "id": "interview-02",
+      "name": "Interview 2",
+      "umfang": "1 Gespräch"
+    },
+    {
+      "id": "nutzung",
+      "name": "Nutzungstabelle",
+      "umfang": "8 Personen, 10 Arbeitstage"
+    },
+    {
+      "id": "feedback",
+      "name": "Feedback des Teams",
+      "umfang": "Notizen aus der Sprint-Planung"
+    }
+  ],
+  "kriterien": {
+    "zuversicht": {
+      "wert": 2.6,
+      "messbar": true,
+      "rechnung": "Mittelwert Startumfrage F1",
+      "belege": [
+        {
+          "quelle": "startumfrage",
+          "text": "Frage 1, Mittelwert 2,6 aus 8 Antworten",
+          "runde": 1
+        }
+      ],
+      "veraenderung": null
+    },
+    "klarheit": {
+      "wert": 2.1,
+      "messbar": true,
+      "rechnung": "Mittelwert Startumfrage F2",
+      "belege": [
+        {
+          "quelle": "startumfrage",
+          "text": "Frage 2, Mittelwert 2,1 aus 8 Antworten",
+          "runde": 1
+        }
+      ],
+      "veraenderung": null
+    },
+    "nutzung": {
+      "wert": 2.3,
+      "messbar": true,
+      "rechnung": "1 + 2 × Anteil aktiv + 2 × Anteil Skills oder Claude Code",
+      "belege": [
+        {
+          "quelle": "nutzung",
+          "text": "3 von 8 an mindestens 5 Tagen aktiv",
+          "runde": 1
+        },
+        {
+          "quelle": "nutzung",
+          "text": "2 von 8 nutzen eigene Skills oder Claude Code",
+          "runde": 1
+        }
+      ],
+      "veraenderung": null
+    },
+    "austausch": {
+      "wert": null,
+      "messbar": false,
+      "grund": "Kein AI-Kanal in dieser Runde",
+      "belege": [],
+      "veraenderung": null
+    }
+  },
+  "ruecklauf": null,
+  "nutzung_nach_gruppe": {
+    "Entwicklung": {
+      "personen": 3,
+      "aktive_tage_mittel": 5.0,
+      "skills_oder_claude_code": 2
+    },
+    "Produkt": {
+      "personen": 2,
+      "aktive_tage_mittel": 4.5,
+      "skills_oder_claude_code": 0
+    },
+    "Weitere": {
+      "personen": 3,
+      "aktive_tage_mittel": 2.7,
+      "skills_oder_claude_code": 0
+    }
+  },
+  "kanal": null,
+  "stimmung": {
+    "texte": {
+      "positiv": 1,
+      "negativ": 4,
+      "neutral": 3
+    },
+    "hinweis": "Der Mittelwert von 2,6 und die überwiegend kritischen Freitexte zu Frage 1 passen zusammen."
+  },
+  "raster": {
+    "sorgen": [
+      {
+        "id": "S1-1",
+        "thema": "AI erzeugt falsche oder erfundene Inhalte, die niemand bemerkt",
+        "nennungen": 4,
+        "gruppen": {
+          "Entwicklung": 2,
+          "Produkt": 2
+        },
+        "belege": [
+          {
+            "quelle": "startumfrage",
+            "person": "PM1",
+            "zitat": "bei Analysen traue ich dem Ergebnis noch nicht",
+            "runde": 1
+          },
+          {
+            "quelle": "startumfrage",
+            "person": "DEV1",
+            "zitat": "Sorgen macht mir, dass niemand prüft, was die AI an Code erzeugt.",
+            "runde": 1
+          },
+          {
+            "quelle": "startumfrage",
+            "person": "DEV2",
+            "zitat": "manchmal baut es Dinge, die es nicht gibt",
+            "runde": 1
+          },
+          {
+            "quelle": "interview-01",
+            "person": "PM2",
+            "zitat": "standen da zwei Themen drin, die es in den Tickets gar nicht gab",
+            "runde": 1
+          }
+        ]
+      },
+      {
+        "id": "S1-2",
+        "thema": "Die eigene Arbeit könnte durch AI an Wert verlieren",
+        "nennungen": 2,
+        "gruppen": {
+          "Weitere": 2
+        },
+        "belege": [
+          {
+            "quelle": "startumfrage",
+            "person": "DS",
+            "zitat": "Ich habe Sorge, dass Design-Arbeit dadurch weniger wert wird.",
+            "runde": 1
+          },
+          {
+            "quelle": "interview-02",
+            "person": "DS",
+            "zitat": "die Erwartung ist, dass Design einfach weniger Zeit braucht",
+            "runde": 1
+          }
+        ]
+      },
+      {
+        "id": "S1-3",
+        "thema": "Angst, beim Ausprobieren etwas falsch zu machen",
+        "nennungen": 2,
+        "gruppen": {
+          "Produkt": 1,
+          "Weitere": 1
+        },
+        "belege": [
+          {
+            "quelle": "startumfrage",
+            "person": "WS",
+            "zitat": "Ich will nichts falsch machen.",
+            "runde": 1
+          },
+          {
+            "quelle": "interview-01",
+            "person": "PM2",
+            "zitat": "Dass es okay sein sollte, wenn etwas nicht klappt.",
+            "runde": 1
+          }
+        ]
+      }
+    ],
+    "probleme": [
+      {
+        "id": "P1-1",
+        "thema": "Unklar, was mit Kunden-, Nutzer- und Produktionsdaten erlaubt ist",
+        "nennungen": 8,
+        "gruppen": {
+          "Entwicklung": 2,
+          "Produkt": 2,
+          "Weitere": 4
+        },
+        "belege": [
+          {
+            "quelle": "startumfrage",
+            "person": "TL",
+            "zitat": "Bei Kundendaten bin ich mir nicht sicher, was die Firmenvorgabe genau meint.",
+            "runde": 1
+          },
+          {
+            "quelle": "startumfrage",
+            "person": "PM1",
+            "zitat": "Ich weiß nicht, ob ich Interviewtranskripte hochladen darf.",
+            "runde": 1
+          },
+          {
+            "quelle": "startumfrage",
+            "person": "DS",
+            "zitat": "Ich habe keine Ahnung, was für Design erlaubt ist, etwa bei Nutzerfotos.",
+            "runde": 1
+          },
+          {
+            "quelle": "startumfrage",
+            "person": "DEV1",
+            "zitat": "Für Code klar, für Logs mit Kundendaten nicht.",
+            "runde": 1
+          },
+          {
+            "quelle": "startumfrage",
+            "person": "DEV2",
+            "zitat": "Ich weiß nicht, ob ich Produktionsdaten zum Debuggen nutzen darf.",
+            "runde": 1
+          },
+          {
+            "quelle": "startumfrage",
+            "person": "WS",
+            "zitat": "Ich weiß nicht, ob ich als Werkstudent die gleichen Werkzeuge nutzen darf.",
+            "runde": 1
+          },
+          {
+            "quelle": "interview-01",
+            "person": "PM2",
+            "zitat": "Ich weiß nicht, ob ich die Transkripte hochladen darf.",
+            "runde": 1
+          },
+          {
+            "quelle": "interview-02",
+            "person": "DS",
+            "zitat": "Bei allem mit Nutzerfotos aus der Forschung.",
+            "runde": 1
+          }
+        ]
+      },
+      {
+        "id": "P1-2",
+        "thema": "Ergebnisse sind generisch und brauchen viel Nacharbeit",
+        "nennungen": 3,
+        "gruppen": {
+          "Produkt": 2,
+          "Weitere": 1
+        },
+        "belege": [
+          {
+            "quelle": "startumfrage",
+            "person": "PM2",
+            "zitat": "Die Ergebnisse sind oft generisch. Ich verliere Zeit beim Nacharbeiten.",
+            "runde": 1
+          },
+          {
+            "quelle": "interview-01",
+            "person": "PM2",
+            "zitat": "Das hat länger gedauert, als wenn ich gleich selbst angefangen hätte.",
+            "runde": 1
+          },
+          {
+            "quelle": "interview-02",
+            "person": "DS",
+            "zitat": "Das sah alles gleich aus und hatte mit unserem Design-System nichts zu tun.",
+            "runde": 1
+          }
+        ]
+      },
+      {
+        "id": "P1-3",
+        "thema": "Unklar, wofür AI im Team genutzt werden soll",
+        "nennungen": 2,
+        "gruppen": {
+          "Entwicklung": 1,
+          "Produkt": 1
+        },
+        "belege": [
+          {
+            "quelle": "startumfrage",
+            "person": "PM2",
+            "zitat": "Unklar, wofür ich es überhaupt nutzen soll, außer für Texte.",
+            "runde": 1
+          },
+          {
+            "quelle": "startumfrage",
+            "person": "DEV3",
+            "zitat": "Nicht klar, ob das Team will, dass wir es nutzen.",
+            "runde": 1
+          }
+        ]
+      },
+      {
+        "id": "P1-4",
+        "thema": "Es gibt keine feste Stelle, an der man Fragen stellen kann",
+        "nennungen": 2,
+        "gruppen": {
+          "Produkt": 1,
+          "Weitere": 1
+        },
+        "belege": [
+          {
+            "quelle": "interview-01",
+            "person": "PM2",
+            "zitat": "Aber ich will ihm nicht ständig die Zeit stehlen.",
+            "runde": 1
+          },
+          {
+            "quelle": "interview-02",
+            "person": "DS",
+            "zitat": "Niemanden eigentlich. Ich suche im Internet.",
+            "runde": 1
+          }
+        ]
+      }
+    ],
+    "funktioniert": [
+      {
+        "id": "F1-1",
+        "thema": "Tests schreiben und Code verstehen",
+        "nennungen": 3,
+        "gruppen": {
+          "Entwicklung": 2,
+          "Weitere": 1
+        },
+        "belege": [
+          {
+            "quelle": "startumfrage",
+            "person": "DEV1",
+            "zitat": "Tests schreiben, Refactoring, Code verstehen.",
+            "runde": 1
+          },
+          {
+            "quelle": "startumfrage",
+            "person": "DEV2",
+            "zitat": "Tests und Doku.",
+            "runde": 1
+          },
+          {
+            "quelle": "startumfrage",
+            "person": "WS",
+            "zitat": "Für Recherche und um Code zu verstehen.",
+            "runde": 1
+          }
+        ]
+      },
+      {
+        "id": "F1-2",
+        "thema": "Texte und erste Entwürfe",
+        "nennungen": 3,
+        "gruppen": {
+          "Produkt": 2,
+          "Weitere": 1
+        },
+        "belege": [
+          {
+            "quelle": "startumfrage",
+            "person": "PM2",
+            "zitat": "Ab und zu für E-Mails.",
+            "runde": 1
+          },
+          {
+            "quelle": "interview-01",
+            "person": "PM2",
+            "zitat": "Einmal für eine E-Mail an einen Stakeholder",
+            "runde": 1
+          },
+          {
+            "quelle": "interview-02",
+            "person": "DS",
+            "zitat": "Das ging gut.",
+            "runde": 1
+          }
+        ]
+      },
+      {
+        "id": "F1-3",
+        "thema": "Zusammenfassungen von Gesprächen und Threads",
+        "nennungen": 2,
+        "gruppen": {
+          "Produkt": 1,
+          "Weitere": 1
+        },
+        "belege": [
+          {
+            "quelle": "startumfrage",
+            "person": "TL",
+            "zitat": "Zusammenfassungen von langen Threads und Vorbereitung für Termine.",
+            "runde": 1
+          },
+          {
+            "quelle": "startumfrage",
+            "person": "PM1",
+            "zitat": "Interviews zusammenfassen, erste Entwürfe für Tickets.",
+            "runde": 1
+          }
+        ]
+      }
+    ],
+    "wuensche": [
+      {
+        "id": "W1-1",
+        "thema": "Sehen, was andere im Team ausprobieren, mit Beispielen aus dem Alltag",
+        "nennungen": 5,
+        "gruppen": {
+          "Entwicklung": 1,
+          "Produkt": 2,
+          "Weitere": 2
+        },
+        "belege": [
+          {
+            "quelle": "startumfrage",
+            "person": "TL",
+            "zitat": "Dass wir voneinander sehen, wer was ausprobiert.",
+            "runde": 1
+          },
+          {
+            "quelle": "startumfrage",
+            "person": "PM2",
+            "zitat": "Beispiele von Kolleginnen und Kollegen, die wirklich im Alltag funktionieren.",
+            "runde": 1
+          },
+          {
+            "quelle": "startumfrage",
+            "person": "DEV2",
+            "zitat": "Dass wir mehr darüber reden, was funktioniert und was nicht.",
+            "runde": 1
+          },
+          {
+            "quelle": "interview-01",
+            "person": "PM2",
+            "zitat": "Ich bräuchte Beispiele, die wirklich in unserem Alltag funktionieren.",
+            "runde": 1
+          },
+          {
+            "quelle": "interview-02",
+            "person": "DS",
+            "zitat": "es wäre gut zu sehen, wie andere Designer das machen",
+            "runde": 1
+          }
+        ]
+      },
+      {
+        "id": "W1-2",
+        "thema": "Eine klare Regel, welche Daten in welches Werkzeug dürfen",
+        "nennungen": 2,
+        "gruppen": {
+          "Produkt": 2
+        },
+        "belege": [
+          {
+            "quelle": "startumfrage",
+            "person": "PM1",
+            "zitat": "Eine klare Regel, welche Daten in welches Werkzeug dürfen.",
+            "runde": 1
+          },
+          {
+            "quelle": "interview-01",
+            "person": "PM2",
+            "zitat": "eine klare Aussage, was mit Kundendaten geht",
+            "runde": 1
+          }
+        ]
+      },
+      {
+        "id": "W1-3",
+        "thema": "Jemand zeigt einen Ablauf, der für die eigene Arbeit funktioniert",
+        "nennungen": 2,
+        "gruppen": {
+          "Entwicklung": 1,
+          "Weitere": 1
+        },
+        "belege": [
+          {
+            "quelle": "startumfrage",
+            "person": "DEV3",
+            "zitat": "Jemand zeigt mir einen Ablauf, der für unsere Codebasis funktioniert.",
+            "runde": 1
+          },
+          {
+            "quelle": "startumfrage",
+            "person": "WS",
+            "zitat": "Wissen, wen ich fragen kann.",
+            "runde": 1
+          }
+        ]
+      },
+      {
+        "id": "W1-4",
+        "thema": "Zeit zum Ausprobieren ohne Ergebnisdruck",
+        "nennungen": 2,
+        "gruppen": {
+          "Weitere": 2
+        },
+        "belege": [
+          {
+            "quelle": "startumfrage",
+            "person": "DS",
+            "zitat": "Zeit, um in Ruhe auszuprobieren, ohne dass es gleich ein Ergebnis braucht.",
+            "runde": 1
+          },
+          {
+            "quelle": "interview-02",
+            "person": "DS",
+            "zitat": "Ich bräuchte Zeit, um es auszuprobieren",
+            "runde": 1
+          }
+        ]
+      },
+      {
+        "id": "W1-5",
+        "thema": "Eine gemeinsame Art, AI-Code zu prüfen",
+        "nennungen": 1,
+        "gruppen": {
+          "Entwicklung": 1
+        },
+        "belege": [
+          {
+            "quelle": "startumfrage",
+            "person": "DEV1",
+            "zitat": "Eine gemeinsame Art, AI-Code zu reviewen.",
+            "runde": 1
+          }
+        ]
+      }
+    ]
+  },
+  "geloest": [],
+  "hypothesen": [
+    {
+      "id": "H1-1",
+      "beobachtung": "Die Sorge, dass falsche Inhalte unbemerkt bleiben, kommt auch von denen, die AI an vielen Tagen nutzen (Startumfrage, Frage 1 und 3).",
+      "hypothese": "Wer AI viel nutzt, sieht die Qualitätsrisiken am deutlichsten, weil es noch keine gemeinsame Art gibt, Ergebnisse zu prüfen.",
+      "pruefung": "Im ersten Retro-Slot fragen, wie Ergebnisse von AI heute geprüft werden."
+    },
+    {
+      "id": "H1-2",
+      "beobachtung": "Fünf Nennungen wünschen sich, voneinander zu sehen, was funktioniert. Austausch ist in dieser Runde nicht messbar, weil es keinen AI-Kanal gibt.",
+      "hypothese": "Im Team wird schon mehr ausprobiert, als sichtbar ist.",
+      "pruefung": "Einen AI-Kanal eröffnen und in Runde 2 zählen, wie viele Beispiele geteilt werden."
+    },
+    {
+      "id": "H1-3",
+      "beobachtung": "Die Gruppe Weitere ist im Mittel an 2,7 von 10 Tagen aktiv, niemand dort nutzt Skills oder Claude Code. Im Interview fällt der Satz, AI sei kein reines Entwicklerthema.",
+      "hypothese": "Die bekannten Beispiele passen kaum zur Arbeit außerhalb der Entwicklung.",
+      "pruefung": "Im AI-Kanal beobachten, aus welchen Gruppen Beispiele kommen."
+    }
+  ],
+  "rueckblick": [],
+  "vorschlaege": [
+    {
+      "id": "V1-1",
+      "titel": "Einen offenen AI-Kanal eröffnen",
+      "beschreibung": "Ein Kanal nur für AI im Team. Beispiele, Fragen, auch was nicht geklappt hat. Kein Zwang zu posten.",
+      "kriterium": "austausch",
+      "annahme": "Wenn Beispiele sichtbar sind, gibt es einen Ort für Fragen, und Austausch wird überhaupt erst messbar.",
+      "einflussbereich": "Einen Kanal kann jede Person im Team anlegen.",
+      "entscheidung": "angenommen",
+      "begruendung_team": "Alle dafür, kein Zwang zu posten."
+    },
+    {
+      "id": "V1-2",
+      "titel": "Eine Teamregel zu Daten auf einer Seite",
+      "beschreibung": "Zwei Personen übersetzen die bestehende Firmenvorgabe in eine Seite für das Team: welche Daten in welches Werkzeug dürfen. Was die Vorgabe offenlässt, sammeln sie als Fragen an die zuständige Stelle.",
+      "kriterium": "klarheit",
+      "annahme": "Die Unsicherheit über Daten ist das häufigste Problem. Eine Seite beantwortet den größten Teil davon.",
+      "einflussbereich": "Das Team ändert die Vorgabe nicht, es übersetzt sie für sich. Offene Fragen gehen an die zuständige Stelle.",
+      "entscheidung": "angenommen",
+      "begruendung_team": "Zwei Personen schreiben bis zur nächsten Retro einen Entwurf, offene Fragen werden gesammelt."
+    },
+    {
+      "id": "V1-3",
+      "titel": "Eine Pairing-Stunde pro Woche",
+      "beschreibung": "Wer AI schon im Alltag nutzt, zeigt einer anderen Person eine Stunde lang den eigenen Ablauf.",
+      "kriterium": "nutzung",
+      "annahme": "Wer einen funktionierenden Ablauf gesehen hat, nutzt AI an mehr Tagen.",
+      "einflussbereich": "Das Team verteilt seine Zeit selbst.",
+      "entscheidung": "zurückgestellt",
+      "begruendung_team": "Gute Idee, aber zu viel auf einmal."
+    }
+  ],
+  "zielvorschlag": {
+    "text": "In vier Wochen weiß jede Person, was sie mit AI darf, und hat ein eigenes Beispiel geteilt.",
+    "begruendung": "Unklarheit über Daten ist das häufigste Problem, der Wunsch nach sichtbaren Beispielen der häufigste Wunsch."
+  },
+  "ziel": {
+    "text": "Bis Anfang Oktober weiß jede und jeder im Team, was mit welchen Daten erlaubt ist. Und wir sehen voneinander, wer was ausprobiert.",
+    "entschieden_am": "2026-09-07",
+    "quelle": "/puls-entscheiden",
+    "beleg": "input/runde-01/feedback.md",
+    "aus_zielvorschlag": "angepasst",
+    "vorziel": "erstes Ziel"
+  }
+}

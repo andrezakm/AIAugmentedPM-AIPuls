@@ -1,0 +1,641 @@
+{
+  "runde": 2,
+  "zeitraum": {
+    "von": "2026-09-07",
+    "bis": "2026-09-18"
+  },
+  "art": "Regelrunde",
+  "quellen": [
+    {
+      "id": "stimmung",
+      "name": "Stimmungs-Check",
+      "umfang": "31 Antworten"
+    },
+    {
+      "id": "retro-slot",
+      "name": "Retro-Slot",
+      "umfang": "15 Minuten, Transkript"
+    },
+    {
+      "id": "nutzung",
+      "name": "Nutzungstabelle",
+      "umfang": "8 Personen, 10 Arbeitstage"
+    },
+    {
+      "id": "kanal",
+      "name": "AI-Kanal",
+      "umfang": "22 Beiträge"
+    },
+    {
+      "id": "feedback",
+      "name": "Feedback des Teams",
+      "umfang": "Notizen aus der Sprint-Planung"
+    }
+  ],
+  "kriterien": {
+    "zuversicht": {
+      "wert": 3.0,
+      "messbar": true,
+      "rechnung": "Mittelwert Stimmungs-Check",
+      "belege": [
+        {
+          "quelle": "stimmung",
+          "text": "Mittelwert 3,0 aus 31 Antworten",
+          "runde": 2
+        }
+      ],
+      "veraenderung": {
+        "vorher": 2.6,
+        "nachher": 3.0,
+        "richtung": "steigt"
+      }
+    },
+    "klarheit": {
+      "wert": 3.3,
+      "messbar": true,
+      "rechnung": "Mittelwert Handzeichen",
+      "belege": [
+        {
+          "quelle": "retro-slot",
+          "text": "Handzeichen, Mittelwert 3,3 aus 8 Stimmen",
+          "runde": 2
+        },
+        {
+          "quelle": "kanal",
+          "text": "3 Erlaubnis-Fragen im Kanal",
+          "runde": 2
+        }
+      ],
+      "veraenderung": {
+        "vorher": 2.1,
+        "nachher": 3.3,
+        "richtung": "steigt"
+      }
+    },
+    "nutzung": {
+      "wert": 2.8,
+      "messbar": true,
+      "rechnung": "1 + 2 × Anteil aktiv + 2 × Anteil Skills oder Claude Code",
+      "belege": [
+        {
+          "quelle": "nutzung",
+          "text": "4 von 8 an mindestens 5 Tagen aktiv",
+          "runde": 2
+        },
+        {
+          "quelle": "nutzung",
+          "text": "3 von 8 nutzen eigene Skills oder Claude Code",
+          "runde": 2
+        }
+      ],
+      "veraenderung": {
+        "vorher": 2.3,
+        "nachher": 2.8,
+        "richtung": "steigt"
+      }
+    },
+    "austausch": {
+      "wert": 3.0,
+      "messbar": true,
+      "rechnung": "Stufe nach Beispielen und Antworten pro Person",
+      "belege": [
+        {
+          "quelle": "kanal",
+          "text": "9 Beispiele und 7 Antworten, 2,0 pro Person",
+          "runde": 2
+        }
+      ],
+      "veraenderung": {
+        "vorher": null,
+        "nachher": 3.0,
+        "richtung": "erstmals gemessen"
+      }
+    }
+  },
+  "ruecklauf": {
+    "antworten": 31,
+    "moeglich": 80,
+    "anteil": 0.39,
+    "mit_text": 12
+  },
+  "nutzung_nach_gruppe": {
+    "Entwicklung": {
+      "personen": 3,
+      "aktive_tage_mittel": 6.7,
+      "skills_oder_claude_code": 2
+    },
+    "Produkt": {
+      "personen": 2,
+      "aktive_tage_mittel": 5.5,
+      "skills_oder_claude_code": 1
+    },
+    "Weitere": {
+      "personen": 3,
+      "aktive_tage_mittel": 3.7,
+      "skills_oder_claude_code": 0
+    }
+  },
+  "kanal": {
+    "beitraege": 22,
+    "beispiel": 9,
+    "antwort": 7,
+    "frage": 2,
+    "frage-erlaubnis": 3,
+    "sonstiges": 1,
+    "beispiele_nach_gruppe": {
+      "Entwicklung": 6,
+      "Produkt": 2,
+      "Weitere": 1
+    }
+  },
+  "stimmung": {
+    "texte": {
+      "positiv": 6,
+      "negativ": 6,
+      "neutral": 0
+    },
+    "hinweis": "Mittelwert 3,0 und ausgeglichene Texte passen zusammen. Zuversicht und Klarheit werden ab dieser Runde aus anderen Quellen gemessen als in Runde 1 (Stimmungs-Check und Handzeichen statt Startumfrage). Der Anstieg gegenüber Runde 1 ist deshalb mit Vorsicht zu lesen."
+  },
+  "raster": {
+    "sorgen": [
+      {
+        "id": "S2-1",
+        "thema": "Fehler in erzeugtem Code werden übersehen",
+        "nennungen": 3,
+        "gruppen": {
+          "Entwicklung": 3
+        },
+        "belege": [
+          {
+            "quelle": "retro-slot",
+            "person": "DEV3",
+            "zitat": "das hätte in Produktion gehen können",
+            "runde": 2
+          },
+          {
+            "quelle": "kanal",
+            "person": "DEV3",
+            "zitat": "Ging, aber den Rollback hat es vergessen.",
+            "runde": 2
+          },
+          {
+            "quelle": "stimmung",
+            "person": "DEV3",
+            "zitat": "Migration ohne Rollback erzeugt, zum Glück gesehen.",
+            "runde": 2
+          }
+        ]
+      }
+    ],
+    "probleme": [
+      {
+        "id": "P2-1",
+        "thema": "Offene Fragen, was mit Daten erlaubt ist",
+        "nennungen": 5,
+        "gruppen": {
+          "Entwicklung": 1,
+          "Produkt": 1,
+          "Weitere": 3
+        },
+        "belege": [
+          {
+            "quelle": "kanal",
+            "person": "PM2",
+            "zitat": "Darf ich Support-Tickets mit Kundennamen in den Chat geben?",
+            "runde": 2
+          },
+          {
+            "quelle": "kanal",
+            "person": "DEV2",
+            "zitat": "Dürfen wir Produktionslogs zum Debuggen verwenden, wenn wir die IDs entfernen?",
+            "runde": 2
+          },
+          {
+            "quelle": "kanal",
+            "person": "DS",
+            "zitat": "Darf ich Screenshots aus Nutzertests verwenden, wenn keine Gesichter drauf sind?",
+            "runde": 2
+          },
+          {
+            "quelle": "stimmung",
+            "person": "DS",
+            "zitat": "Unsicher, was ich mit Nutzertests darf.",
+            "runde": 2
+          },
+          {
+            "quelle": "retro-slot",
+            "person": "DS",
+            "zitat": "Ich warte auf die Teamregel, vorher fasse ich Nutzertests nicht an.",
+            "runde": 2
+          }
+        ]
+      },
+      {
+        "id": "P2-2",
+        "thema": "Das Review von erzeugtem Code kostet viel Zeit",
+        "nennungen": 3,
+        "gruppen": {
+          "Entwicklung": 3
+        },
+        "belege": [
+          {
+            "quelle": "retro-slot",
+            "person": "DEV1",
+            "zitat": "Das Review von AI-Code dauert länger als bei Code von Menschen",
+            "runde": 2
+          },
+          {
+            "quelle": "stimmung",
+            "person": "DEV1",
+            "zitat": "Review von AI-Code dauert ewig.",
+            "runde": 2
+          },
+          {
+            "quelle": "stimmung",
+            "person": "DEV1",
+            "zitat": "Review kostet mehr Zeit, als die AI spart.",
+            "runde": 2
+          }
+        ]
+      },
+      {
+        "id": "P2-3",
+        "thema": "Ergebnisse sind generisch",
+        "nennungen": 3,
+        "gruppen": {
+          "Produkt": 3
+        },
+        "belege": [
+          {
+            "quelle": "retro-slot",
+            "person": "PM2",
+            "zitat": "Die Ergebnisse klingen wie aus einem Ratgeber.",
+            "runde": 2
+          },
+          {
+            "quelle": "stimmung",
+            "person": "PM2",
+            "zitat": "Wieder generische Ergebnisse.",
+            "runde": 2
+          },
+          {
+            "quelle": "kanal",
+            "person": "PM2",
+            "zitat": "Hat jemand eine Idee, wie man Ergebnisse weniger generisch bekommt?",
+            "runde": 2
+          }
+        ]
+      },
+      {
+        "id": "P2-4",
+        "thema": "Erzeugte Dokumentation braucht viel Nacharbeit",
+        "nennungen": 3,
+        "gruppen": {
+          "Entwicklung": 3
+        },
+        "belege": [
+          {
+            "quelle": "kanal",
+            "person": "DEV2",
+            "zitat": "Musste viel nacharbeiten, aber das Gerüst war da.",
+            "runde": 2
+          },
+          {
+            "quelle": "retro-slot",
+            "person": "DEV2",
+            "zitat": "Die Doku war mehr Arbeit als gedacht.",
+            "runde": 2
+          },
+          {
+            "quelle": "stimmung",
+            "person": "DEV2",
+            "zitat": "Viel Nacharbeit bei der Doku.",
+            "runde": 2
+          }
+        ]
+      }
+    ],
+    "funktioniert": [
+      {
+        "id": "F2-1",
+        "thema": "Code und Fehlermeldungen erklären lassen",
+        "nennungen": 5,
+        "gruppen": {
+          "Entwicklung": 3,
+          "Weitere": 2
+        },
+        "belege": [
+          {
+            "quelle": "kanal",
+            "person": "DEV2",
+            "zitat": "Fehlermeldung aus dem Log erklären lassen. Hat mir die richtige Stelle im Code gezeigt.",
+            "runde": 2
+          },
+          {
+            "quelle": "stimmung",
+            "person": "DEV2",
+            "zitat": "Erklärung vom Log hat mich direkt zur Stelle geführt.",
+            "runde": 2
+          },
+          {
+            "quelle": "kanal",
+            "person": "DEV1",
+            "zitat": "Die zweite Hälfte macht den Unterschied.",
+            "runde": 2
+          },
+          {
+            "quelle": "stimmung",
+            "person": "WS",
+            "zitat": "Code erklären mit dem Tipp aus dem Kanal klappt.",
+            "runde": 2
+          },
+          {
+            "quelle": "retro-slot",
+            "person": "WS",
+            "zitat": "Code erklären lassen, mit dem Tipp aus dem Kanal. Das hat geholfen.",
+            "runde": 2
+          }
+        ]
+      },
+      {
+        "id": "F2-2",
+        "thema": "Tests mit AI schreiben",
+        "nennungen": 4,
+        "gruppen": {
+          "Entwicklung": 4
+        },
+        "belege": [
+          {
+            "quelle": "kanal",
+            "person": "DEV1",
+            "zitat": "Tests für den Export-Service mit Claude Code geschrieben. 40 Minuten statt geschätzt zwei Stunden.",
+            "runde": 2
+          },
+          {
+            "quelle": "stimmung",
+            "person": "DEV1",
+            "zitat": "Tests in der Hälfte der Zeit.",
+            "runde": 2
+          },
+          {
+            "quelle": "kanal",
+            "person": "DEV3",
+            "zitat": "Hat beim ersten Mal gestimmt, Tests dazu auch.",
+            "runde": 2
+          },
+          {
+            "quelle": "stimmung",
+            "person": "DEV3",
+            "zitat": "IBAN-Regex hat beim ersten Mal gestimmt.",
+            "runde": 2
+          }
+        ]
+      },
+      {
+        "id": "F2-3",
+        "thema": "Ticketbeschreibungen und Zusammenfassungen",
+        "nennungen": 4,
+        "gruppen": {
+          "Produkt": 2,
+          "Weitere": 2
+        },
+        "belege": [
+          {
+            "quelle": "kanal",
+            "person": "PM1",
+            "zitat": "Ticketbeschreibung aus einer Slack-Diskussion zusammenfassen lassen. Spart mir jeden Morgen eine Viertelstunde.",
+            "runde": 2
+          },
+          {
+            "quelle": "retro-slot",
+            "person": "PM1",
+            "zitat": "Das spart mir jeden Tag Zeit.",
+            "runde": 2
+          },
+          {
+            "quelle": "kanal",
+            "person": "TL",
+            "zitat": "alte Notizen zusammenfassen lassen. Hat gut funktioniert.",
+            "runde": 2
+          },
+          {
+            "quelle": "retro-slot",
+            "person": "TL",
+            "zitat": "Zusammenfassungen.",
+            "runde": 2
+          }
+        ]
+      },
+      {
+        "id": "F2-4",
+        "thema": "Muster in Interviewnotizen finden",
+        "nennungen": 2,
+        "gruppen": {
+          "Produkt": 2
+        },
+        "belege": [
+          {
+            "quelle": "kanal",
+            "person": "PM1",
+            "zitat": "Interviewnotizen ohne Namen in den Chat gegeben und nach Mustern gefragt.",
+            "runde": 2
+          },
+          {
+            "quelle": "stimmung",
+            "person": "PM1",
+            "zitat": "Interviewmuster gefunden, eins war erfunden. Trotzdem hilfreich.",
+            "runde": 2
+          }
+        ]
+      },
+      {
+        "id": "F2-5",
+        "thema": "Der Kanal macht sichtbar, wer was ausprobiert",
+        "nennungen": 2,
+        "gruppen": {
+          "Weitere": 2
+        },
+        "belege": [
+          {
+            "quelle": "stimmung",
+            "person": "TL",
+            "zitat": "Kanal ist gestartet, gute Idee.",
+            "runde": 2
+          },
+          {
+            "quelle": "retro-slot",
+            "person": "TL",
+            "zitat": "Ich sehe jetzt, wer was macht.",
+            "runde": 2
+          }
+        ]
+      },
+      {
+        "id": "F2-6",
+        "thema": "Der Entwurf der Teamregel klärt die meisten Datenfragen",
+        "nennungen": 1,
+        "gruppen": {
+          "Entwicklung": 1
+        },
+        "belege": [
+          {
+            "quelle": "retro-slot",
+            "person": "DEV2",
+            "zitat": "Für alles andere ist es jetzt klar.",
+            "runde": 2
+          }
+        ]
+      }
+    ],
+    "wuensche": [
+      {
+        "id": "W2-1",
+        "thema": "Abläufe Schritt für Schritt sehen, nicht nur Ergebnisse",
+        "nennungen": 2,
+        "gruppen": {
+          "Entwicklung": 1,
+          "Produkt": 1
+        },
+        "belege": [
+          {
+            "quelle": "retro-slot",
+            "person": "PM2",
+            "zitat": "Ich würde gern mal sehen, wie jemand das Schritt für Schritt macht",
+            "runde": 2
+          },
+          {
+            "quelle": "kanal",
+            "person": "DEV3",
+            "zitat": "Das will ich auch. Machst du das mit einem festen Prompt?",
+            "runde": 2
+          }
+        ]
+      },
+      {
+        "id": "W2-2",
+        "thema": "Beispiele für Arbeit außerhalb von Code",
+        "nennungen": 1,
+        "gruppen": {
+          "Weitere": 1
+        },
+        "belege": [
+          {
+            "quelle": "retro-slot",
+            "person": "DS",
+            "zitat": "Die Beispiele sind fast alle Code. Für mich ist da wenig dabei.",
+            "runde": 2
+          }
+        ]
+      }
+    ]
+  },
+  "geloest": [
+    {
+      "thema": "Es gibt keine feste Stelle, an der man Fragen stellen kann",
+      "aus": "P1-4",
+      "beleg": {
+        "quelle": "retro-slot",
+        "person": "WS",
+        "zitat": "Code erklären lassen, mit dem Tipp aus dem Kanal. Das hat geholfen.",
+        "runde": 2
+      },
+      "thema_vorrunde": "Es gibt keine feste Stelle, an der man Fragen stellen kann"
+    }
+  ],
+  "hypothesen": [
+    {
+      "id": "H2-1",
+      "beobachtung": "6 von 9 Beispielen im Kanal kommen aus der Entwicklung, 1 aus der Gruppe Weitere. Im Retro-Slot fällt der Satz, die Beispiele seien fast alle Code.",
+      "hypothese": "Die geteilten Beispiele passen kaum zur Arbeit außerhalb der Entwicklung. Deshalb wird dort weniger geteilt und weniger genutzt.",
+      "pruefung": "In der Pairing-Stunde gezielt Abläufe für Produkt und Design zeigen und in Runde 3 zählen, aus welchen Gruppen Beispiele kommen."
+    },
+    {
+      "id": "H2-2",
+      "beobachtung": "Zuversicht steigt auf 3,0, zugleich wird das Review von erzeugtem Code dreimal als Problem und das Übersehen von Fehlern dreimal als Sorge genannt.",
+      "hypothese": "Ein Teil der gewonnenen Zeit geht im Review verloren, weil es keine gemeinsame Art gibt, erzeugten Code zu prüfen.",
+      "pruefung": "Eine kurze Review-Checkliste ausprobieren und in Runde 3 zählen, ob Review und übersehene Fehler seltener genannt werden."
+    }
+  ],
+  "rueckblick": [
+    {
+      "vorschlag": "V1-1",
+      "titel": "Einen offenen AI-Kanal eröffnen",
+      "entscheidung_vorrunde": "angenommen",
+      "umgesetzt": true,
+      "beleg": "Kanal seit 7. September, 22 Beiträge (AI-Kanal)",
+      "kriterium": "austausch",
+      "vorher": null,
+      "nachher": 3.0,
+      "bewegt": "nicht bewertbar",
+      "einordnung": "Austausch ist zum ersten Mal messbar. Ob er sich bewegt, zeigt erst Runde 3."
+    },
+    {
+      "vorschlag": "V1-2",
+      "titel": "Eine Teamregel zu Daten auf einer Seite",
+      "entscheidung_vorrunde": "angenommen",
+      "umgesetzt": true,
+      "beleg": "Entwurf auf einer Seite, drei Fragen an die Datenschutzbeauftragte (Retro-Slot)",
+      "kriterium": "klarheit",
+      "vorher": 2.1,
+      "nachher": 3.3,
+      "bewegt": "ja",
+      "einordnung": "Klarheit ist deutlich gestiegen. Die Messung hat gewechselt, und drei Fragen sind noch offen."
+    },
+    {
+      "vorschlag": "V1-3",
+      "titel": "Eine Pairing-Stunde pro Woche",
+      "entscheidung_vorrunde": "zurückgestellt",
+      "umgesetzt": false,
+      "beleg": "Zurückgestellt, keine Pairing-Stunde in dieser Runde (Retro-Slot)",
+      "kriterium": "nutzung",
+      "vorher": 2.3,
+      "nachher": 2.8,
+      "bewegt": "ja",
+      "einordnung": "Nutzung ist auch ohne Pairing gestiegen. In der Gruppe Weitere nutzt weiterhin niemand Skills oder Claude Code, und der Wunsch, Abläufe zu sehen, kommt wieder."
+    }
+  ],
+  "vorschlaege": [
+    {
+      "id": "V2-1",
+      "titel": "Pairing-Stunden für Produkt und Design",
+      "beschreibung": "Wer einen Ablauf hat, der funktioniert, zeigt ihn einer Person aus einer anderen Gruppe eine Stunde lang Schritt für Schritt.",
+      "kriterium": "nutzung",
+      "annahme": "Wer einen Ablauf einmal gesehen hat, nutzt AI an mehr Tagen und tiefer.",
+      "einflussbereich": "Das Team verteilt seine Zeit selbst.",
+      "entscheidung": "angenommen",
+      "begruendung_team": "Je eine Stunde für zwei Personen aus Produkt und Design, dazu ein Austausch innerhalb von Produkt und Entwicklung."
+    },
+    {
+      "id": "V2-2",
+      "titel": "Eine Review-Checkliste für erzeugten Code",
+      "beschreibung": "Die Entwicklung schreibt höchstens zehn Prüfpunkte für Code, den AI erzeugt hat, und nutzt sie zwei Wochen lang.",
+      "kriterium": "zuversicht",
+      "annahme": "Gemeinsame Prüfpunkte senken den Aufwand im Review und die Sorge, Fehler zu übersehen.",
+      "einflussbereich": "Wie das Team reviewt, entscheidet es selbst.",
+      "entscheidung": "angenommen",
+      "begruendung_team": "Die Entwicklung schreibt sie in der nächsten Woche, höchstens zehn Punkte."
+    },
+    {
+      "id": "V2-3",
+      "titel": "Ein festes Format für Beispiele im Kanal",
+      "beschreibung": "Jedes Beispiel nennt: Aufgabe, Ablauf, Zeit vorher und nachher, was schiefging.",
+      "kriterium": "austausch",
+      "annahme": "Mit einem Format fällt es leichter, ein Beispiel zu teilen und es zu übernehmen.",
+      "einflussbereich": "Der Kanal gehört dem Team.",
+      "entscheidung": "abgelehnt",
+      "begruendung_team": "Der Kanal soll locker bleiben, sonst postet niemand mehr."
+    }
+  ],
+  "zielvorschlag": {
+    "text": "Das Ziel beibehalten und ergänzen: Jede Rolle hat mindestens einen Ablauf mit AI, der im Alltag funktioniert.",
+    "begruendung": "Die Datenfragen sind fast geklärt, und im Kanal sieht man, wer was ausprobiert. Offen ist, dass die Beispiele fast nur aus der Entwicklung kommen."
+  },
+  "ziel": {
+    "text": "Bis Anfang Oktober weiß jede und jeder im Team, was mit welchen Daten erlaubt ist. Und wir sehen voneinander, wer was ausprobiert. Neu: Jede Rolle hat mindestens einen Ablauf mit AI, der im Alltag funktioniert.",
+    "entschieden_am": "2026-09-21",
+    "quelle": "/puls-entscheiden",
+    "beleg": "input/runde-02/feedback.md",
+    "aus_zielvorschlag": "übernommen",
+    "vorziel": "ergänzt"
+  }
+}

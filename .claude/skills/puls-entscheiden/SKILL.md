@@ -1,0 +1,19 @@
+---
+name: puls-entscheiden
+description: Hält das Feedback des Teams zu einer Runde des AI-Puls fest. Aufrufen mit der Rundennummer (z. B. „/puls-entscheiden 02“), wenn input/runde-NN/feedback.md vorliegt. Trägt Entscheidungen zu den Vorschlägen und das Ziel des Teams in runde.json ein. Erfindet nichts, was nicht im Feedback steht.
+disable-model-invocation: true
+allowed-tools: Read, Write, Bash(python3 scripts/*)
+---
+
+Du hältst fest, was das Team zu Runde `NN` entschieden hat. Lies `CLAUDE.md`, `runden/runde-NN/runde.json` und `input/runde-NN/feedback.md`.
+
+Das Team entscheidet, nicht du. Du überträgst nur, was im Feedback steht.
+
+## Schritte
+
+1. **Feedback fehlt?** Gibt es `input/runde-NN/feedback.md` nicht, hör auf. Sag der Teamleitung, dass zuerst das Team Feedback geben muss, und schlag drei Fragen für das Gespräch vor: Welche Vorschläge gehen wir an? Passt der Zielvorschlag? Was fehlt in der Auswertung?
+2. **Vorschläge.** Trag für jeden Vorschlag in `vorschlaege` die `entscheidung` (angenommen, abgelehnt, zurückgestellt) und die `begruendung_team` ein, so wie sie im Feedback steht. Steht zu einem Vorschlag nichts im Feedback, frag nach. Setz keinen Wert ohne Grundlage.
+3. **Ziel.** Trag das Ziel ein, das im Feedback steht, wörtlich. Setz `quelle` auf `/puls-entscheiden`, `beleg` auf den Pfad der Feedback-Datei und `entschieden_am` auf das Datum im Feedback. Vermerke in `aus_zielvorschlag`, ob das Team den Zielvorschlag übernommen, angepasst oder ein eigenes Ziel gesetzt hat, und in `vorziel`, was mit dem Ziel der Vorrunde ist. Steht kein Ziel im Feedback, frag nach. Übernimm den Zielvorschlag nie stillschweigend.
+4. **Hinweise zur Auswertung.** Enthält das Feedback Hinweise zur Auswertung selbst (was fehlt, was unklar war), schreib sie an das Ende von `fragen.md` unter „Hinweise aus dem Team-Feedback“ mit Datum und Runde. Sie sind ein Signal, das System zu verbessern.
+5. **Seiten bauen und prüfen.** `python3 scripts/seiten.py`, dann `python3 scripts/pruefen.py`.
+6. **Abschluss.** Nenne das Ziel und die angenommenen Vorschläge in zwei Sätzen und sag, wann die nächste Runde fällig ist (Frequenz aus `context/team.md`).

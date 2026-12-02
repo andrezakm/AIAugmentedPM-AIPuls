@@ -1,0 +1,653 @@
+{
+  "runde": 3,
+  "zeitraum": {
+    "von": "2026-09-21",
+    "bis": "2026-10-02"
+  },
+  "art": "Regelrunde",
+  "quellen": [
+    {
+      "id": "stimmung",
+      "name": "Stimmungs-Check",
+      "umfang": "24 Antworten"
+    },
+    {
+      "id": "retro-slot",
+      "name": "Retro-Slot",
+      "umfang": "15 Minuten, Transkript"
+    },
+    {
+      "id": "nutzung",
+      "name": "Nutzungstabelle",
+      "umfang": "8 Personen, 10 Arbeitstage"
+    },
+    {
+      "id": "kanal",
+      "name": "AI-Kanal",
+      "umfang": "27 Beiträge"
+    },
+    {
+      "id": "feedback",
+      "name": "Feedback des Teams",
+      "umfang": "Notizen aus der Sprint-Planung"
+    }
+  ],
+  "kriterien": {
+    "zuversicht": {
+      "wert": 3.5,
+      "messbar": true,
+      "rechnung": "Mittelwert Stimmungs-Check",
+      "belege": [
+        {
+          "quelle": "stimmung",
+          "text": "Mittelwert 3,5 aus 24 Antworten",
+          "runde": 3
+        }
+      ],
+      "veraenderung": {
+        "vorher": 3.0,
+        "nachher": 3.5,
+        "richtung": "steigt"
+      }
+    },
+    "klarheit": {
+      "wert": 3.9,
+      "messbar": true,
+      "rechnung": "Mittelwert Handzeichen",
+      "belege": [
+        {
+          "quelle": "retro-slot",
+          "text": "Handzeichen, Mittelwert 3,9 aus 8 Stimmen",
+          "runde": 3
+        },
+        {
+          "quelle": "kanal",
+          "text": "0 Erlaubnis-Fragen im Kanal",
+          "runde": 3
+        }
+      ],
+      "veraenderung": {
+        "vorher": 3.3,
+        "nachher": 3.9,
+        "richtung": "steigt"
+      }
+    },
+    "nutzung": {
+      "wert": 4.0,
+      "messbar": true,
+      "rechnung": "1 + 2 × Anteil aktiv + 2 × Anteil Skills oder Claude Code",
+      "belege": [
+        {
+          "quelle": "nutzung",
+          "text": "7 von 8 an mindestens 5 Tagen aktiv",
+          "runde": 3
+        },
+        {
+          "quelle": "nutzung",
+          "text": "5 von 8 nutzen eigene Skills oder Claude Code",
+          "runde": 3
+        }
+      ],
+      "veraenderung": {
+        "vorher": 2.8,
+        "nachher": 4.0,
+        "richtung": "steigt"
+      }
+    },
+    "austausch": {
+      "wert": 4.0,
+      "messbar": true,
+      "rechnung": "Stufe nach Beispielen und Antworten pro Person",
+      "belege": [
+        {
+          "quelle": "kanal",
+          "text": "12 Beispiele und 10 Antworten, 2,8 pro Person",
+          "runde": 3
+        }
+      ],
+      "veraenderung": {
+        "vorher": 3.0,
+        "nachher": 4.0,
+        "richtung": "steigt"
+      }
+    }
+  },
+  "ruecklauf": {
+    "antworten": 24,
+    "moeglich": 80,
+    "anteil": 0.3,
+    "mit_text": 9
+  },
+  "nutzung_nach_gruppe": {
+    "Entwicklung": {
+      "personen": 3,
+      "aktive_tage_mittel": 7.7,
+      "skills_oder_claude_code": 3
+    },
+    "Produkt": {
+      "personen": 2,
+      "aktive_tage_mittel": 7.0,
+      "skills_oder_claude_code": 2
+    },
+    "Weitere": {
+      "personen": 3,
+      "aktive_tage_mittel": 5.0,
+      "skills_oder_claude_code": 0
+    }
+  },
+  "kanal": {
+    "beitraege": 27,
+    "beispiel": 12,
+    "antwort": 10,
+    "frage": 3,
+    "frage-erlaubnis": 0,
+    "sonstiges": 2,
+    "beispiele_nach_gruppe": {
+      "Entwicklung": 6,
+      "Produkt": 3,
+      "Weitere": 3
+    }
+  },
+  "stimmung": {
+    "texte": {
+      "positiv": 6,
+      "negativ": 2,
+      "neutral": 1
+    },
+    "hinweis": "Mittelwert 3,5 und überwiegend positive Texte passen zusammen. Der Rücklauf sinkt von 31 auf 24 Antworten."
+  },
+  "raster": {
+    "sorgen": [],
+    "probleme": [
+      {
+        "id": "P3-1",
+        "thema": "Für Design passen die bekannten Abläufe noch nicht",
+        "nennungen": 4,
+        "gruppen": {
+          "Weitere": 4
+        },
+        "belege": [
+          {
+            "quelle": "retro-slot",
+            "person": "DS",
+            "zitat": "Für Varianten, die zum Design-System passen, habe ich noch nichts gefunden.",
+            "runde": 3
+          },
+          {
+            "quelle": "stimmung",
+            "person": "DS",
+            "zitat": "Pairing hat geholfen, für Design passt es aber noch nicht ganz.",
+            "runde": 3
+          },
+          {
+            "quelle": "stimmung",
+            "person": "DS",
+            "zitat": "Immer noch viel Nacharbeit bei Design-Texten.",
+            "runde": 3
+          },
+          {
+            "quelle": "kanal",
+            "person": "DS",
+            "zitat": "Gibt es Beispiele, wie man AI für Varianten nutzt, die zum Design-System passen?",
+            "runde": 3
+          }
+        ]
+      },
+      {
+        "id": "P3-2",
+        "thema": "Wenig Zeit zum Ausprobieren",
+        "nennungen": 2,
+        "gruppen": {
+          "Weitere": 2
+        },
+        "belege": [
+          {
+            "quelle": "stimmung",
+            "person": "TL",
+            "zitat": "Zu viel los diese Woche, kaum genutzt.",
+            "runde": 3
+          },
+          {
+            "quelle": "retro-slot",
+            "person": "TL",
+            "zitat": "Weniger als sonst, zu viel los.",
+            "runde": 3
+          }
+        ]
+      },
+      {
+        "id": "P3-3",
+        "thema": "Der Stimmungs-Check wird vergessen",
+        "nennungen": 1,
+        "gruppen": {
+          "Produkt": 1
+        },
+        "belege": [
+          {
+            "quelle": "retro-slot",
+            "person": "PM2",
+            "zitat": "Der Stimmungs-Check nervt mich nicht, aber ich vergesse ihn.",
+            "runde": 3
+          }
+        ]
+      }
+    ],
+    "funktioniert": [
+      {
+        "id": "F3-1",
+        "thema": "Die Review-Checkliste für erzeugten Code",
+        "nennungen": 9,
+        "gruppen": {
+          "Entwicklung": 8,
+          "Weitere": 1
+        },
+        "belege": [
+          {
+            "quelle": "kanal",
+            "person": "DEV2",
+            "zitat": "Review-Checkliste für AI-Code steht, neun Punkte.",
+            "runde": 3
+          },
+          {
+            "quelle": "kanal",
+            "person": "DEV1",
+            "zitat": "Punkt 4, Rollback prüfen, hätte uns letzte Runde geholfen.",
+            "runde": 3
+          },
+          {
+            "quelle": "stimmung",
+            "person": "DEV2",
+            "zitat": "Checkliste fürs Review hilft.",
+            "runde": 3
+          },
+          {
+            "quelle": "stimmung",
+            "person": "DEV1",
+            "zitat": "Review geht mit der Checkliste schneller.",
+            "runde": 3
+          },
+          {
+            "quelle": "retro-slot",
+            "person": "DEV1",
+            "zitat": "Die Checkliste macht mein Review schneller.",
+            "runde": 3
+          },
+          {
+            "quelle": "retro-slot",
+            "person": "DEV2",
+            "zitat": "Wir haben in alten Tests Lücken gefunden.",
+            "runde": 3
+          },
+          {
+            "quelle": "retro-slot",
+            "person": "DEV3",
+            "zitat": "Mit der Checkliste fühle ich mich sicherer.",
+            "runde": 3
+          },
+          {
+            "quelle": "kanal",
+            "person": "DEV3",
+            "zitat": "Zum ersten Mal Claude Code für einen ganzen Bugfix genutzt, mit der Checkliste reviewt.",
+            "runde": 3
+          },
+          {
+            "quelle": "kanal",
+            "person": "WS",
+            "zitat": "Eigene Tests für meine Aufgabe mit AI geschrieben und mit der Checkliste geprüft.",
+            "runde": 3
+          }
+        ]
+      },
+      {
+        "id": "F3-2",
+        "thema": "Abläufe aus der Pairing-Stunde übernommen",
+        "nennungen": 7,
+        "gruppen": {
+          "Entwicklung": 2,
+          "Produkt": 5
+        },
+        "belege": [
+          {
+            "quelle": "kanal",
+            "person": "DEV1",
+            "zitat": "Ergebnis gegen 20 Tickets von Hand geprüft, passte.",
+            "runde": 3
+          },
+          {
+            "quelle": "kanal",
+            "person": "PM2",
+            "zitat": "Der Trick war, vorher drei Beispiele zu geben, wie ein Thema aussehen soll.",
+            "runde": 3
+          },
+          {
+            "quelle": "kanal",
+            "person": "PM2",
+            "zitat": "Diesmal nichts erfunden, weil ich die Quellen mitgeben lasse.",
+            "runde": 3
+          },
+          {
+            "quelle": "stimmung",
+            "person": "PM2",
+            "zitat": "Pairing-Stunde war super, endlich mal den Ablauf gesehen.",
+            "runde": 3
+          },
+          {
+            "quelle": "stimmung",
+            "person": "PM2",
+            "zitat": "Erster eigener Ablauf für Interviewmuster läuft.",
+            "runde": 3
+          },
+          {
+            "quelle": "retro-slot",
+            "person": "PM2",
+            "zitat": "Das erste Mal, dass ich es wirklich nutze.",
+            "runde": 3
+          },
+          {
+            "quelle": "kanal",
+            "person": "DEV3",
+            "zitat": "Code-Erklärung für das Abrechnungsmodul. Hat uns beiden geholfen.",
+            "runde": 3
+          }
+        ]
+      },
+      {
+        "id": "F3-3",
+        "thema": "Die Teamregel zu Daten ist fertig und im Onboarding",
+        "nennungen": 4,
+        "gruppen": {
+          "Produkt": 3,
+          "Weitere": 1
+        },
+        "belege": [
+          {
+            "quelle": "kanal",
+            "person": "TL",
+            "zitat": "Teamregel als eine Seite ins Onboarding gelegt.",
+            "runde": 3
+          },
+          {
+            "quelle": "kanal",
+            "person": "PM1",
+            "zitat": "Logs ohne IDs ok, Screenshots ohne Gesichter ok.",
+            "runde": 3
+          },
+          {
+            "quelle": "stimmung",
+            "person": "PM1",
+            "zitat": "Datenschutz hat geantwortet, jetzt ist es klar.",
+            "runde": 3
+          },
+          {
+            "quelle": "retro-slot",
+            "person": "PM1",
+            "zitat": "Teamregel ist fertig.",
+            "runde": 3
+          }
+        ]
+      },
+      {
+        "id": "F3-4",
+        "thema": "Geteilte Projekte und Anweisungen",
+        "nennungen": 3,
+        "gruppen": {
+          "Entwicklung": 1,
+          "Produkt": 2
+        },
+        "belege": [
+          {
+            "quelle": "kanal",
+            "person": "PM1",
+            "zitat": "Anweisungen liegen jetzt im Team-Ordner.",
+            "runde": 3
+          },
+          {
+            "quelle": "kanal",
+            "person": "DEV3",
+            "zitat": "Läuft bei mir. Habe noch einen Abschnitt für Akzeptanzkriterien ergänzt.",
+            "runde": 3
+          },
+          {
+            "quelle": "retro-slot",
+            "person": "PM1",
+            "zitat": "Ticketbeschreibungen laufen",
+            "runde": 3
+          }
+        ]
+      },
+      {
+        "id": "F3-5",
+        "thema": "Updates und Release Notes entwerfen",
+        "nennungen": 2,
+        "gruppen": {
+          "Entwicklung": 1,
+          "Produkt": 1
+        },
+        "belege": [
+          {
+            "quelle": "kanal",
+            "person": "DEV1",
+            "zitat": "Release Notes aus den Commits erzeugen lassen.",
+            "runde": 3
+          },
+          {
+            "quelle": "kanal",
+            "person": "PM1",
+            "zitat": "Stakeholder-Update aus dem Sprint-Board entworfen. Zehn Minuten statt einer halben Stunde.",
+            "runde": 3
+          }
+        ]
+      },
+      {
+        "id": "F3-6",
+        "thema": "Texte für Oberflächen",
+        "nennungen": 2,
+        "gruppen": {
+          "Weitere": 2
+        },
+        "belege": [
+          {
+            "quelle": "kanal",
+            "person": "DS",
+            "zitat": "Texte für leere Zustände in drei Varianten erzeugt. Eine habe ich fast so übernommen.",
+            "runde": 3
+          },
+          {
+            "quelle": "retro-slot",
+            "person": "DS",
+            "zitat": "Texte für leere Zustände gehen gut.",
+            "runde": 3
+          }
+        ]
+      },
+      {
+        "id": "F3-7",
+        "thema": "Fragen im Kanal stellen statt allein suchen",
+        "nennungen": 2,
+        "gruppen": {
+          "Weitere": 2
+        },
+        "belege": [
+          {
+            "quelle": "retro-slot",
+            "person": "WS",
+            "zitat": "Ich frage jetzt im Kanal, statt allein zu suchen.",
+            "runde": 3
+          },
+          {
+            "quelle": "stimmung",
+            "person": "WS",
+            "zitat": "Weniger Angst, etwas falsch zu machen.",
+            "runde": 3
+          }
+        ]
+      }
+    ],
+    "wuensche": [
+      {
+        "id": "W3-1",
+        "thema": "Beispiele für Design, auch von außerhalb des Teams",
+        "nennungen": 2,
+        "gruppen": {
+          "Weitere": 2
+        },
+        "belege": [
+          {
+            "quelle": "retro-slot",
+            "person": "DS",
+            "zitat": "Für Design braucht es eigene Beispiele. Vielleicht von außerhalb des Teams.",
+            "runde": 3
+          },
+          {
+            "quelle": "kanal",
+            "person": "DS",
+            "zitat": "Hat jemand Erfahrung mit AI für Nutzertest-Auswertung?",
+            "runde": 3
+          }
+        ]
+      },
+      {
+        "id": "W3-2",
+        "thema": "Wiederkehrende Abläufe als eigene Skills",
+        "nennungen": 1,
+        "gruppen": {
+          "Entwicklung": 1
+        },
+        "belege": [
+          {
+            "quelle": "kanal",
+            "person": "DEV2",
+            "zitat": "Lohnt es sich, für die Checkliste einen eigenen Skill zu bauen?",
+            "runde": 3
+          }
+        ]
+      }
+    ]
+  },
+  "geloest": [
+    {
+      "thema": "Unklar, was mit Kunden-, Nutzer- und Produktionsdaten erlaubt ist",
+      "aus": "P2-1",
+      "beleg": {
+        "quelle": "kanal",
+        "person": "PM1",
+        "zitat": "Logs ohne IDs ok, Screenshots ohne Gesichter ok.",
+        "runde": 3
+      },
+      "thema_vorrunde": "Offene Fragen, was mit Daten erlaubt ist"
+    },
+    {
+      "thema": "Das Review von erzeugtem Code kostet viel Zeit",
+      "aus": "P2-2",
+      "beleg": {
+        "quelle": "stimmung",
+        "person": "DEV1",
+        "zitat": "Review geht mit der Checkliste schneller.",
+        "runde": 3
+      },
+      "thema_vorrunde": "Das Review von erzeugtem Code kostet viel Zeit"
+    }
+  ],
+  "hypothesen": [
+    {
+      "id": "H3-1",
+      "beobachtung": "Zuversicht steigt von 3,0 auf 3,5. In derselben Runde kamen die Review-Checkliste, drei Pairing-Stunden und die Antworten auf die offenen Datenfragen.",
+      "hypothese": "Welcher dieser Schritte die Zuversicht bewegt hat, lässt sich aus den Daten nicht trennen.",
+      "pruefung": "Im Retro-Slot fragen, was in den letzten vier Wochen am meisten geholfen hat."
+    },
+    {
+      "id": "H3-2",
+      "beobachtung": "Der Rücklauf des Stimmungs-Checks sinkt von 39 auf 30 Prozent. Im Retro-Slot heißt es, der Check nerve nicht, werde aber vergessen.",
+      "hypothese": "Der Check wird eher vergessen als abgelehnt.",
+      "pruefung": "Den Rücklauf weiter beobachten. Fällt er unter 20 Prozent, im Team besprechen, ob der Check noch hilft."
+    },
+    {
+      "id": "H3-3",
+      "beobachtung": "In der Gruppe Weitere nutzt niemand Skills oder Claude Code (0 von 3). Alle Probleme dieser Runde mit Ausnahme des Stimmungs-Checks kommen aus dieser Gruppe, ebenso der Wunsch nach neuen Experimenten.",
+      "hypothese": "Für die Arbeit in dieser Gruppe fehlt ein passender Ablauf, nicht die Bereitschaft.",
+      "pruefung": "Den ersten Ablauf-Steckbrief für Design schreiben und in Runde 4 zählen, ob er genutzt wird."
+    }
+  ],
+  "rueckblick": [
+    {
+      "vorschlag": "V2-1",
+      "titel": "Pairing-Stunden für Produkt und Design",
+      "entscheidung_vorrunde": "angenommen",
+      "umgesetzt": true,
+      "beleg": "Drei Pairing-Stunden (Retro-Slot, AI-Kanal)",
+      "kriterium": "nutzung",
+      "vorher": 2.8,
+      "nachher": 4.0,
+      "bewegt": "ja",
+      "einordnung": "Nutzung ist stark gestiegen. In der Gruppe Weitere nutzt weiterhin niemand Skills oder Claude Code."
+    },
+    {
+      "vorschlag": "V2-2",
+      "titel": "Eine Review-Checkliste für erzeugten Code",
+      "entscheidung_vorrunde": "angenommen",
+      "umgesetzt": true,
+      "beleg": "Checkliste mit neun Punkten im Repo (AI-Kanal)",
+      "kriterium": "zuversicht",
+      "vorher": 3.0,
+      "nachher": 3.5,
+      "bewegt": "ja",
+      "einordnung": "Zuversicht ist gestiegen. In derselben Runde wurden auch die Datenfragen geklärt, die Ursache ist deshalb nicht belegt."
+    },
+    {
+      "vorschlag": "V2-3",
+      "titel": "Ein festes Format für Beispiele im Kanal",
+      "entscheidung_vorrunde": "abgelehnt",
+      "umgesetzt": false,
+      "beleg": "Abgelehnt, kein festes Format im Kanal (Feedback Runde 2)",
+      "kriterium": "austausch",
+      "vorher": 3.0,
+      "nachher": 4.0,
+      "bewegt": "ja",
+      "einordnung": "Austausch ist auch ohne festes Format gestiegen. Die Annahme hinter dem Vorschlag war nicht nötig."
+    }
+  ],
+  "vorschlaege": [
+    {
+      "id": "V3-1",
+      "titel": "Ein Ablauf-Steckbrief je Gruppe",
+      "beschreibung": "Jede Gruppe schreibt auf einer halben Seite einen Ablauf mit AI auf, der funktioniert: Aufgabe, Schritte, Anweisungen, Prüfung. Design zuerst.",
+      "kriterium": "nutzung",
+      "annahme": "Ein aufgeschriebener Ablauf lässt sich übernehmen, ohne dass jemand daneben sitzt.",
+      "einflussbereich": "Das Team dokumentiert seine eigene Arbeit.",
+      "entscheidung": "angenommen",
+      "begruendung_team": "Jede Gruppe schreibt auf einer halben Seite ihren Ablauf auf."
+    },
+    {
+      "id": "V3-2",
+      "titel": "Beispiele für Design von außen holen",
+      "beschreibung": "Zwei Beispiele aus der Design-Community der Firma holen und im Kanal teilen.",
+      "kriterium": "austausch",
+      "annahme": "Im Team gibt es nur eine Designerin. Beispiele von außen füllen die Lücke, die das Team selbst nicht füllen kann.",
+      "einflussbereich": "Fragen in einer internen Community braucht keine Freigabe.",
+      "entscheidung": "angenommen",
+      "begruendung_team": "Zwei Beispiele aus der Design-Community, geteilt im Kanal."
+    },
+    {
+      "id": "V3-3",
+      "titel": "Den Rücklauf des Stimmungs-Checks im Retro-Slot ansprechen",
+      "beschreibung": "Eine Minute im Retro-Slot: Der Rücklauf sinkt. Wollen wir den Check behalten?",
+      "kriterium": "zuversicht",
+      "annahme": "Sinkt der Rücklauf weiter, wird Zuversicht unzuverlässig gemessen.",
+      "einflussbereich": "Das Team entscheidet selbst über seine Quellen.",
+      "entscheidung": "abgelehnt",
+      "begruendung_team": "Der Check soll freiwillig bleiben, ohne Erinnerung. Der sinkende Rücklauf soll weiter auf der Seite stehen."
+    }
+  ],
+  "zielvorschlag": {
+    "text": "Das bisherige Ziel ist erreicht. Neu: Bis Mitte November hat jede Rolle einen aufgeschriebenen Ablauf mit AI, den andere übernehmen können, und die Gruppe Weitere hat zwei Abläufe, die sie regelmäßig nutzt.",
+    "begruendung": "Die Teamregel ist fertig, im Kanal sieht man, wer was ausprobiert, und für Entwicklung und Produkt gibt es Abläufe. Für Design fehlt ein Ablauf."
+  },
+  "ziel": {
+    "text": "Bis Mitte November hat jede Rolle einen aufgeschriebenen Ablauf mit AI, den andere übernehmen können. Design zuerst.",
+    "entschieden_am": "2026-10-05",
+    "quelle": "/puls-entscheiden",
+    "beleg": "input/runde-03/feedback.md",
+    "aus_zielvorschlag": "angepasst",
+    "vorziel": "erreicht"
+  }
+}

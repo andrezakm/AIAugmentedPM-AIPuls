@@ -1,0 +1,76 @@
+# Schema von runde.json
+
+`runde.json` ist die einzige Quelle für die Seiten. `scripts/pruefen.py` prüft das Schema.
+
+```json
+{
+  "runde": 2,
+  "zeitraum": {"von": "2026-09-07", "bis": "2026-09-18"},
+  "art": "Bestandsaufnahme | Regelrunde",
+
+  "quellen":            "← unverändert aus zahlen.json",
+  "kriterien": {
+    "zuversicht": {
+      "wert": 3.0, "messbar": true, "rechnung": "…",
+      "belege": [{"quelle": "stimmung", "runde": 2, "text": "…"}],
+      "veraenderung": {"vorher": 2.6, "nachher": 3.0, "richtung": "steigt | sinkt | gleich | erstmals gemessen | nicht messbar"}
+    }
+  },
+  "ruecklauf":          "← aus zahlen.json, sonst null",
+  "nutzung_nach_gruppe":"← aus zahlen.json",
+  "kanal":              "← aus zahlen.json, sonst null",
+
+  "stimmung": {
+    "texte": {"positiv": 5, "negativ": 6, "neutral": 1},
+    "hinweis": "Ein Satz: Passen Mittelwert und Texte zusammen?"
+  },
+
+  "raster": {
+    "sorgen":       [{"id": "S2-1", "thema": "Neutrale Umschreibung", "nennungen": 3,
+                      "gruppen": {"Entwicklung": 3},
+                      "belege": [{"quelle": "retro-slot", "runde": 2, "person": "DEV1", "zitat": "…"}]}],
+    "probleme":     [],
+    "funktioniert": [],
+    "wuensche":     []
+  },
+
+  "geloest": [{"thema": "…", "aus": "P1-2", "beleg": {"quelle": "…", "runde": 3, "person": "PM1", "zitat": "…"}}],
+
+  "hypothesen": [{"id": "H2-1", "beobachtung": "… (mit Zahl oder Beleg)", "hypothese": "…", "pruefung": "…"}],
+
+  "rueckblick": [{"vorschlag": "V1-1", "titel": "…", "entscheidung_vorrunde": "angenommen",
+                  "umgesetzt": true, "beleg": "…", "kriterium": "austausch",
+                  "vorher": null, "nachher": 3.0, "bewegt": "ja | nein | nicht bewertbar",
+                  "einordnung": "…"}],
+
+  "vorschlaege": [{"id": "V2-1", "titel": "…", "beschreibung": "…", "kriterium": "nutzung",
+                   "annahme": "…", "einflussbereich": "…",
+                   "entscheidung": null, "begruendung_team": null}],
+
+  "zielvorschlag": {"text": "…", "begruendung": "…"},
+
+  "ziel": null
+}
+```
+
+## Felder, die nur `/puls-entscheiden` setzt
+
+```json
+"vorschlaege[].entscheidung": "angenommen | abgelehnt | zurückgestellt",
+"vorschlaege[].begruendung_team": "…",
+"ziel": {
+  "text": "…",
+  "entschieden_am": "2026-09-21",
+  "quelle": "/puls-entscheiden",
+  "beleg": "input/runde-02/feedback.md",
+  "aus_zielvorschlag": "übernommen | angepasst | eigenes",
+  "vorziel": "erstes Ziel | beibehalten | ergänzt | erreicht | ersetzt"
+}
+```
+
+## Regeln
+
+- Kriterien: `nutzung`, `austausch`, `zuversicht`, `klarheit`. Ebene Fortschritt: `nutzung`, `austausch`. Ebene Stimmung: `zuversicht`, `klarheit`.
+- `thema`, `titel`, `beschreibung`, `hypothese`, `einordnung` enthalten keine Namen, keine Kürzel und keine wörtlichen Zitate aus `input/`. Zitate stehen nur in `belege[].zitat`.
+- Gruppen nur nach `context/team.md`. Keine Einzelrollen.
+- IDs: `S`, `P`, `F`, `W` für die Raster, `H` für Hypothesen, `V` für Vorschläge, jeweils `Runde-laufende Nummer`.

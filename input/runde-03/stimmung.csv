@@ -1,0 +1,25 @@
+datum,kuerzel,wert,text
+2026-09-21,TL,3,
+2026-09-21,DEV1,4,
+2026-09-22,PM2,4,"Pairing-Stunde war super, endlich mal den Ablauf gesehen."
+2026-09-22,PM1,3,
+2026-09-23,DEV1,4,
+2026-09-23,DEV3,3,
+2026-09-24,DS,3,"Pairing hat geholfen, für Design passt es aber noch nicht ganz."
+2026-09-24,DEV2,4,"Checkliste fürs Review hilft."
+2026-09-25,PM1,4,
+2026-09-25,,3,
+2026-09-28,DEV1,4,"Review geht mit der Checkliste schneller."
+2026-09-28,TL,3,
+2026-09-29,PM2,4,"Erster eigener Ablauf für Interviewmuster läuft."
+2026-09-29,WS,3,
+2026-09-30,DEV3,3,
+2026-09-30,PM1,4,"Datenschutz hat geantwortet, jetzt ist es klar."
+2026-09-30,DS,3,"Immer noch viel Nacharbeit bei Design-Texten."
+2026-10-01,DEV2,4,
+2026-10-01,WS,4,"Weniger Angst, etwas falsch zu machen."
+2026-10-01,TL,3,"Zu viel los diese Woche, kaum genutzt."
+2026-10-02,DEV1,4,
+2026-10-02,PM1,3,
+2026-10-02,DEV3,3,
+2026-10-02,,3,
