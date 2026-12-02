@@ -59,6 +59,17 @@
   th { font-family: var(--mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--mute); font-weight: 600; }
   td.who { font-family: var(--mono); font-size: 12px; white-space: nowrap; color: var(--mute); }
 
+  .fragen { margin-top: 56px; border-top: 6px solid var(--ink); padding-top: 24px; }
+  .fragen .sec { font-family: var(--display); font-weight: 900; font-size: 40px; line-height: 1; text-transform: uppercase; margin: 6px 0 6px; text-wrap: balance; }
+  .fragen .sub { color: var(--mute); max-width: 64ch; margin: 0 0 20px; }
+  .q { border: 2px solid var(--ink); padding: 18px 20px; margin-bottom: 16px; }
+  .q .from { font-family: var(--mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); font-weight: 600; }
+  .q h3 { font-family: var(--display); font-weight: 900; font-size: 26px; line-height: 1.05; text-transform: uppercase; margin: 6px 0 10px; text-wrap: balance; }
+  .q p { margin: 0 0 10px; max-width: 66ch; }
+  .q p:last-child { margin-bottom: 0; }
+  .q .ask { font-weight: 600; }
+  td.src { font-family: var(--mono); font-size: 12px; white-space: nowrap; color: var(--mute); }
+  footer { margin-top: 56px; }
   footer { border-top: 2px solid var(--ink); padding-top: 18px; font-family: var(--mono); font-size: 12px; color: var(--mute); letter-spacing: .06em; }
 
   @media (max-width: 560px) {
@@ -219,6 +230,47 @@
     </li>
 
   </ol>
+
+  <section id="fragen" class="fragen">
+    <div class="eyebrow">Stand 2. Dezember 2026</div>
+    <h2 class="sec">Offene Fragen und Befunde</h2>
+    <p class="sub">Was beim Bauen, beim Prüfen und im Anwendungslauf mit einem erfundenen Team offen geblieben ist. Die ersten drei Fragen haben wir bewusst nicht entschieden. Sie gehen an euch.</p>
+
+    <div class="q">
+      <div class="from">Frage an die Kohorte · aus dem Bauen</div>
+      <h3>Gehören die Gruppenwerte zur Nutzung auf die Team-Seite?</h3>
+      <p>Die Team-Seite zeigt aktive Tage und Beispiele im Kanal je Gruppe nebeneinander. Ein Prüfer liest das als Vergleich: Man sieht sofort, welche Gruppe am wenigsten nutzt. Der Workshop wollte zugleich, dass Unterschiede nach Rollen erkennbar sind. Beide Regeln sind richtig und ziehen in verschiedene Richtungen.</p>
+      <p class="ask">Gruppenwerte auf die Seite für alle, nur auf die Seite der Teamleitung, oder für alle nur als Veränderung gegenüber der eigenen Vorrunde?</p>
+    </div>
+
+    <div class="q">
+      <div class="from">Frage an die Kohorte · aus der Anwendung</div>
+      <h3>Wann trägt der Datenschutz noch?</h3>
+      <p>Ob eine Aussage auf eine Person führt, hängt kaum an der Teamgröße, sondern daran, wie viele Rollen nur eine Person haben. Im Team „Lager“ sind es drei von sechs, dazu eine Gruppe aus zwei Personen. Fast alles, was diese Hälfte sagt, wird verallgemeinert oder ausgeblendet.</p>
+      <p>Er trägt ab etwa acht Personen, wenn sich Rollen wiederholen und jede Gruppe mindestens drei hat. Über mehrere Teams hinweg trägt er gut, dafür ist das System aber nicht gebaut. In kleinen Teams mit vielen Einzelrollen schützt die Team-Seite wenig und verliert viel. Jeder weiß, wer die einzige Testerin ist.</p>
+      <p class="ask">Für kleine Teams wäre ein anderes Versprechen ehrlicher: nicht „niemand kann zuordnen“, sondern „auf der Seite steht nur, was du auch in der Retro sagen würdest“. Zustimmung statt Anonymität. Wie seht ihr das?</p>
+    </div>
+
+    <div class="q">
+      <div class="from">Frage an die Kohorte · aus dem Bauen</div>
+      <h3>Wie nutzt ein Teammitglied das System selbst?</h3>
+      <p>Claude Code läuft im Repo der Teamleitung, dort liegen auch die Rohdaten. Fragen aus dem Team stellt deshalb die Teamleitung, im Team-Modus von <code>/puls-frage</code>. Ein eigenes Paket für das Team mit gefilterten Daten wäre möglich, haben wir aber zurückgestellt, weil es den Aufbau deutlich komplizierter macht.</p>
+      <p class="ask">Reicht es, wenn die Teamleitung Fragen weitergibt, oder braucht das Team einen eigenen Zugang?</p>
+    </div>
+
+    <h3 class="eyebrow" style="margin:32px 0 6px">Bekannte Lücken</h3>
+    <div class="tbl"><table>
+      <thead><tr><th>Befund</th><th>Folge</th><th>Woher</th></tr></thead>
+      <tbody>
+        <tr><td>Aussagen über Dritte, etwa ein Kürzel in einem Interview, hat keine eigene Prüfung.</td><td>Claude hält sie von der Team-Seite fern, ein Skript prüft es nicht. Die Teamleitung sieht selbst nach.</td><td class="src">Anwendung</td></tr>
+        <tr><td>Eine Gruppe aus zwei Personen ist fast eine Einzelrolle.</td><td>Ein Thema, das genau von dieser Gruppe kommt, lässt sich zuordnen. Keine Regel greift.</td><td class="src">Anwendung</td></tr>
+        <tr><td>Die Skills gehen von einer Teamleitung außerhalb des Teams aus.</td><td>Ob eine Scrum Masterin selbst an der Umfrage teilnimmt oder befragt wird, bleibt offen.</td><td class="src">Anwendung</td></tr>
+        <tr><td>Die Nutzungstabelle wird von Hand gefüllt.</td><td>Der mühsamste Schritt jeder Runde, und die Werte sind teils geschätzt.</td><td class="src">Anwendung</td></tr>
+        <tr><td>Im Beispielteam fehlt in Runde 3 eine Hypothese zur Nutzung, obwohl sie am stärksten gestiegen ist.</td><td>Die Seite zeigt nicht, dass dazu nichts gesagt wird.</td><td class="src">Prüflauf von Hand</td></tr>
+        <tr><td>Kleinere Unklarheiten in den Skills: welche Freitexte für die Stimmung zählen, ob Problem und Wunsch zum selben Anliegen doppelt zählen, woher der Zeitraum einer Runde kommt.</td><td>Claude entscheidet selbst und vermerkt es. Das Ergebnis kann von Lauf zu Lauf leicht abweichen.</td><td class="src">Anwendung</td></tr>
+      </tbody>
+    </table></div>
+  </section>
 
   <footer>überproduct academy · AI-Augmented Product Management · Kohorte 04</footer>
 </div>
