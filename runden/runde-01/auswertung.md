@@ -4,11 +4,24 @@ Zeitraum: 2026-08-24 bis 2026-09-04. Erstellt mit `/puls-runde`, Entscheidungen 
 
 ## Zusammenfassung
 
-- Die häufigste Unsicherheit ist, was mit Daten erlaubt ist. Sie kommt aus allen Gruppen. · Grundlage: P1-1, klarheit
+- Die häufigste Unsicherheit ist, was mit Daten erlaubt ist. Sie kommt von sechs der acht Personen. · Grundlage: P1-1, klarheit
 - Wer AI schon nutzt, nutzt sie vor allem für Tests, Texte und Zusammenfassungen. Eigene Abläufe mit Skills oder Claude Code sind selten. · Grundlage: F1-1, F1-2, F1-3, nutzung
 - Der häufigste Wunsch ist, voneinander zu sehen, was funktioniert. Einen Ort dafür gibt es noch nicht, deshalb ist Austausch nicht messbar. · Grundlage: W1-1, austausch
 - Die größte Sorge ist, dass falsche oder erfundene Inhalte unbemerkt bleiben. Sie kommt von vier Personen. · Grundlage: S1-1
 - Vermutlich wird im Team mehr ausprobiert, als sichtbar ist. (Vermutung) · Grundlage: H1-2
+
+## Blick von außen
+
+Vom Agenten `teamentwickler`, unverändert übernommen.
+
+**Gemeinsam festhalten, wie AI-Ergebnisse geprüft werden** · Ihr könntet in einer Retro 20 Minuten lang sammeln, wie jede Person heute ein AI-Ergebnis prüft, bevor sie es weiterverwendet. Daraus könnten drei kurze Prüffragen entstehen, die ihr zwei Wochen lang ausprobiert.
+Warum: Die größte Sorge sind falsche oder erfundene Inhalte, und sie kommt auch von denen, die AI oft nutzen. Dazu passt der Wunsch nach einer gemeinsamen Art zu prüfen und die Nacharbeit an generischen Ergebnissen. Von außen sieht es so aus, als prüfe bisher jede Person für sich; das ist eine Annahme, die die Sammlung selbst bestätigen oder widerlegen würde. · Grundlage: S1-1, H1-1, W1-7, P1-3, S1-3
+
+**Eine wechselnde Ansprechperson für Fragen im Kanal vereinbaren** · Ihr könntet ausmachen, dass in jedem Sprint eine andere Person darauf achtet, dass Fragen im neuen AI-Kanal innerhalb eines Tages eine Antwort oder einen Hinweis bekommen, an wen sie gehen. Sie muss die Antwort nicht selbst wissen.
+Warum: Der Kanal ist beschlossen und bewusst ohne Pflicht zu posten. Das schafft einen Ort für Fragen, aber noch niemanden, der darauf achtet, dass sie nicht liegen bleiben. Zwei Personen vermissen eine feste Stelle für Fragen, eine weiß nicht, wen sie fragen kann. Die Rolle wechselt, damit sie nicht an einer Person hängt. · Grundlage: P1-4, W1-6, V1-1, H1-2
+
+**Eine gemeinsame Ausprobier-Stunde mit eigenen Aufgaben** · Ihr könntet eine Stunde im Sprint festlegen, in der alle zur gleichen Zeit eine kleine Aufgabe aus der eigenen Arbeit mit AI versuchen, und danach zehn Minuten erzählen, was geklappt hat und was nicht. Anders als die zurückgestellte Pairing-Stunde zeigt dabei niemand einen fertigen Ablauf vor, und es ist ein einmaliger Termin statt einer wöchentlichen Verpflichtung.
+Warum: Die bekannten Beispiele drehen sich vor allem um Tests und Code, mehrere Personen wünschen sich Beispiele aus ihrem eigenen Alltag und Raum zum Ausprobieren, auch wenn etwas misslingt. Das Team hat die Pairing-Stunde als zu viel auf einmal zurückgestellt; eine einzelne gemeinsame Stunde ist kleiner und lässt sich nach zwei Wochen wieder verwerfen. · Grundlage: H1-3, W1-1, W1-3, W1-4, W1-5, F1-1, V1-3, nutzung
 
 ## Quellen
 
@@ -78,22 +91,22 @@ Freitexte: 1 positiv, 4 negativ, 3 neutral. Der Mittelwert von 2,6 und die über
 - DEV2, startumfrage: „Tests und Doku.“
 - WS, startumfrage: „Für Recherche und um Code zu verstehen.“
 
-**F1-2 · Zusammenfassungen von Gesprächen und Threads** · 2 Nennungen von 2 Personen (Gruppe nicht ausgewiesen)
+**F1-2 · Texte und erste Entwürfe** · 2 Nennungen von 2 Personen (Gruppe nicht ausgewiesen)
+- DS, interview-02: „Das ging gut.“
+- PM1, startumfrage: „Für Texte klappt es gut“
+
+**F1-3 · Zusammenfassungen von Gesprächen und Threads** · 2 Nennungen von 2 Personen (Gruppe nicht ausgewiesen)
 - TL, startumfrage: „Zusammenfassungen von langen Threads und Vorbereitung für Termine.“
 - PM1, startumfrage: „Interviews zusammenfassen, erste Entwürfe für Tickets.“
-
-**F1-3 · Texte und erste Entwürfe** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
-- DS, interview-02: „Das ging gut.“
 
 
 ## Wünsche
 
-**W1-1 · Sehen, was andere im Team ausprobieren, mit Beispielen aus dem Alltag** · 4 Nennungen von 4 Personen (Entwicklung 1, Produkt 1, Weitere 2)
+**W1-1 · Sehen, was andere im Team ausprobieren, mit Beispielen aus dem Alltag** · 3 Nennungen von 3 Personen (Entwicklung 1, Produkt 1, Weitere 1)
 - TL, startumfrage: „Dass wir voneinander sehen, wer was ausprobiert.“
 - PM2, startumfrage: „Beispiele von Kolleginnen und Kollegen, die wirklich im Alltag funktionieren.“
 - DEV2, startumfrage: „Dass wir mehr darüber reden, was funktioniert und was nicht.“
 - PM2, interview-01: „Ich bräuchte Beispiele, die wirklich in unserem Alltag funktionieren.“
-- DS, interview-02: „es wäre gut zu sehen, wie andere Designer das machen“
 
 **W1-2 · Eine klare Regel, welche Daten in welches Werkzeug dürfen** · 2 Nennungen von 2 Personen (Gruppe nicht ausgewiesen)
 - PM1, startumfrage: „Eine klare Regel, welche Daten in welches Werkzeug dürfen.“
@@ -104,13 +117,16 @@ Freitexte: 1 positiv, 4 negativ, 3 neutral. Der Mittelwert von 2,6 und die über
 - DS, interview-02: „Ich bräuchte Zeit, um es auszuprobieren“
 - PM2, interview-01: „Dass es okay sein sollte, wenn etwas nicht klappt.“
 
-**W1-4 · Jemand zeigt einen Ablauf, der für die eigene Arbeit funktioniert** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
+**W1-4 · Beispiele von Menschen mit ähnlicher Arbeit** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
+- DS, interview-02: „es wäre gut zu sehen, wie andere Designer das machen“
+
+**W1-5 · Jemand zeigt einen Ablauf, der für die eigene Arbeit funktioniert** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
 - DEV3, startumfrage: „Jemand zeigt mir einen Ablauf, der für unsere Codebasis funktioniert.“
 
-**W1-5 · Wissen, wen man fragen kann** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
+**W1-6 · Wissen, wen man fragen kann** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
 - WS, startumfrage: „Wissen, wen ich fragen kann.“
 
-**W1-6 · Eine gemeinsame Art, AI-Code zu prüfen** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
+**W1-7 · Eine gemeinsame Art, AI-Code zu prüfen** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
 - DEV1, startumfrage: „Eine gemeinsame Art, AI-Code zu reviewen.“
 
 ## Gelöst
@@ -123,13 +139,13 @@ Keine gelösten Themen in dieser Runde.
 Hypothese: Wer AI viel nutzt, sieht die Qualitätsrisiken am deutlichsten, weil es noch keine gemeinsame Art gibt, Ergebnisse zu prüfen.
 Prüfung: Im ersten Retro-Slot fragen, wie Ergebnisse von AI heute geprüft werden.
 
-**H1-2** · Beobachtung: Fünf Nennungen wünschen sich, voneinander zu sehen, was funktioniert. Austausch ist in dieser Runde nicht messbar, weil es keinen AI-Kanal gibt.
+**H1-2** · Beobachtung: Drei Personen wünschen sich, voneinander zu sehen, was funktioniert. Austausch ist in dieser Runde nicht messbar, weil es keinen AI-Kanal gibt.
 Hypothese: Im Team wird schon mehr ausprobiert, als sichtbar ist.
 Prüfung: Einen AI-Kanal eröffnen und in Runde 2 zählen, wie viele Beispiele geteilt werden. Im Retro-Slot zusätzlich fragen, was ausprobiert, aber nicht geteilt wurde.
 
-**H1-3** · Beobachtung: Was schon funktioniert, sind vor allem Tests und Code verstehen. Gewünscht werden Beispiele, die im eigenen Alltag funktionieren, von vier Personen aus allen Gruppen.
+**H1-3** · Beobachtung: Was schon funktioniert, sind vor allem Tests und Code verstehen. Drei Personen wünschen sich Beispiele, die im eigenen Alltag funktionieren.
 Hypothese: Die bekannten Beispiele passen kaum zur Arbeit außerhalb der Entwicklung.
-Prüfung: Im AI-Kanal beobachten, aus welchen Gruppen Beispiele kommen.
+Prüfung: Im Retro-Slot fragen, ob unter den geteilten Beispielen eines für die eigene Arbeit passt.
 
 ## Rückblick auf die Vorschläge der Vorrunde
 

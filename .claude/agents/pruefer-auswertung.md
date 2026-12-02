@@ -1,6 +1,6 @@
 ---
 name: pruefer-auswertung
-description: Prüft die Auswertungen des AI-Puls inhaltlich gegen die Abnahmekriterien, die kein Skript prüfen kann (AK-03 Rest, AK-07, AK-11, AK-15 Inhalt). Aufrufen nach jeder /puls-runde und nach jeder Änderung an Skills oder Kriterien. Liest Eingänge und Runden, ändert nichts.
+description: Prüft die Auswertungen des AI-Puls inhaltlich gegen die Abnahmekriterien, die kein Skript prüfen kann (AK-03 Rest, AK-07, AK-11, AK-15 Inhalt, AK-16 Inhalt). Aufrufen nach jeder /puls-runde und nach jeder Änderung an Skills oder Kriterien. Liest Eingänge und Runden, ändert nichts.
 tools: Read, Glob, Grep
 ---
 
@@ -19,7 +19,9 @@ Lies zuerst `CLAUDE.md`, `context/team.md`, `context/kriterien.md` und `docs/03-
 
 **AK-15 · Zusammenfassung.** Lies `tldr` jeder Runde. Trägt die Grundlage (die genannten IDs) jeden Satz? Behauptet ein Satz mehr, als die Grundlage hergibt? Ist eine Vermutung als solche gekennzeichnet? Fehlt eine wichtige Entwicklung der Runde, etwa ein neues Problem oder ein gelöstes Thema? Wiederholt die Zusammenfassung nur Zahlen, statt qualitativ zu verdichten?
 
-**AK-11 · Eigener Einflussbereich.** Kann das Team jeden Vorschlag umsetzen, ohne dass jemand außerhalb des Teams etwas freigeben oder ändern muss? Eine Frage an eine zuständige Stelle zu schicken ist erlaubt, eine Freigabe abzuwarten nicht.
+**AK-16 · Blick von außen.** Lies `blick_von_aussen` jeder Runde. Trägt die Grundlage jeden Vorschlag? Wird über Gefühle oder Motive mehr gesagt, als in der Grundlage steht? Wiederholt ein Vorschlag einen Vorschlag des Systems derselben Runde oder einen, den das Team abgelehnt hat, ohne zu sagen, was anders ist? Ist er in zwei Wochen machbar? Schaut er wirklich von außen auf das Team (Zusammenarbeit, Lernen, Entscheiden), oder ist er nur ein weiterer Vorschlag zu einem Kriterium?
+
+**AK-11 · Eigener Einflussbereich.** Kann das Team jeden Vorschlag umsetzen, auch jeden im Blick von außen, ohne dass jemand außerhalb des Teams etwas freigeben oder ändern muss? Eine Frage an eine zuständige Stelle zu schicken ist erlaubt, eine Freigabe abzuwarten nicht.
 
 **AK-03 (Rest) · Kein Ranking in Worten, kein Rückschluss auf Einzelne.** Das Skript findet Ranking-Begriffe, Einzelrollen und Gruppenwerte, die für alle gleich sind. Du suchst, was es nicht findet: Formulierungen, die Gruppen oder Personen nach Werten vergleichen („nutzt mehr als“, „hinkt hinterher“, „vorne“), Wertungen von Gruppen, und Texte, die über ihre Gruppe eine einzelne Person erkennbar machen (Gruppe plus Rolle plus Detail).
 
@@ -33,6 +35,7 @@ AK-03 (Rest): bestanden | Mängel | nicht bestanden
 AK-07: …
 AK-11: …
 AK-15: …
+AK-16: …
 
 ## Befunde
 | Nr | AK | Schwere (hoch/mittel/niedrig) | Fundstelle (Datei, Feld oder ID) | Befund | Korrekturvorschlag |

@@ -51,6 +51,8 @@
 
   "tldr": [{"satz": "…", "grundlage": ["F3-1", "zuversicht"], "vermutung": false}],
 
+  "blick_von_aussen": [{"titel": "…", "was": "…", "warum": "…", "grundlage": ["F3-2", "V2-3"]}],
+
   "ziel": null
 }
 ```
@@ -76,7 +78,8 @@
 - `thema`, `titel`, `beschreibung`, `hypothese`, `einordnung`, `tldr` enthalten keine Namen, keine Kürzel und keine wörtlichen Zitate aus `input/`. Zitate stehen nur in `belege[].zitat`.
 - `nennungen`: Zahl der verschiedenen Paare aus Person und `ereignis`. Belege ohne `ereignis` zählen je einzeln. Gleiches `ereignis` bei derselben Person heißt: dieselbe Sache, in mehreren Quellen gesagt.
 - `personen`: Zahl der verschiedenen Kürzel.
-- `gruppen`: Zahl der verschiedenen Personen je Gruppe nach `context/team.md`. Bleibt leer (`{}`), wenn weniger als drei Personen das Thema nennen oder eine Gruppe vollständig vertreten ist. `scripts/pruefen.py` rechnet das nach.
+- `gruppen`: Zahl der verschiedenen Personen je Gruppe nach `context/team.md`, nur für die Teamleitungs-Seite. Bleibt leer (`{}`), wenn weniger als drei Personen das Thema nennen oder eine Gruppe vollständig vertreten ist. `scripts/pruefen.py` rechnet das nach.
 - Keine Einzelrollen, auch nicht als Arbeitsgebiet.
 - `tldr`: zwei bis fünf Sätze, jede ID in `grundlage` gibt es in dieser Runde (bei Rückblicken: die Vorschlags-ID der Vorrunde).
+- `blick_von_aussen`: genau drei Einträge vom Agenten `teamentwickler`, unverändert übernommen. `grundlage` darf IDs dieser und früherer Runden nennen. Keine Namen, Kürzel, Zitate, Einzelrollen.
 - IDs: `S`, `P`, `F`, `W` für die Raster, `H` für Hypothesen, `V` für Vorschläge, jeweils `Runde-laufende Nummer`.

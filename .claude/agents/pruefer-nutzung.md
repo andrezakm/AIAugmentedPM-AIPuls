@@ -10,13 +10,16 @@ Lies zuerst `CLAUDE.md`, `README.md`, `docs/01-anforderungen.md` (Abschnitte B u
 
 ## Seiten ansehen
 
-Baue die Seiten mit `python3 scripts/seiten.py`. Mach Bildschirmfotos in ein temporäres Verzeichnis außerhalb des Repos (`mktemp -d`), hell und auf Handybreite:
+Kopiere das Repo in ein temporäres Verzeichnis (`TMP=$(mktemp -d); cp -R . "$TMP/kopie"`) und baue die Seiten dort mit `python3 scripts/seiten.py`, nie im Repo. Mach Bildschirmfotos nach `$TMP`, hell und auf Handybreite:
 
 ```bash
 CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
-"$CHROME" --headless=new --disable-gpu --hide-scrollbars --blink-settings=preferredColorScheme=1 --window-size=1280,2400 --screenshot="$TMP/team.png" "file://$PWD/output/team.html"
-"$CHROME" --headless=new --disable-gpu --hide-scrollbars --blink-settings=preferredColorScheme=1 --window-size=390,3000 --screenshot="$TMP/team-mobil.png" "file://$PWD/output/team.html"
+"$CHROME" --headless=new --disable-gpu --hide-scrollbars --blink-settings=preferredColorScheme=1 --window-size=1280,2400 --screenshot="$TMP/team.png" "file://$TMP/kopie/output/team.html"
+echo '<iframe src="kopie/output/team.html" style="width:390px;height:3000px;border:0"></iframe>' > "$TMP/mobil.html"
+"$CHROME" --headless=new --disable-gpu --hide-scrollbars --blink-settings=preferredColorScheme=1 --window-size=420,3000 --screenshot="$TMP/team-mobil.png" "file://$TMP/mobil.html"
 ```
+
+Headless Chrome rendert mindestens 500 px breit. Die Handybreite von 390 px entsteht deshalb über die iframe-Seite.
 
 Sieh dir die Bilder mit Read an. Gibt es Chrome nicht, prüf nur den HTML-Quelltext und sag das.
 

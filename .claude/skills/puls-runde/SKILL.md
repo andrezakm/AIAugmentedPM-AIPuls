@@ -27,7 +27,7 @@ Geh jeden Text in den Eingängen durch: Umfrage-Freitexte, Interviews, Retro-Slo
 
 1. Ordne jede Aussage einem der vier Raster zu (Sorgen, Probleme, Was funktioniert, Wünsche) oder keinem. Eine Aussage gehört in ein Raster, wenn ihr Wortlaut es trägt, nicht weil du einen Grund vermutest.
 2. Fasse gleiche Aussagen zu einem Thema zusammen. Der Thementitel ist eine neutrale Umschreibung, nie ein Zitat und nie ein Name.
-3. Zähle Nennungen, Personen und Gruppen nach `schema.md`. Sagt eine Person in mehreren Quellen dasselbe zum selben Ereignis oder Anliegen, gib diesen Belegen dasselbe `ereignis`: Sie zählen als eine Nennung. Schreib dann im Thema nichts, was nach mehreren Fällen klingt. Gruppen zählen Personen und stehen nur ab drei Personen, wenn keine Gruppe vollständig ist. Ordne die Themen jedes Rasters nach Nennungen, bei Gleichstand nach Personen.
+3. Zähle Nennungen, Personen und Gruppen nach `schema.md`. Sagt eine Person in mehreren Quellen dasselbe zum selben Ereignis oder Anliegen, gib diesen Belegen dasselbe `ereignis`: Sie zählen als eine Nennung. Schreib dann im Thema nichts, was nach mehreren Fällen klingt. Gruppen zählen Personen, stehen nur ab drei Personen, wenn keine Gruppe vollständig ist, und erscheinen nur auf der Teamleitungs-Seite. Ordne die Themen jedes Rasters nach Nennungen, bei Gleichstand nach Personen.
 4. Jede Nennung bekommt einen Beleg: Quelle, Runde, Kürzel, wörtliches Zitat. Die Belege sieht nur die Teamleitung.
 5. Zähle in den Freitexten positive, negative und neutrale Äußerungen zur Arbeit mit AI und vermerke, welche Texte du wie gezählt hast (`stimmung.texte`).
 6. **Gelöst:** Stand ein Thema einer früheren Runde unter Sorgen oder Problemen, gibt es jetzt einen Beleg, dass es nicht mehr besteht, und keinen Gegenbeleg in dieser Runde, trag es unter `geloest` ein. Eine Verbesserung ist kein „gelöst“. Im Zweifel nicht gelöst.
@@ -62,9 +62,10 @@ Schreib `tldr`: zwei bis fünf kurze Sätze zu den wichtigsten Entwicklungen die
 ## Schritt 8 · Schreiben
 
 1. `runden/runde-NN/runde.json` nach [schema.md](schema.md).
-2. `runden/runde-NN/auswertung.md`: dieselbe Auswertung lesbar, mit allen Belegen. Gliederung: Zusammenfassung · Quellen · Kriterien · Raster · Gelöst · Hypothesen · Rückblick · Vorschläge · Zielvorschlag.
-3. `input/runde-NN/feedback.md` aus `vorlagen/feedback.md` anlegen, mit den Titeln der Vorschläge und dem Zielvorschlag. Die Teamleitung ergänzt es im Gespräch mit dem Team.
-4. Führe `python3 scripts/seiten.py` und `python3 scripts/pruefen.py` aus. Meldet die Prüfung Fehler, behebe sie in `runde.json` und prüfe erneut.
+2. `runden/runde-NN/auswertung.md`: dieselbe Auswertung lesbar, mit allen Belegen. Gliederung: Zusammenfassung · Blick von außen · Quellen · Kriterien · Raster · Gelöst · Hypothesen · Rückblick · Vorschläge · Zielvorschlag.
+3. **Blick von außen.** Starte den Agenten `teamentwickler` (`.claude/agents/teamentwickler.md`) mit der Rundennummer. Er bekommt die gerade geschriebene Runde nur über `scripts/ohne_belege.py`, also ohne Belege, und antwortet mit drei Vorschlägen als JSON. Übernimm sie unverändert als `blick_von_aussen` in `runde.json` und in `auswertung.md`. Formuliere sie nicht um: Es ist ein zweiter Blick, nicht deiner. Verstößt ein Vorschlag gegen Regel 7, starte den Agenten noch einmal und nenne ihm die Stelle.
+4. `input/runde-NN/feedback.md` aus `vorlagen/feedback.md` anlegen, mit den Titeln der Vorschläge und dem Zielvorschlag. Die Teamleitung ergänzt es im Gespräch mit dem Team.
+5. Führe `python3 scripts/seiten.py` und `python3 scripts/pruefen.py` aus. Meldet die Prüfung Fehler, behebe sie in `runde.json` und prüfe erneut.
 
 ## Schritt 9 · Abschluss
 

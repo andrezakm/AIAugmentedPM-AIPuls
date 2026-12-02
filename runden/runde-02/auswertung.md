@@ -7,7 +7,21 @@ Zeitraum: 2026-09-07 bis 2026-09-18. Erstellt mit `/puls-runde`, Entscheidungen 
 - Der neue Kanal wird genutzt: Austausch ist zum ersten Mal messbar, 3 von 5 Fragen bekamen eine Antwort. · Grundlage: V1-1, austausch, H2-3
 - Aus der allgemeinen Unsicherheit über Daten sind drei konkrete Fragen geworden, die bei der zuständigen Stelle liegen. · Grundlage: P2-1, F2-7, V1-2
 - Neu ist der Zeitaufwand beim Prüfen von erzeugtem Code. Die Sorge, Fehler darin zu übersehen, bestand schon in Runde 1. · Grundlage: P2-2, S2-1, H2-2
-- Zwei Drittel der geteilten Beispiele kommen aus der Entwicklung. Vermutlich fehlen passende Beispiele für andere Arbeit. (Vermutung) · Grundlage: H2-1, W2-2
+- Was funktioniert, ist vor allem, Code und Fehlermeldungen erklären zu lassen. Das beschreiben drei Personen. · Grundlage: F2-1
+- Zwei Drittel der geteilten Beispiele betreffen Code. Vermutlich fehlen passende Beispiele für andere Arbeit. (Vermutung) · Grundlage: H2-1, P2-5
+
+## Blick von außen
+
+Vom Agenten `teamentwickler`, unverändert übernommen.
+
+**Offene Fragen sichtbar mitführen** · Ihr könntet eine kurze Liste offener Fragen anlegen, in der unbeantwortete Fragen aus dem Kanal und die Fragen an die zuständige Stelle stehen. Im Retro-Slot schaut ihr zwei Minuten darauf, was inzwischen beantwortet ist und wer eine offene Frage übernimmt.
+Warum: Von außen fällt auf, dass gerade die Erlaubnis-Fragen offen geblieben sind, während andere Fragen im Kanal eine Antwort bekamen. Dazu liegen drei Datenfragen noch bei der zuständigen Stelle. Die Annahme ist, dass solche Fragen leicht untergehen, wenn sie an keiner Stelle gemeinsam im Blick sind, und dass ein Teil der verbleibenden Unklarheit an ihnen hängt. · Grundlage: H2-3, F2-7, P2-1, P1-4, klarheit
+
+**Im Retro-Slot erzählen, was nicht geklappt hat** · Ihr könntet im Retro-Slot fünf Minuten dafür reservieren, dass erzählt wird, was mit AI nicht funktioniert hat, mündlich, freiwillig und ohne Vorgabe. Was davon hilfreich ist, darf jemand danach im Kanal teilen, muss es aber nicht.
+Warum: Das feste Format für den Kanal hat das Team abgelehnt, damit der Kanal locker bleibt. Anders als dort geht es hier um einen Gesprächsmoment ohne Format und außerhalb des Kanals. Seit Runde 1 gibt es den Wunsch, ausprobieren zu dürfen, auch wenn etwas nicht klappt, und die Sorge, dabei etwas falsch zu machen. Im Kanal sind bisher vor allem gelungene Beispiele zu sehen. · Grundlage: W1-3, S1-3, V2-3, H1-2, austausch
+
+**Gemeinsam über den Stimmungs-Check sprechen** · Ihr könntet im Retro-Slot kurz und gemeinsam besprechen, was das Antworten auf den Stimmungs-Check leichter machen würde, etwa Zeitpunkt oder Länge. Niemand wird einzeln angesprochen oder erinnert.
+Warum: Beim Stimmungs-Check sind 31 von 80 möglichen Antworten eingegangen, also weniger als die Hälfte, und davon 12 mit Text. Die Zuversicht dieser Runde stützt sich damit auf einen kleinen Ausschnitt. Ob das an der Form des Checks liegt oder an etwas anderem, lässt sich von außen nicht sagen. Das Team kann es selbst klären. · Grundlage: zuversicht, H2-2
 
 ## Quellen
 
@@ -61,6 +75,9 @@ Rücklauf Stimmungs-Check: 31 von 80 möglichen Antworten (39 %).
 - DEV2, retro-slot: „Die Doku war mehr Arbeit als gedacht.“
 - DEV2, stimmung: „Viel Nacharbeit bei der Doku.“
 
+**P2-5 · Die geteilten Beispiele passen nicht zu jeder Arbeit** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
+- DS, retro-slot: „Die Beispiele sind fast alle Code. Für mich ist da wenig dabei.“
+
 
 ## Was funktioniert
 
@@ -102,20 +119,17 @@ Rücklauf Stimmungs-Check: 31 von 80 möglichen Antworten (39 %).
 **W2-1 · Abläufe Schritt für Schritt sehen, nicht nur Ergebnisse** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
 - PM2, retro-slot: „Ich würde gern mal sehen, wie jemand das Schritt für Schritt macht“
 
-**W2-2 · Beispiele für Arbeit außerhalb von Code** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
-- DS, retro-slot: „Die Beispiele sind fast alle Code. Für mich ist da wenig dabei.“
-
 ## Gelöst
 
 Keine gelösten Themen in dieser Runde.
 
 ## Hypothesen
 
-**H2-1** · Beobachtung: 6 von 9 Beispielen im Kanal kommen aus der Entwicklung. Im Retro-Slot fällt der Satz, die Beispiele seien fast alle Code.
-Hypothese: Für Arbeit außerhalb von Code fehlen passende Beispiele. Das könnte erklären, warum von dort wenige Beispiele kommen.
-Prüfung: In den Pairing-Stunden gezielt Abläufe für Arbeit außerhalb von Code zeigen und in Runde 3 zählen, aus welchen Gruppen Beispiele kommen.
+**H2-1** · Beobachtung: 6 von 9 Beispielen im Kanal betreffen Code. Eine Person sagt, für ihre Arbeit sei wenig dabei.
+Hypothese: Für Arbeit ohne Code fehlen passende Beispiele.
+Prüfung: In den Pairing-Stunden auch Abläufe ohne Code zeigen und in Runde 3 zählen, wie viele geteilte Beispiele Code betreffen und wie viele nicht.
 
-**H2-2** · Beobachtung: Zuversicht steht bei 3,0, gemessen erstmals mit dem Stimmungs-Check. Eine Person nennt das Review von erzeugtem Code dreimal als Problem. Eine andere beschreibt einen vergessenen Rollback, der noch rechtzeitig auffiel.
+**H2-2** · Beobachtung: Zuversicht steht bei 3,0, gemessen erstmals mit dem Stimmungs-Check. Eine Person beschreibt in drei Quellen, dass das Review von erzeugtem Code viel Zeit kostet. Eine andere beschreibt einen vergessenen Rollback, der noch rechtzeitig auffiel.
 Hypothese: Ein Teil der gewonnenen Zeit geht im Review verloren, weil es keine gemeinsame Art gibt, erzeugten Code zu prüfen.
 Prüfung: Eine kurze Review-Checkliste ausprobieren und in Runde 3 zählen, wie oft das Review als Problem genannt wird und von wie vielen Personen.
 
@@ -148,8 +162,8 @@ Entscheidung des Teams: abgelehnt. Der Kanal soll locker bleiben, sonst postet n
 
 ## Ziel
 
-Zielvorschlag des Systems: Das Ziel beibehalten und ergänzen: Jede Rolle hat mindestens einen Ablauf mit AI, der im Alltag funktioniert. (Der Entwurf der Teamregel klärt viele Datenfragen, drei liegen bei der zuständigen Stelle. Im Kanal sieht man, wer was ausprobiert. Offen ist, dass zwei Drittel der geteilten Beispiele aus der Entwicklung kommen.)
+Zielvorschlag des Systems: Das Ziel beibehalten und ergänzen: Jede Gruppe hat mindestens einen Ablauf mit AI, der im Alltag funktioniert. (Der Entwurf der Teamregel klärt viele Datenfragen, drei liegen bei der zuständigen Stelle. Im Kanal sieht man, wer was ausprobiert. Offen ist, dass zwei Drittel der geteilten Beispiele Code betreffen.)
 
 **Ziel des Teams** (entschieden am 2026-09-21, übernommen, Vorziel: ergänzt):
 
-> Bis Anfang Oktober weiß jede und jeder im Team, was mit welchen Daten erlaubt ist. Und wir sehen voneinander, wer was ausprobiert. Neu: Jede Rolle hat mindestens einen Ablauf mit AI, der im Alltag funktioniert.
+> Bis Anfang Oktober weiß jede und jeder im Team, was mit welchen Daten erlaubt ist. Und wir sehen voneinander, wer was ausprobiert. Neu: Jede Gruppe hat mindestens einen Ablauf mit AI, der im Alltag funktioniert.

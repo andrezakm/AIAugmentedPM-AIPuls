@@ -355,6 +355,27 @@
       },
       {
         "id": "F1-2",
+        "thema": "Texte und erste Entwürfe",
+        "nennungen": 2,
+        "personen": 2,
+        "gruppen": {},
+        "belege": [
+          {
+            "quelle": "interview-02",
+            "person": "DS",
+            "zitat": "Das ging gut.",
+            "runde": 1
+          },
+          {
+            "quelle": "startumfrage",
+            "person": "PM1",
+            "zitat": "Für Texte klappt es gut",
+            "runde": 1
+          }
+        ]
+      },
+      {
+        "id": "F1-3",
         "thema": "Zusammenfassungen von Gesprächen und Threads",
         "nennungen": 2,
         "personen": 2,
@@ -373,33 +394,18 @@
             "runde": 1
           }
         ]
-      },
-      {
-        "id": "F1-3",
-        "thema": "Texte und erste Entwürfe",
-        "nennungen": 1,
-        "personen": 1,
-        "gruppen": {},
-        "belege": [
-          {
-            "quelle": "interview-02",
-            "person": "DS",
-            "zitat": "Das ging gut.",
-            "runde": 1
-          }
-        ]
       }
     ],
     "wuensche": [
       {
         "id": "W1-1",
         "thema": "Sehen, was andere im Team ausprobieren, mit Beispielen aus dem Alltag",
-        "nennungen": 4,
-        "personen": 4,
+        "nennungen": 3,
+        "personen": 3,
         "gruppen": {
           "Entwicklung": 1,
           "Produkt": 1,
-          "Weitere": 2
+          "Weitere": 1
         },
         "belege": [
           {
@@ -426,12 +432,6 @@
             "person": "PM2",
             "zitat": "Ich bräuchte Beispiele, die wirklich in unserem Alltag funktionieren.",
             "ereignis": "beispiele",
-            "runde": 1
-          },
-          {
-            "quelle": "interview-02",
-            "person": "DS",
-            "zitat": "es wäre gut zu sehen, wie andere Designer das machen",
             "runde": 1
           }
         ]
@@ -488,6 +488,21 @@
       },
       {
         "id": "W1-4",
+        "thema": "Beispiele von Menschen mit ähnlicher Arbeit",
+        "nennungen": 1,
+        "personen": 1,
+        "gruppen": {},
+        "belege": [
+          {
+            "quelle": "interview-02",
+            "person": "DS",
+            "zitat": "es wäre gut zu sehen, wie andere Designer das machen",
+            "runde": 1
+          }
+        ]
+      },
+      {
+        "id": "W1-5",
         "thema": "Jemand zeigt einen Ablauf, der für die eigene Arbeit funktioniert",
         "nennungen": 1,
         "personen": 1,
@@ -502,7 +517,7 @@
         ]
       },
       {
-        "id": "W1-5",
+        "id": "W1-6",
         "thema": "Wissen, wen man fragen kann",
         "nennungen": 1,
         "personen": 1,
@@ -517,7 +532,7 @@
         ]
       },
       {
-        "id": "W1-6",
+        "id": "W1-7",
         "thema": "Eine gemeinsame Art, AI-Code zu prüfen",
         "nennungen": 1,
         "personen": 1,
@@ -543,15 +558,15 @@
     },
     {
       "id": "H1-2",
-      "beobachtung": "Fünf Nennungen wünschen sich, voneinander zu sehen, was funktioniert. Austausch ist in dieser Runde nicht messbar, weil es keinen AI-Kanal gibt.",
+      "beobachtung": "Drei Personen wünschen sich, voneinander zu sehen, was funktioniert. Austausch ist in dieser Runde nicht messbar, weil es keinen AI-Kanal gibt.",
       "hypothese": "Im Team wird schon mehr ausprobiert, als sichtbar ist.",
       "pruefung": "Einen AI-Kanal eröffnen und in Runde 2 zählen, wie viele Beispiele geteilt werden. Im Retro-Slot zusätzlich fragen, was ausprobiert, aber nicht geteilt wurde."
     },
     {
       "id": "H1-3",
-      "beobachtung": "Was schon funktioniert, sind vor allem Tests und Code verstehen. Gewünscht werden Beispiele, die im eigenen Alltag funktionieren, von vier Personen aus allen Gruppen.",
+      "beobachtung": "Was schon funktioniert, sind vor allem Tests und Code verstehen. Drei Personen wünschen sich Beispiele, die im eigenen Alltag funktionieren.",
       "hypothese": "Die bekannten Beispiele passen kaum zur Arbeit außerhalb der Entwicklung.",
-      "pruefung": "Im AI-Kanal beobachten, aus welchen Gruppen Beispiele kommen."
+      "pruefung": "Im Retro-Slot fragen, ob unter den geteilten Beispielen eines für die eigene Arbeit passt."
     }
   ],
   "rueckblick": [],
@@ -593,7 +608,7 @@
   },
   "tldr": [
     {
-      "satz": "Die häufigste Unsicherheit ist, was mit Daten erlaubt ist. Sie kommt aus allen Gruppen.",
+      "satz": "Die häufigste Unsicherheit ist, was mit Daten erlaubt ist. Sie kommt von sechs der acht Personen.",
       "grundlage": [
         "P1-1",
         "klarheit"
@@ -631,6 +646,46 @@
         "H1-2"
       ],
       "vermutung": true
+    }
+  ],
+  "blick_von_aussen": [
+    {
+      "titel": "Gemeinsam festhalten, wie AI-Ergebnisse geprüft werden",
+      "was": "Ihr könntet in einer Retro 20 Minuten lang sammeln, wie jede Person heute ein AI-Ergebnis prüft, bevor sie es weiterverwendet. Daraus könnten drei kurze Prüffragen entstehen, die ihr zwei Wochen lang ausprobiert.",
+      "warum": "Die größte Sorge sind falsche oder erfundene Inhalte, und sie kommt auch von denen, die AI oft nutzen. Dazu passt der Wunsch nach einer gemeinsamen Art zu prüfen und die Nacharbeit an generischen Ergebnissen. Von außen sieht es so aus, als prüfe bisher jede Person für sich; das ist eine Annahme, die die Sammlung selbst bestätigen oder widerlegen würde.",
+      "grundlage": [
+        "S1-1",
+        "H1-1",
+        "W1-7",
+        "P1-3",
+        "S1-3"
+      ]
+    },
+    {
+      "titel": "Eine wechselnde Ansprechperson für Fragen im Kanal vereinbaren",
+      "was": "Ihr könntet ausmachen, dass in jedem Sprint eine andere Person darauf achtet, dass Fragen im neuen AI-Kanal innerhalb eines Tages eine Antwort oder einen Hinweis bekommen, an wen sie gehen. Sie muss die Antwort nicht selbst wissen.",
+      "warum": "Der Kanal ist beschlossen und bewusst ohne Pflicht zu posten. Das schafft einen Ort für Fragen, aber noch niemanden, der darauf achtet, dass sie nicht liegen bleiben. Zwei Personen vermissen eine feste Stelle für Fragen, eine weiß nicht, wen sie fragen kann. Die Rolle wechselt, damit sie nicht an einer Person hängt.",
+      "grundlage": [
+        "P1-4",
+        "W1-6",
+        "V1-1",
+        "H1-2"
+      ]
+    },
+    {
+      "titel": "Eine gemeinsame Ausprobier-Stunde mit eigenen Aufgaben",
+      "was": "Ihr könntet eine Stunde im Sprint festlegen, in der alle zur gleichen Zeit eine kleine Aufgabe aus der eigenen Arbeit mit AI versuchen, und danach zehn Minuten erzählen, was geklappt hat und was nicht. Anders als die zurückgestellte Pairing-Stunde zeigt dabei niemand einen fertigen Ablauf vor, und es ist ein einmaliger Termin statt einer wöchentlichen Verpflichtung.",
+      "warum": "Die bekannten Beispiele drehen sich vor allem um Tests und Code, mehrere Personen wünschen sich Beispiele aus ihrem eigenen Alltag und Raum zum Ausprobieren, auch wenn etwas misslingt. Das Team hat die Pairing-Stunde als zu viel auf einmal zurückgestellt; eine einzelne gemeinsame Stunde ist kleiner und lässt sich nach zwei Wochen wieder verwerfen.",
+      "grundlage": [
+        "H1-3",
+        "W1-1",
+        "W1-3",
+        "W1-4",
+        "W1-5",
+        "F1-1",
+        "V1-3",
+        "nutzung"
+      ]
     }
   ],
   "ziel": {

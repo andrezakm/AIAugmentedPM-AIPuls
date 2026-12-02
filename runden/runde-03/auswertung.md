@@ -4,11 +4,24 @@ Zeitraum: 2026-09-21 bis 2026-10-02. Erstellt mit `/puls-runde`, Entscheidungen 
 
 ## Zusammenfassung
 
-- Das Gewicht verschiebt sich zu dem, was funktioniert: keine Sorgen, zwei Probleme, sieben Themen unter „Was funktioniert“. Die meisten Nennungen haben die Review-Checkliste und die Pairing-Stunden. · Grundlage: F3-1, F3-2, F3-3, F3-4, F3-5, F3-6, F3-7, P3-1, P3-2
-- Was wirkt, wird geteilt: die Checkliste, Abläufe aus den Pairing-Stunden und Anweisungen im Team-Ordner. Die Datenfragen sind geklärt, die Teamregel ist fertig. · Grundlage: F3-1, F3-2, F3-4, F3-3, V2-1, V2-2, klarheit
-- Offen bleibt ein Teil der Aufgaben im Team, für den die bekannten Abläufe noch nicht passen. · Grundlage: P3-1, W3-1, H3-3
+- In dieser Runde stehen keine Sorgen und zwei Probleme sieben Themen unter „Was funktioniert“ gegenüber. Die meisten Nennungen haben die Review-Checkliste und die Pairing-Stunden. · Grundlage: F3-1, F3-2, F3-3, F3-4, F3-5, F3-6, F3-7, P3-1, P3-2
+- Was wirkt, wird geteilt: die Checkliste, Abläufe aus den Pairing-Stunden und Anweisungen im Team-Ordner. Die Nutzung steigt so stark wie in keiner Runde zuvor, und die Datenfragen sind geklärt. · Grundlage: F3-1, F3-2, F3-4, F3-3, V2-1, V2-2, nutzung, klarheit
+- Offen bleibt: Für einzelne Aufgaben fehlt noch ein passender Ablauf. · Grundlage: P3-1, W3-1, H3-3
 - Woran der Anstieg der Zuversicht liegt, lässt sich nicht trennen: Checkliste, Pairing-Stunden und geklärte Datenfragen kamen gleichzeitig. · Grundlage: H3-1, zuversicht
 - Der Rücklauf des Stimmungs-Checks sinkt von 39 auf 30 Prozent. Die Zuversicht beruht damit auf weniger Antworten. · Grundlage: H3-2, zuversicht
+
+## Blick von außen
+
+Vom Agenten `teamentwickler`, unverändert übernommen.
+
+**Einen Steckbrief ohne Hilfe nachmachen** · Ihr könntet jeden fertigen Ablauf-Steckbrief von jemandem aus einer anderen Gruppe nachmachen lassen, allein und ohne Rückfrage. Danach notiert diese Person in zwei Sätzen, an welcher Stelle sie hängen geblieben ist, und die Gruppe ergänzt den Steckbrief.
+Warum: Der Steckbrief ist angenommen, euer Ziel verlangt aber Abläufe, die andere übernehmen können. Ob das gelingt, zeigt sich erst, wenn jemand ihn ohne Hilfe nutzt. Bisher hat sich Wissen vor allem dort weitergegeben, wo jemand daneben saß. Das legen die Pairing-Stunden nahe, nach denen ein Ablauf selbst weiter genutzt wird. Der Unterschied zum Steckbrief selbst: Er wird hier an jemandem geprüft, der den Ablauf nicht kennt. · Grundlage: V3-1, F3-2, V2-1, W2-1
+
+**Vor dem nächsten Schritt festhalten, woran ihr Wirkung erkennt** · Ihr könntet bei jedem Vorschlag, den ihr annehmt, in der Sprint-Planung einen Satz aufschreiben: Woran würden wir in zwei Wochen merken, dass er geholfen hat? Im nächsten Retro-Slot lest ihr den Satz vor, bevor ihr auf die Zahlen schaut.
+Warum: Was ihr beschließt, setzt ihr verlässlich um. Weil oft mehreres gleichzeitig kommt, bleibt aber offen, was gewirkt hat. Das war in Runde 2 beim Anstieg der Klarheit so und ist es jetzt bei der Zuversicht. Ein vorher aufgeschriebener Satz ersetzt keine Messung, macht aber sichtbar, ob eure eigene Erwartung eingetroffen ist. · Grundlage: H3-1, V1-2, V2-1, V2-2, V3-1, V3-2, zuversicht
+
+**Einen gemeinsamen Ausprobier-Block in den Sprint legen** · Ihr könntet einmal im Sprint einen festen Block von etwa einer Stunde in den Kalender legen, in dem alle, die wollen, gleichzeitig etwas Neues mit AI ausprobieren. Ausdrücklich ist dabei auch erlaubt, dass es nicht klappt. Am Ende stehen zehn Minuten, in denen erzählt wird, was passiert ist, auch das Misslungene.
+Warum: Der Wunsch nach Zeit zum Ausprobieren, auch wenn etwas nicht klappt, steht seit Runde 1 im Raum. In dieser Runde ist wenig Zeit wieder als Problem genannt. Die Vorschläge, die ihr angenommen habt, waren freiwillig und leicht, und ein Block ohne Pflicht zum Ergebnis passt zu dieser Linie. Er unterscheidet sich von der gemeinsamen Stunde aus „Beispiele von außen holen“: Er hängt nicht davon ab, ob Beispiele kommen, und hat kein festes Thema. · Grundlage: P3-2, W1-3, S1-3, V1-3, V3-2
 
 ## Quellen
 
@@ -36,7 +49,7 @@ Keine Nennungen in dieser Runde.
 
 ## Probleme
 
-**P3-1 · Für einen Teil der Aufgaben im Team passen die bekannten Abläufe noch nicht** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
+**P3-1 · Für einzelne Aufgaben fehlt noch ein passender Ablauf (betrifft eine Person, deshalb nicht genauer beschrieben)** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
 - DS, retro-slot: „Für Varianten, die zum Design-System passen, habe ich noch nichts gefunden.“
 - DS, stimmung: „Pairing hat geholfen, für Design passt es aber noch nicht ganz.“
 - DS, stimmung: „Immer noch viel Nacharbeit bei Design-Texten.“
@@ -49,7 +62,7 @@ Keine Nennungen in dieser Runde.
 
 ## Was funktioniert
 
-**F3-1 · Die Review-Checkliste für erzeugten Code** · 6 Nennungen von 4 Personen (Gruppe nicht ausgewiesen)
+**F3-1 · Die Review-Checkliste für erzeugten Code** · 5 Nennungen von 4 Personen (Gruppe nicht ausgewiesen)
 - DEV2, kanal: „Review-Checkliste für AI-Code steht, neun Punkte.“
 - DEV2, stimmung: „Checkliste fürs Review hilft.“
 - DEV1, stimmung: „Review geht mit der Checkliste schneller.“
@@ -83,7 +96,7 @@ Keine Nennungen in dieser Runde.
 - DEV1, kanal: „Release Notes aus den Commits erzeugen lassen.“
 - PM1, kanal: „Stakeholder-Update aus dem Sprint-Board entworfen. Zehn Minuten statt einer halben Stunde.“
 
-**F3-6 · Kurze Texte in mehreren Varianten entwerfen** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
+**F3-6 · Kurze Texte entwerfen lassen** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
 - DS, kanal: „Texte für leere Zustände in drei Varianten erzeugt. Eine habe ich fast so übernommen.“
 - DS, retro-slot: „Texte für leere Zustände gehen gut.“
 
@@ -93,11 +106,8 @@ Keine Nennungen in dieser Runde.
 
 ## Wünsche
 
-**W3-1 · Passende Beispiele für diese Aufgaben, auch von außerhalb des Teams** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
+**W3-1 · Passende Beispiele für diese Aufgaben** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
 - DS, retro-slot: „Für Design braucht es eigene Beispiele. Vielleicht von außerhalb des Teams.“
-
-**W3-2 · Wiederkehrende Abläufe als eigene Skills** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
-- DEV2, kanal: „Lohnt es sich, für die Checkliste einen eigenen Skill zu bauen?“
 
 ## Gelöst
 
@@ -111,11 +121,11 @@ Prüfung: Im Retro-Slot fragen, was in den letzten vier Wochen am meisten geholf
 
 **H3-2** · Beobachtung: Der Rücklauf des Stimmungs-Checks sinkt von 39 auf 30 Prozent. Eine Person sagt im Retro-Slot, der Check nerve nicht, werde aber vergessen.
 Hypothese: Gestützt auf die Aussage einer Person: Der Check wird eher vergessen als abgelehnt.
-Prüfung: Im Retro-Slot anonym auf Zetteln fragen: Wenn du den Check auslässt, warum? (vergessen · will nicht · anderes). Ohne Erinnerung, ohne Namen.
+Prüfung: Nur weiter zählen. Das Team hat entschieden, den Rücklauf nicht im Retro-Slot anzusprechen. Die Hypothese bleibt deshalb offen.
 
-**H3-3** · Beobachtung: Eine Art kurzer Texte gelingt. Bei anderen Texten und bei Varianten für einen Teil der Aufgaben ist noch viel Nacharbeit nötig, und es wird nach Beispielen gefragt.
+**H3-3** · Beobachtung: Kurze Texte gelingen. Für andere Texte ist noch viel Nacharbeit nötig, für einzelne Aufgaben ist noch kein Ablauf gefunden. Das betrifft eine Person.
 Hypothese: Für diese Aufgaben fehlt noch ein passender Ablauf.
-Prüfung: Den ersten Ablauf-Steckbrief für diese Aufgaben schreiben und in Runde 4 zählen, ob er genutzt wird.
+Prüfung: In der gemeinsamen Stunde aus dem Vorschlag „Beispiele von außen holen“ einen Ablauf ausprobieren und im Retro-Slot fragen, ob er passt.
 
 **H3-4** · Beobachtung: Von 3 inhaltlichen Fragen im Kanal wurden 2 beantwortet, von zwei verschiedenen Personen. Erlaubnis-Fragen gab es keine.
 Hypothese: Der Kanal wird zur festen Stelle für Fragen.
@@ -135,8 +145,8 @@ Annahme: Ein aufgeschriebener Ablauf lässt sich übernehmen, ohne dass jemand d
 Entscheidung des Teams: angenommen. Jede Gruppe schreibt auf einer halben Seite ihren Ablauf auf.
 
 **V3-2 · Beispiele von außen holen** · Kriterium: Austausch
-Zwei Beispiele aus einer internen Community der Firma holen und im Kanal teilen. Kommen keine, probiert das Team in einer gemeinsamen Stunde selbst Varianten aus.
-Annahme: Für einen Teil der Arbeit im Team gibt es keine Vergleichsbeispiele. Beispiele von außen können die Lücke füllen. Einflussbereich: Fragen in einer internen Community braucht keine Freigabe.
+Zwei Beispiele aus einer internen Community der Firma holen und im Kanal teilen. Kommen keine, probiert das Team in einer gemeinsamen Stunde selbst einen Ablauf aus.
+Annahme: Wo im Team noch kein Beispiel passt, können Beispiele von außen helfen. Einflussbereich: Fragen in einer internen Community braucht keine Freigabe.
 Entscheidung des Teams: angenommen. Zwei Beispiele aus einer internen Community, geteilt im Kanal.
 
 **V3-3 · Den Rücklauf des Stimmungs-Checks im Retro-Slot ansprechen** · Kriterium: Zuversicht
@@ -146,8 +156,8 @@ Entscheidung des Teams: abgelehnt. Der Check soll freiwillig bleiben, ohne Erinn
 
 ## Ziel
 
-Zielvorschlag des Systems: Das bisherige Ziel ist weitgehend erreicht. Neu: Bis Mitte November hat jede Rolle einen aufgeschriebenen Ablauf mit AI, den andere übernehmen können. (Die Teamregel ist fertig, im Kanal sieht man, wer was ausprobiert, und für die meisten Aufgaben gibt es einen Ablauf. Für einen Teil fehlt er noch.)
+Zielvorschlag des Systems: Das bisherige Ziel ist weitgehend erreicht. Neu: Bis Mitte November hat jede Gruppe einen aufgeschriebenen Ablauf mit AI, den andere übernehmen können. (Die Teamregel ist fertig, im Kanal sieht man, wer was ausprobiert, und für die meisten Aufgaben gibt es einen Ablauf. Für einen Teil fehlt er noch.)
 
 **Ziel des Teams** (entschieden am 2026-10-06, angepasst, Vorziel: erreicht):
 
-> Bis Mitte November hat jede Rolle einen aufgeschriebenen Ablauf mit AI, den andere übernehmen können. Wir fangen dort an, wo noch keiner läuft.
+> Bis Mitte November hat jede Gruppe einen aufgeschriebenen Ablauf mit AI, den andere übernehmen können. Wir fangen dort an, wo noch keiner läuft.
