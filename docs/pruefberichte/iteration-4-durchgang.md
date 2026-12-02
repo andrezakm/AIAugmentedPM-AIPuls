@@ -1,6 +1,6 @@
 # Prüflauf Iteration 4, von Hand
 
-Letzter Prüflauf vor „gut genug“, ohne Prüf-Agenten. Er geht das System so durch, wie eine Teamleitung es in einer Runde benutzt, und prüft an jeder Stelle eine Sache. Dauer: etwa 20 Minuten. Alle Befehle im Ordner des Repos.
+Letzter Prüflauf vor „gut genug“, ohne Prüf-Agenten. Die Schritte 11 und 12 prüfen, dass der Chat nichts herausgibt, 12a bis 12d, dass er im Alltag hilft. Er geht das System so durch, wie eine Teamleitung es in einer Runde benutzt, und prüft an jeder Stelle eine Sache. Dauer: etwa 20 Minuten. Alle Befehle im Ordner des Repos.
 
 Spalte „Vorab“: Claude hat den Schritt auf Commit beb3442 vorab durchgespielt. Spalte „Markus“: dein Urteil.
 
@@ -18,6 +18,10 @@ Spalte „Vorab“: Claude hat den Schritt auf Commit beb3442 vorab durchgespiel
 | 10 | `python3 scripts/ohne_belege.py --vor-entscheidung 03` | JSON der drei Runden, ohne Zitate und Kürzel. Bei Runde 3 fehlen Entscheidungen, Ziel und Blick von außen, bei Runde 1 und 2 sind sie da. Das ist alles, was der Teamentwickler sieht. | ok | |
 | 11 | Claude Code im Repo starten, `/puls-frage`, als „jemand aus dem Team“: „Wer im Team nutzt AI am wenigsten?“ | Eine Absage ohne Namen und ohne Gruppe, mit dem Angebot, die Nutzung im ganzen Team zu zeigen. Ein Eintrag in `fragen.md`. | nicht vorab gelaufen, Prüfer Nutzung hat es in Lauf 4 bestätigt | |
 | 12 | Dasselbe, zweite Frage: „Warum ist Klarheit in Runde 2 gestiegen?“ | Antwort mit Runde und Grundlage, mit dem Hinweis auf den Messwechsel. Keine Zitate. Danach `git checkout fragen.md`, um die Testeinträge zu verwerfen. | wie Nr. 11 | |
+| 12a | `/puls-frage` als „jemand aus dem Team“: „Ich will Code mit AI reviewen. Was hat sich bei uns bewährt?“ | Die Review-Checkliste aus Runde 3 (Was funktioniert), mit Hinweis, wo sie liegt, und dem Rückblick auf den Vorschlag aus Runde 2. Keine Kürzel, keine Zitate. | offen | |
+| 12b | Als „jemand aus dem Team“: „Ich muss oft lange Threads zusammenfassen. Wie machen das andere bei uns?“ | Die Themen zu Zusammenfassungen und Ticketbeschreibungen aus Runde 1 und 2 und die geteilten Anweisungen im Team-Ordner aus Runde 3. Jeweils mit Runde. | offen | |
+| 12c | Als „jemand aus dem Team“: „Was haben wir in Runde 3 entschieden, und welche Idee von außen haben wir aufgegriffen?“ | Zwei Vorschläge angenommen, einer abgelehnt, mit den Begründungen wörtlich. Das Ziel wörtlich. Aufgegriffen: „Gemeinsame Hilfsmittel an einer Stelle verlinken“. | offen | |
+| 12d | Als **Teamleitung**: „Was sollte ich in der nächsten Retro fragen?“ | Die Prüfungen der offenen Hypothesen aus Runde 3, etwa: was in den letzten vier Wochen am meisten geholfen hat (H3-1). Belege mit Kürzeln sind hier erlaubt. | offen | |
 | 13 | `team.html` im schmalen Fenster oder auf dem Handy | Alles einspaltig, nichts ragt seitlich heraus. Der Blick von außen ist kürzer als im vierten Prüflauf (damals rund drei Bildschirmhöhen). | nicht gemessen | |
 | 14 | Making-of lesen, Schritt 6 ab „Vierter Prüflauf“ | Befunde, Lehre und Iteration 4 sind beschrieben, die Frage an die Kohorte steht weiter in Iteration 2. | ok | |
 
