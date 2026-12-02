@@ -1,6 +1,6 @@
 # AI-Puls
 
-Ein Claude-Code-Projekt, das alle zwei Wochen sichtbar macht, wo das eigene Team beim Thema AI steht. Entstanden als Lösung zum Abschluss-Workshop von Kohorte 4 des Kurses „AI-Augmented Product Management“ (überproduct academy). Wie es entstanden ist, steht in [docs/making-of.html](docs/making-of.html).
+Ein Claude-Code-Projekt, das alle zwei Wochen sichtbar macht, wo das eigene Team beim Thema AI steht. Entstanden als Lösung zum Abschluss-Workshop von Kohorte 4 des Kurses „AI-Augmented Product Management“ (überproduct academy). Wie es funktioniert, steht in [docs/so-funktioniert-es.md](docs/so-funktioniert-es.md), wie es entstanden ist, in [docs/making-of.html](docs/making-of.html).
 
 Das Repo enthält ein **erfundenes Beispielteam** mit drei Runden. Öffne `output/team.html` im Browser, um das Ergebnis zu sehen.
 
