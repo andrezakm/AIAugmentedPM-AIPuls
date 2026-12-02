@@ -1,0 +1,354 @@
+<title>AI-Puls im Einsatz</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Space+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+  /* Layout: wie das Making-of. Eine Spalte; oben der Ablauf als Grafik, dann das Protokoll als Zeitleiste, dann die offenen Fragen. Signal v2: Ink, Paper, Blau, Rot, eckig. */
+  :root {
+    --paper: #FAFAF8; --ink: #0B0B0B; --mute: #5E5E66; --rule: #DCDCE0;
+    --blue: #1A4FFF; --red: #E30613; --tint: #EEF1FF; --done: #0B0B0B; --lane: #F1F1EE; --lane2: #FAFAF8;
+    --display: "Big Shoulders Display", Impact, "Arial Narrow", sans-serif;
+    --sans: "Space Grotesk", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    --mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+    --paper: #0E0E10; --ink: #F2F2EE; --mute: #A0A0A8; --rule: #2A2A30;
+    --blue: #6E8BFF; --red: #FF4A55; --tint: #161A2E; --done: #F2F2EE; --lane: #17171A; --lane2: #0E0E10; color-scheme: dark; } }
+  :root[data-theme="dark"] {
+    --paper: #0E0E10; --ink: #F2F2EE; --mute: #A0A0A8; --rule: #2A2A30;
+    --blue: #6E8BFF; --red: #FF4A55; --tint: #161A2E; --done: #F2F2EE; --lane: #17171A; --lane2: #0E0E10; color-scheme: dark; }
+
+  body { background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.6; }
+  .wrap { max-width: 900px; margin: 0 auto; padding-block: 48px 80px;
+    padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  code { font-family: var(--mono); font-size: .88em; }
+
+  header { border-bottom: 6px solid var(--ink); padding-bottom: 28px; display: grid; gap: 14px; }
+  .eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: var(--mute); }
+  h1 { font-family: var(--display); font-weight: 900; font-size: clamp(44px, 9vw, 88px); line-height: .92; text-transform: uppercase; margin: 0; text-wrap: balance; }
+  h1 span { color: var(--blue); }
+  .lede { max-width: 64ch; margin: 0; font-size: 18px; }
+  .status { display: flex; flex-wrap: wrap; gap: 8px 18px; font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
+  .status b { color: var(--red); font-weight: 600; }
+
+  section { margin-top: 56px; }
+  .sec { font-family: var(--display); font-weight: 900; font-size: 40px; line-height: 1; text-transform: uppercase; margin: 0 0 6px; text-wrap: balance; }
+  .sub { color: var(--mute); max-width: 64ch; margin: 0 0 20px; }
+
+  .flowbox { overflow-x: auto; max-width: 100%; border: 2px solid var(--ink); background: var(--paper); }
+  svg.flow { display: block; width: 100%; min-width: 760px; height: auto; }
+  .flow .ph { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; fill: var(--ink); font-weight: 600; }
+  .flow .grid { stroke: var(--rule); stroke-width: 1; }
+  .flow .lane { fill: var(--lane2); }
+  .flow .lane.du, .flow .lane.sk { fill: var(--lane); }
+  .flow .ln { font-family: var(--display); font-weight: 900; font-size: 22px; text-transform: uppercase; fill: var(--ink); }
+  .flow .box { fill: var(--paper); stroke: var(--ink); stroke-width: 1.5; }
+  .flow .box.you { fill: var(--tint); stroke: var(--blue); stroke-width: 2; }
+  .flow .bt { font-family: var(--sans); font-size: 12px; fill: var(--ink); }
+  .flow .bt.mono { font-family: var(--mono); font-size: 11px; }
+  .flow .ar { stroke: var(--ink); stroke-width: 1.5; }
+  .flow .ar.d, .flow .ar.loop { stroke: var(--mute); stroke-dasharray: 4 3; }
+  .flow .lp { font-family: var(--mono); font-size: 11px; fill: var(--mute); }
+  .legend { display: flex; flex-wrap: wrap; gap: 6px 20px; font-family: var(--mono); font-size: 12px; color: var(--mute); margin-top: 10px; }
+  .legend i { display: inline-block; width: 14px; height: 10px; vertical-align: -1px; margin-right: 6px; border: 2px solid var(--blue); background: var(--tint); }
+  .legend i.o { border-color: var(--ink); background: var(--paper); border-width: 1.5px; }
+
+  .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0; border-top: 2px solid var(--ink); }
+  .col { padding: 16px 18px 18px 0; border-bottom: 1px solid var(--rule); min-width: 0; }
+  .col h3 { font-family: var(--mono); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; margin: 0 0 6px; color: var(--blue); }
+  .col p { margin: 0; font-size: 15px; }
+
+  .timeline { list-style: none; margin: 8px 0 0; padding: 0; display: grid; }
+  .step { display: grid; grid-template-columns: 120px 1fr; gap: 0 28px; }
+  .rail { position: relative; padding-top: 4px; }
+  .rail::after { content: ""; position: absolute; top: 34px; bottom: -6px; left: 14px; width: 2px; background: var(--rule); }
+  .step:last-child .rail::after { display: none; }
+  .no { width: 30px; height: 30px; border: 2px solid var(--ink); display: grid; place-items: center; font-family: var(--display); font-weight: 900; font-size: 17px; background: var(--paper); position: relative; z-index: 1; }
+  .step.done .no { background: var(--done); color: var(--paper); }
+  .step.now .no { border-color: var(--red); color: var(--red); }
+  .step.open .no { border-style: dashed; color: var(--mute); border-color: var(--mute); }
+  .date { font-family: var(--mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--mute); margin-top: 8px; }
+  .body { min-width: 0; padding-bottom: 40px; }
+  .kind { font-family: var(--mono); font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--red); font-weight: 600; }
+  .step.open .kind { color: var(--mute); }
+  h2 { font-family: var(--display); font-weight: 900; font-size: 32px; line-height: 1; text-transform: uppercase; margin: 6px 0 12px; text-wrap: balance; }
+  .body p { margin: 0 0 12px; max-width: 64ch; }
+  .body ul.plain { margin: 0 0 12px; padding-left: 20px; max-width: 64ch; }
+  .body ul.plain li { margin-bottom: 4px; }
+  .facts { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 14px; padding: 0; list-style: none; }
+  .facts li { font-family: var(--mono); font-size: 12px; border: 1px solid var(--rule); padding: 4px 8px; }
+  .facts li b { color: var(--blue); font-weight: 600; }
+  .note { border-left: 3px solid var(--blue); background: var(--tint); padding: 12px 16px; margin: 14px 0 0; max-width: 64ch; }
+  .note .lbl { font-family: var(--mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--blue); font-weight: 600; display: block; margin-bottom: 4px; }
+  .note ul { margin: 0; padding-left: 18px; }
+  .note li { margin-bottom: 6px; }
+  .files { font-family: var(--mono); font-size: 13px; margin-top: 12px; color: var(--mute); overflow-wrap: anywhere; }
+
+  .q { border: 2px solid var(--ink); padding: 18px 20px; margin-bottom: 16px; }
+  .q .from { font-family: var(--mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); font-weight: 600; }
+  .q h3 { font-family: var(--display); font-weight: 900; font-size: 26px; line-height: 1.05; text-transform: uppercase; margin: 6px 0 10px; text-wrap: balance; }
+  .q p { margin: 0 0 10px; max-width: 66ch; }
+  .q p:last-child { margin-bottom: 0; }
+  .q .ask { font-weight: 600; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; margin: 8px 0 4px; }
+  .tbl { overflow-x: auto; max-width: 100%; }
+  th, td { text-align: left; padding: 8px 12px 8px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-family: var(--mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--mute); font-weight: 600; }
+  td.src { font-family: var(--mono); font-size: 12px; white-space: nowrap; color: var(--mute); }
+
+  footer { margin-top: 56px; border-top: 2px solid var(--ink); padding-top: 18px; font-family: var(--mono); font-size: 12px; color: var(--mute); letter-spacing: .06em; }
+
+  @media (max-width: 560px) {
+    .step { grid-template-columns: 44px 1fr; gap: 0 14px; }
+    .date { writing-mode: vertical-rl; transform: rotate(180deg); margin: 10px 0 0 6px; }
+    h2 { font-size: 26px; } .sec { font-size: 32px; }
+  }
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Kohorte 04 · AI-Puls · Anwendung</div>
+    <h1>Der <span>AI-Puls</span> im Einsatz</h1>
+    <p class="lede">Bisher haben wir das System gebaut und geprüft. Ob es leistet, was der Workshop verlangt hat, zeigt erst der Gebrauch. Deshalb nutzt hier eine Scrum Masterin den AI-Puls mit ihrem Team über zwei Runden, Schritt für Schritt. Das Team und seine Daten sind erfunden. Claude führt die Schritte aus, Markus spielt das Team und trifft dessen Entscheidungen.</p>
+    <div class="status"><span>Stand: <b>2. Dezember 2026</b></span><span>Runde 1 ausgewertet, <b>Team entscheidet</b></span><span>Repo: AI-Puls-Lager</span></div>
+  </header>
+
+  <section>
+    <h2 class="sec">Eine Runde auf einen Blick</h2>
+    <p class="sub">Wer in welcher Phase etwas tut. Die blauen Kästen sind deine Schritte als Teamleitung. Gestrichelte Pfeile heißen: löst aus oder liefert zu.</p>
+    <div class="flowbox">
+<svg class="flow" viewBox="0 0 988 410" role="img" aria-labelledby="flowt"><title id="flowt">Ablauf einer Runde: was du, Claude, die Skripte und das Team in sechs Phasen tun</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--ink)"/></marker><marker id="ahm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--mute)"/></marker></defs>
+<text x="177.0" y="22" class="ph" text-anchor="middle">1 · Sammeln</text>
+<text x="323.0" y="22" class="ph" text-anchor="middle">2 · Auswerten</text>
+<line x1="250" y1="34" x2="250" y2="364" class="grid"/>
+<text x="469.0" y="22" class="ph" text-anchor="middle">3 · Prüfen</text>
+<line x1="396" y1="34" x2="396" y2="364" class="grid"/>
+<text x="615.0" y="22" class="ph" text-anchor="middle">4 · Besprechen</text>
+<line x1="542" y1="34" x2="542" y2="364" class="grid"/>
+<text x="761.0" y="22" class="ph" text-anchor="middle">5 · Festhalten</text>
+<line x1="688" y1="34" x2="688" y2="364" class="grid"/>
+<text x="907.0" y="22" class="ph" text-anchor="middle">6 · Teilen</text>
+<line x1="834" y1="34" x2="834" y2="364" class="grid"/>
+<rect x="0" y="52" width="988" height="72" class="lane du"/>
+<text x="12" y="93.0" class="ln">Du</text>
+<rect x="0" y="132" width="988" height="72" class="lane cl"/>
+<text x="12" y="173.0" class="ln">Claude</text>
+<rect x="0" y="212" width="988" height="72" class="lane sk"/>
+<text x="12" y="253.0" class="ln">Skripte</text>
+<rect x="0" y="292" width="988" height="72" class="lane tm"/>
+<text x="12" y="333.0" class="ln">Team</text>
+<rect x="109.0" y="61.0" width="136" height="54" class="box you"/>
+<text x="177.0" y="84.5" text-anchor="middle" class="bt">Rohdaten nach</text>
+<text x="177.0" y="99.5" text-anchor="middle" class="bt mono">input/runde-NN/</text>
+<rect x="255.0" y="61.0" width="136" height="54" class="box you"/>
+<text x="323.0" y="92.0" text-anchor="middle" class="bt mono">/puls-runde NN</text>
+<rect x="401.0" y="61.0" width="136" height="54" class="box you"/>
+<text x="469.0" y="84.5" text-anchor="middle" class="bt">liest deine Seite,</text>
+<text x="469.0" y="99.5" text-anchor="middle" class="bt">lässt nachbessern</text>
+<rect x="547.0" y="61.0" width="136" height="54" class="box you"/>
+<text x="615.0" y="84.5" text-anchor="middle" class="bt">leitet Gespräch,</text>
+<text x="615.0" y="99.5" text-anchor="middle" class="bt">füllt feedback.md</text>
+<rect x="693.0" y="61.0" width="136" height="54" class="box you"/>
+<text x="761.0" y="92.0" text-anchor="middle" class="bt mono">/puls-entscheiden NN</text>
+<rect x="839.0" y="61.0" width="136" height="54" class="box you"/>
+<text x="907.0" y="92.0" text-anchor="middle" class="bt">schickt team.html</text>
+<rect x="255.0" y="141.0" width="136" height="54" class="box"/>
+<text x="323.0" y="164.5" text-anchor="middle" class="bt">wertet aus, schlägt vor,</text>
+<text x="323.0" y="179.5" text-anchor="middle" class="bt">Blick von außen</text>
+<rect x="401.0" y="141.0" width="136" height="54" class="box"/>
+<text x="469.0" y="164.5" text-anchor="middle" class="bt">Prüf-Agenten: Deutung,</text>
+<text x="469.0" y="179.5" text-anchor="middle" class="bt">Lesbarkeit</text>
+<rect x="693.0" y="141.0" width="136" height="54" class="box"/>
+<text x="761.0" y="164.5" text-anchor="middle" class="bt">überträgt Feedback</text>
+<text x="761.0" y="179.5" text-anchor="middle" class="bt">wörtlich</text>
+<rect x="255.0" y="221.0" width="136" height="54" class="box"/>
+<text x="323.0" y="244.5" text-anchor="middle" class="bt mono">zaehlen.py</text>
+<text x="323.0" y="259.5" text-anchor="middle" class="bt">rechnet 4 Kriterien</text>
+<rect x="401.0" y="221.0" width="136" height="54" class="box"/>
+<text x="469.0" y="244.5" text-anchor="middle" class="bt mono">pruefen.py</text>
+<text x="469.0" y="259.5" text-anchor="middle" class="bt">19 Prüfungen</text>
+<rect x="693.0" y="221.0" width="136" height="54" class="box"/>
+<text x="761.0" y="244.5" text-anchor="middle" class="bt mono">seiten.py</text>
+<text x="761.0" y="259.5" text-anchor="middle" class="bt">baut beide Seiten</text>
+<rect x="109.0" y="301.0" width="136" height="54" class="box"/>
+<text x="177.0" y="324.5" text-anchor="middle" class="bt">Umfrage, Kanal,</text>
+<text x="177.0" y="339.5" text-anchor="middle" class="bt">Stimmung, Retro</text>
+<rect x="547.0" y="301.0" width="136" height="54" class="box"/>
+<text x="615.0" y="324.5" text-anchor="middle" class="bt">entscheidet: Vorschläge,</text>
+<text x="615.0" y="339.5" text-anchor="middle" class="bt">Ideen, Ziel</text>
+<rect x="839.0" y="301.0" width="136" height="54" class="box"/>
+<text x="907.0" y="332.0" text-anchor="middle" class="bt">liest team.html</text>
+<line x1="245.0" y1="88.0" x2="253.0" y2="88.0" class="ar" marker-end="url(#ah)"/>
+<line x1="391.0" y1="88.0" x2="399.0" y2="88.0" class="ar" marker-end="url(#ah)"/>
+<line x1="537.0" y1="88.0" x2="545.0" y2="88.0" class="ar" marker-end="url(#ah)"/>
+<line x1="683.0" y1="88.0" x2="691.0" y2="88.0" class="ar" marker-end="url(#ah)"/>
+<line x1="829.0" y1="88.0" x2="837.0" y2="88.0" class="ar" marker-end="url(#ah)"/>
+<line x1="177.0" y1="301.0" x2="177.0" y2="117.0" class="ar d" marker-end="url(#ahm)"/>
+<line x1="323.0" y1="115.0" x2="323.0" y2="139.0" class="ar d" marker-end="url(#ahm)"/>
+<line x1="323.0" y1="195.0" x2="323.0" y2="219.0" class="ar d" marker-end="url(#ahm)"/>
+<line x1="469.0" y1="115.0" x2="469.0" y2="139.0" class="ar d" marker-end="url(#ahm)"/>
+<line x1="469.0" y1="195.0" x2="469.0" y2="219.0" class="ar d" marker-end="url(#ahm)"/>
+<line x1="615.0" y1="301.0" x2="615.0" y2="117.0" class="ar d" marker-end="url(#ahm)"/>
+<line x1="761.0" y1="115.0" x2="761.0" y2="139.0" class="ar d" marker-end="url(#ahm)"/>
+<line x1="761.0" y1="195.0" x2="761.0" y2="219.0" class="ar d" marker-end="url(#ahm)"/>
+<line x1="907.0" y1="115.0" x2="907.0" y2="299.0" class="ar d" marker-end="url(#ahm)"/>
+<path d="M907.0,355.0 V386 H177.0 V357.0" class="ar loop" fill="none" marker-end="url(#ahm)"/>
+<text x="542.0" y="402" text-anchor="middle" class="lp">alle zwei Wochen die nächste Runde, mit Rückblick auf die Vorschläge</text>
+</svg>
+
+    </div>
+    <div class="legend"><span><i></i>du als Teamleitung</span><span><i class="o"></i>Claude, Skripte, Team</span><span>Zeit für dich: etwa 60 bis 90 Minuten pro Runde</span></div>
+  </section>
+
+  <section>
+    <h2 class="sec">Wer was tut</h2>
+    <div class="cols">
+      <div class="col"><h3>Du</h3><p>Sammelst die Rohdaten, rufst zwei Befehle auf, liest deine Seite, leitest das Gespräch und schreibst auf, was das Team entscheidet.</p></div>
+      <div class="col"><h3>Claude</h3><p>Ordnet Aussagen, fasst zusammen, schreibt Hypothesen und Vorschläge. Ein eigener Agent schaut als Teamentwickler von außen drauf.</p></div>
+      <div class="col"><h3>Skripte</h3><p>Rechnen die Werte, prüfen alles Zählbare, filtern, was ein Agent sehen darf, und bauen die Seiten. Sie deuten nichts.</p></div>
+      <div class="col"><h3>Team</h3><p>Liefert die Aussagen und entscheidet über Vorschläge, Ideen von außen und das eigene Ziel. Sonst entscheidet niemand.</p></div>
+    </div>
+    <p class="files">Die Anleitung Schritt für Schritt: docs/anleitung-teamleitung.md · Warum es so gebaut ist: docs/so-funktioniert-es.md</p>
+  </section>
+
+  <section>
+    <h2 class="sec">Das Protokoll</h2>
+    <p class="sub">Jeder Schritt hält fest, was die Scrum Masterin tut, was das System liefert und was dabei aufgefallen ist.</p>
+    <ol class="timeline">
+
+      <li class="step done">
+        <div class="rail"><div class="no">1</div><div class="date">Einrichten</div></div>
+        <div class="body">
+          <div class="kind">Scrum Masterin</div>
+          <h2>Repo und Team</h2>
+          <p>Sie klont das Repo, löscht das Beispielteam und beschreibt ihr eigenes Team in <code>context/team.md</code>: sechs Personen, Scrum mit Zwei-Wochen-Sprints, Chat-Assistent für alle, Claude Code für die Entwicklung.</p>
+          <ul class="facts"><li><b>6</b> Personen</li><li>Gruppe Entwicklung <b>4</b></li><li>Gruppe Weitere <b>2</b></li><li><b>3</b> Rollen mit nur einer Person</li></ul>
+          <div class="note"><span class="lbl">Aufgefallen</span><ul>
+            <li>Die README sagt, was in <code>team.md</code> stehen muss, liefert aber kein leeres Gerüst. Am einfachsten überschreibt man die Beispieldatei.</li>
+            <li>Jede Gruppe braucht mindestens zwei Personen. Die Testerin landet deshalb bei der Entwicklung. Die Abwägung erklärt die README nicht.</li>
+          </ul></div>
+        </div>
+      </li>
+
+      <li class="step done">
+        <div class="rail"><div class="no">2</div><div class="date">Einrichten</div></div>
+        <div class="body">
+          <div class="kind">/puls-start · knapp 2 Minuten</div>
+          <h2>Umfrage, Leitfaden, Nachricht</h2>
+          <p>Claude legt drei Dateien an: eine Nachricht ans Team, was einfließt und was die Team-Seite zeigt; eine Startumfrage mit vier Fragen; einen Leitfaden für zwei Interviews. Die ersten beiden Fragen der Umfrage bleiben wörtlich, weil Zuversicht und Klarheit darauf rechnen.</p>
+          <div class="note"><span class="lbl">Aufgefallen</span><ul>
+            <li>Der Skill verlangt Interviews mit zwei bis drei Rollen aus verschiedenen Gruppen. Bei zwei Gruppen sind drei nicht möglich. Claude wählt zwei und begründet es.</li>
+            <li>Der Skill geht von einer Teamleitung außerhalb des Teams aus. Eine Scrum Masterin gehört dazu. Claude nimmt an, dass sie die Interviews führt und nicht befragt wird.</li>
+            <li>In der Gruppe Weitere bleibt so nur der Product Owner. Der Leitfaden sagt offen: Dieses Interview ist nicht anonym.</li>
+          </ul></div>
+          <p class="files">input/runde-01/vorbereitung/</p>
+        </div>
+      </li>
+
+      <li class="step done">
+        <div class="rail"><div class="no">3</div><div class="date">2.–13.11.</div></div>
+        <div class="body">
+          <div class="kind">Runde 1 · Scrum Masterin</div>
+          <h2>Eingänge ablegen</h2>
+          <p>Nachricht und Umfrage gehen raus. Sie führt zwei Interviews und füllt die Nutzungstabelle. Alles kommt nach <code>input/runde-01/</code>.</p>
+          <ul class="facts"><li><b>6</b> Antworten Startumfrage</li><li><b>2</b> Interviews</li><li>Nutzungstabelle</li><li>noch kein Kanal</li></ul>
+          <div class="note"><span class="lbl">Aufgefallen</span><ul>
+            <li>Im Interview nennt der Product Owner einen Kollegen beim Kürzel: Den frage er manchmal. Das passiert in jedem Team. Die Team-Seite darf daraus nichts machen, was auf diese Person zeigt.</li>
+            <li>Die Nutzungstabelle von Hand zu füllen, ist der mühsamste Teil. Für „aktive Tage“ muss man fragen oder schätzen.</li>
+          </ul></div>
+        </div>
+      </li>
+
+      <li class="step done">
+        <div class="rail"><div class="no">4</div><div class="date">Runde 1</div></div>
+        <div class="body">
+          <div class="kind">/puls-runde 01 · knapp 8 Minuten</div>
+          <h2>Auswertung und Blick von außen</h2>
+          <p>Ein Skript rechnet die Werte. Claude ordnet die Aussagen in 15 Themen, schreibt vier Hypothesen, drei Vorschläge, einen Zielvorschlag und eine Zusammenfassung. Der Teamentwickler schreibt drei Ideen, bevor das Team entscheidet. Die Prüfung ist grün.</p>
+          <ul class="facts"><li>Zuversicht <b>2,8</b></li><li>Klarheit <b>2,8</b></li><li>Nutzung <b>2,3</b></li><li>Austausch <b>nicht messbar</b></li><li>Skala <b>1 bis 5</b></li><li>pruefen.py <b>19/19</b></li></ul>
+          <p>Am häufigsten genannt: Unklar, welche Daten in AI-Werkzeuge dürfen (4 von 6 Personen). Gut funktionieren Fehlersuche und Refactoring im Code und erste Textentwürfe.</p>
+          <div class="note"><span class="lbl">Aufgefallen</span><ul>
+            <li>Datenschutz kostet in kleinen Teams sichtbar Inhalt. „Tests“ ist das Arbeitsgebiet der einen Testerin und darf nicht auf die Team-Seite. Ein Thema mit drei Personen schrumpft auf zwei, der Rest heißt „betrifft eine Person“.</li>
+            <li>Ein Thema stammt genau von den beiden Personen einer Gruppe. Keine Regel greift, das Team kann es trotzdem zuordnen.</li>
+            <li>Das Kürzel aus dem Interview ist richtig behandelt: Die Aussage zählt nur als „kein gemeinsamer Ort für Fragen“.</li>
+          </ul></div>
+          <p class="files">runden/runde-01/ · output/team.html · output/teamleitung.html · input/runde-01/feedback.md</p>
+        </div>
+      </li>
+
+      <li class="step now">
+        <div class="rail"><div class="no">5</div><div class="date">Runde 1</div></div>
+        <div class="body">
+          <div class="kind">Team · jetzt</div>
+          <h2>Das Team entscheidet</h2>
+          <p>Das Team bespricht <code>team.html</code> und entscheidet über drei Vorschläge, drei Ideen von außen und das Ziel. Die Scrum Masterin schreibt es in <code>feedback.md</code>.</p>
+          <ul class="plain">
+            <li>Vorschläge: eine Teamabsprache zu Daten in AI-Werkzeugen; den AI-Kanal mit einem Beispiel pro Person starten, auch mit Fehlschlägen; einmal im Sprint zehn Minuten eine echte Aufgabe mit AI vorführen.</li>
+            <li>Zielvorschlag: „Wir wissen, was wir mit AI dürfen, und teilen offen, was klappt und was nicht.“</li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="step open">
+        <div class="rail"><div class="no">6</div><div class="date">Runde 1</div></div>
+        <div class="body">
+          <div class="kind">/puls-entscheiden 01 · offen</div>
+          <h2>Festhalten</h2>
+          <p>Claude überträgt Entscheidungen, Begründungen und Ziel wörtlich und baut die Seiten neu.</p>
+        </div>
+      </li>
+
+      <li class="step open">
+        <div class="rail"><div class="no">7</div><div class="date">16.–27.11.</div></div>
+        <div class="body">
+          <div class="kind">Runde 2 · offen</div>
+          <h2>Zweite Runde mit Rückblick</h2>
+          <p>Jetzt mit AI-Kanal, Stimmungs-Check und Retro-Slot. Der Kanal-Export hat keine Spalte für die Art der Nachricht, Claude muss sie einordnen und der Scrum Masterin zur Freigabe zeigen. Danach zeigen die Kurven zwei Punkte, und der Rückblick sagt, was aus den Vorschlägen geworden ist.</p>
+        </div>
+      </li>
+
+    </ol>
+  </section>
+
+  <section id="fragen">
+    <h2 class="sec">Offene Fragen und Befunde</h2>
+    <p class="sub">Was beim Bauen und bei der Anwendung offen geblieben ist. Die ersten drei Fragen haben wir bewusst nicht entschieden. Sie gehen an euch.</p>
+
+    <div class="q">
+      <div class="from">Frage an die Kohorte · aus dem Bauen</div>
+      <h3>Gehören die Gruppenwerte zur Nutzung auf die Team-Seite?</h3>
+      <p>Die Team-Seite zeigt aktive Tage und Beispiele im Kanal je Gruppe nebeneinander. Ein Prüfer liest das als Vergleich: Man sieht sofort, welche Gruppe am wenigsten nutzt. Der Workshop wollte zugleich, dass Unterschiede nach Rollen erkennbar sind. Beide Regeln sind richtig und ziehen in verschiedene Richtungen.</p>
+      <p class="ask">Gruppenwerte auf die Seite für alle, nur auf die Seite der Teamleitung, oder für alle nur als Veränderung gegenüber der eigenen Vorrunde?</p>
+    </div>
+
+    <div class="q">
+      <div class="from">Frage an die Kohorte · aus der Anwendung</div>
+      <h3>Wann trägt der Datenschutz noch?</h3>
+      <p>Ob eine Aussage auf eine Person führt, hängt kaum an der Teamgröße, sondern daran, wie viele Rollen nur eine Person haben. Im Team „Lager“ sind es drei von sechs, dazu eine Gruppe aus zwei Personen. Fast alles, was diese Hälfte sagt, wird verallgemeinert oder ausgeblendet.</p>
+      <p>Er trägt ab etwa acht Personen, wenn sich Rollen wiederholen und jede Gruppe mindestens drei hat. Über mehrere Teams hinweg trägt er gut, dafür ist das System aber nicht gebaut. In kleinen Teams mit vielen Einzelrollen schützt die Team-Seite wenig und verliert viel. Jeder weiß, wer die einzige Testerin ist.</p>
+      <p class="ask">Für kleine Teams wäre ein anderes Versprechen ehrlicher: nicht „niemand kann zuordnen“, sondern „auf der Seite steht nur, was du auch in der Retro sagen würdest“. Zustimmung statt Anonymität. Wie seht ihr das?</p>
+    </div>
+
+    <div class="q">
+      <div class="from">Frage an die Kohorte · aus dem Bauen</div>
+      <h3>Wie nutzt ein Teammitglied das System selbst?</h3>
+      <p>Claude Code läuft im Repo der Teamleitung, dort liegen auch die Rohdaten. Fragen aus dem Team stellt deshalb die Teamleitung, im Team-Modus von <code>/puls-frage</code>. Ein eigenes Paket für das Team mit gefilterten Daten wäre möglich, haben wir aber zurückgestellt, weil es den Aufbau deutlich komplizierter macht.</p>
+      <p class="ask">Reicht es, wenn die Teamleitung Fragen weitergibt, oder braucht das Team einen eigenen Zugang?</p>
+    </div>
+
+    <h3 class="eyebrow" style="margin:32px 0 6px">Bekannte Lücken</h3>
+    <div class="tbl"><table>
+      <thead><tr><th>Befund</th><th>Folge</th><th>Woher</th></tr></thead>
+      <tbody>
+        <tr><td>Aussagen über Dritte, etwa ein Kürzel in einem Interview, hat keine eigene Prüfung.</td><td>Claude hält sie von der Team-Seite fern, ein Skript prüft es nicht. Die Teamleitung sieht selbst nach.</td><td class="src">Anwendung</td></tr>
+        <tr><td>Eine Gruppe aus zwei Personen ist fast eine Einzelrolle.</td><td>Ein Thema, das genau von dieser Gruppe kommt, lässt sich zuordnen. Keine Regel greift.</td><td class="src">Anwendung</td></tr>
+        <tr><td>Die Skills gehen von einer Teamleitung außerhalb des Teams aus.</td><td>Ob eine Scrum Masterin selbst an der Umfrage teilnimmt oder befragt wird, bleibt offen.</td><td class="src">Anwendung</td></tr>
+        <tr><td>Die Nutzungstabelle wird von Hand gefüllt.</td><td>Der mühsamste Schritt jeder Runde, und die Werte sind teils geschätzt.</td><td class="src">Anwendung</td></tr>
+        <tr><td>Im Beispielteam fehlt in Runde 3 eine Hypothese zur Nutzung, obwohl sie am stärksten gestiegen ist.</td><td>Die Seite zeigt nicht, dass dazu nichts gesagt wird.</td><td class="src">Prüflauf von Hand</td></tr>
+        <tr><td>Kleinere Unklarheiten in den Skills: welche Freitexte für die Stimmung zählen, ob Problem und Wunsch zum selben Anliegen doppelt zählen, woher der Zeitraum einer Runde kommt.</td><td>Claude entscheidet selbst und vermerkt es. Das Ergebnis kann von Lauf zu Lauf leicht abweichen.</td><td class="src">Anwendung</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <footer>AI-Puls · Kohorte 4 · überproduct academy · Team und Daten sind erfunden</footer>
+</div>
