@@ -13,7 +13,7 @@
     "zuversicht": {
       "wert": 3.0, "messbar": true, "rechnung": "…",
       "belege": [{"quelle": "stimmung", "runde": 2, "text": "…"}],
-      "veraenderung": {"vorher": 2.6, "nachher": 3.0, "richtung": "steigt | sinkt | gleich | erstmals gemessen | nicht messbar"}
+      "veraenderung": {"vorher": 2.6, "nachher": 3.0, "richtung": "steigt | sinkt | gleich | erstmals gemessen | nicht messbar", "messung_geaendert": false}
     }
   },
   "ruecklauf":          "← aus zahlen.json, sonst null",
@@ -26,7 +26,7 @@
   },
 
   "raster": {
-    "sorgen":       [{"id": "S2-1", "thema": "Neutrale Umschreibung", "nennungen": 3,
+    "sorgen":       [{"id": "S2-1", "thema": "Neutrale Umschreibung", "nennungen": 3, "personen": 1,
                       "gruppen": {"Entwicklung": 3},
                       "belege": [{"quelle": "retro-slot", "runde": 2, "person": "DEV1", "zitat": "…"}]}],
     "probleme":     [],
@@ -48,6 +48,8 @@
                    "entscheidung": null, "begruendung_team": null}],
 
   "zielvorschlag": {"text": "…", "begruendung": "…"},
+
+  "tldr": [{"satz": "…", "grundlage": ["F3-1", "zuversicht"], "vermutung": false}],
 
   "ziel": null
 }
@@ -71,6 +73,7 @@
 ## Regeln
 
 - Kriterien: `nutzung`, `austausch`, `zuversicht`, `klarheit`. Ebene Fortschritt: `nutzung`, `austausch`. Ebene Stimmung: `zuversicht`, `klarheit`.
-- `thema`, `titel`, `beschreibung`, `hypothese`, `einordnung` enthalten keine Namen, keine Kürzel und keine wörtlichen Zitate aus `input/`. Zitate stehen nur in `belege[].zitat`.
-- Gruppen nur nach `context/team.md`. Keine Einzelrollen.
+- `thema`, `titel`, `beschreibung`, `hypothese`, `einordnung`, `tldr` enthalten keine Namen, keine Kürzel und keine wörtlichen Zitate aus `input/`. Zitate stehen nur in `belege[].zitat`.
+- Gruppen nur nach `context/team.md`. Keine Einzelrollen. Kommen alle Nennungen eines Themas von einer Person, bleibt `gruppen` leer (`{}`).
+- `tldr`: zwei bis fünf Sätze, jede ID in `grundlage` gibt es in dieser Runde (bei Rückblicken: die Vorschlags-ID der Vorrunde).
 - IDs: `S`, `P`, `F`, `W` für die Raster, `H` für Hypothesen, `V` für Vorschläge, jeweils `Runde-laufende Nummer`.

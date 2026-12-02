@@ -47,7 +47,8 @@
       "veraenderung": {
         "vorher": 3.0,
         "nachher": 3.5,
-        "richtung": "steigt"
+        "richtung": "steigt",
+        "messung_geaendert": false
       }
     },
     "klarheit": {
@@ -69,7 +70,8 @@
       "veraenderung": {
         "vorher": 3.3,
         "nachher": 3.9,
-        "richtung": "steigt"
+        "richtung": "steigt",
+        "messung_geaendert": false
       }
     },
     "nutzung": {
@@ -91,7 +93,8 @@
       "veraenderung": {
         "vorher": 2.8,
         "nachher": 4.0,
-        "richtung": "steigt"
+        "richtung": "steigt",
+        "messung_geaendert": false
       }
     },
     "austausch": {
@@ -108,7 +111,8 @@
       "veraenderung": {
         "vorher": 3.0,
         "nachher": 4.0,
-        "richtung": "steigt"
+        "richtung": "steigt",
+        "messung_geaendert": false
       }
     }
   },
@@ -161,11 +165,10 @@
     "probleme": [
       {
         "id": "P3-1",
-        "thema": "Für Design passen die bekannten Abläufe noch nicht",
+        "thema": "Für einen Teil der Arbeit außerhalb von Code und Produkt passen die bekannten Abläufe noch nicht",
         "nennungen": 4,
-        "gruppen": {
-          "Weitere": 4
-        },
+        "personen": 1,
+        "gruppen": {},
         "belege": [
           {
             "quelle": "retro-slot",
@@ -197,9 +200,8 @@
         "id": "P3-2",
         "thema": "Wenig Zeit zum Ausprobieren",
         "nennungen": 2,
-        "gruppen": {
-          "Weitere": 2
-        },
+        "personen": 1,
+        "gruppen": {},
         "belege": [
           {
             "quelle": "stimmung",
@@ -219,9 +221,8 @@
         "id": "P3-3",
         "thema": "Der Stimmungs-Check wird vergessen",
         "nennungen": 1,
-        "gruppen": {
-          "Produkt": 1
-        },
+        "personen": 1,
+        "gruppen": {},
         "belege": [
           {
             "quelle": "retro-slot",
@@ -237,6 +238,7 @@
         "id": "F3-1",
         "thema": "Die Review-Checkliste für erzeugten Code",
         "nennungen": 9,
+        "personen": 4,
         "gruppen": {
           "Entwicklung": 8,
           "Weitere": 1
@@ -302,6 +304,7 @@
         "id": "F3-2",
         "thema": "Abläufe aus der Pairing-Stunde übernommen",
         "nennungen": 7,
+        "personen": 3,
         "gruppen": {
           "Entwicklung": 2,
           "Produkt": 5
@@ -355,6 +358,7 @@
         "id": "F3-3",
         "thema": "Die Teamregel zu Daten ist fertig und im Onboarding",
         "nennungen": 4,
+        "personen": 2,
         "gruppen": {
           "Produkt": 3,
           "Weitere": 1
@@ -390,6 +394,7 @@
         "id": "F3-4",
         "thema": "Geteilte Projekte und Anweisungen",
         "nennungen": 3,
+        "personen": 2,
         "gruppen": {
           "Entwicklung": 1,
           "Produkt": 2
@@ -419,6 +424,7 @@
         "id": "F3-5",
         "thema": "Updates und Release Notes entwerfen",
         "nennungen": 2,
+        "personen": 2,
         "gruppen": {
           "Entwicklung": 1,
           "Produkt": 1
@@ -440,11 +446,10 @@
       },
       {
         "id": "F3-6",
-        "thema": "Texte für Oberflächen",
+        "thema": "Kurze Texte für Oberflächen",
         "nennungen": 2,
-        "gruppen": {
-          "Weitere": 2
-        },
+        "personen": 1,
+        "gruppen": {},
         "belege": [
           {
             "quelle": "kanal",
@@ -463,21 +468,14 @@
       {
         "id": "F3-7",
         "thema": "Fragen im Kanal stellen statt allein suchen",
-        "nennungen": 2,
-        "gruppen": {
-          "Weitere": 2
-        },
+        "nennungen": 1,
+        "personen": 1,
+        "gruppen": {},
         "belege": [
           {
             "quelle": "retro-slot",
             "person": "WS",
             "zitat": "Ich frage jetzt im Kanal, statt allein zu suchen.",
-            "runde": 3
-          },
-          {
-            "quelle": "stimmung",
-            "person": "WS",
-            "zitat": "Weniger Angst, etwas falsch zu machen.",
             "runde": 3
           }
         ]
@@ -486,11 +484,10 @@
     "wuensche": [
       {
         "id": "W3-1",
-        "thema": "Beispiele für Design, auch von außerhalb des Teams",
+        "thema": "Beispiele für Arbeit außerhalb von Code und Produkt, auch von außerhalb des Teams",
         "nennungen": 2,
-        "gruppen": {
-          "Weitere": 2
-        },
+        "personen": 1,
+        "gruppen": {},
         "belege": [
           {
             "quelle": "retro-slot",
@@ -510,9 +507,8 @@
         "id": "W3-2",
         "thema": "Wiederkehrende Abläufe als eigene Skills",
         "nennungen": 1,
-        "gruppen": {
-          "Entwicklung": 1
-        },
+        "personen": 1,
+        "gruppen": {},
         "belege": [
           {
             "quelle": "kanal",
@@ -526,7 +522,7 @@
   },
   "geloest": [
     {
-      "thema": "Unklar, was mit Kunden-, Nutzer- und Produktionsdaten erlaubt ist",
+      "thema": "Offene Fragen, was mit Daten erlaubt ist",
       "aus": "P2-1",
       "beleg": {
         "quelle": "kanal",
@@ -535,17 +531,6 @@
         "runde": 3
       },
       "thema_vorrunde": "Offene Fragen, was mit Daten erlaubt ist"
-    },
-    {
-      "thema": "Das Review von erzeugtem Code kostet viel Zeit",
-      "aus": "P2-2",
-      "beleg": {
-        "quelle": "stimmung",
-        "person": "DEV1",
-        "zitat": "Review geht mit der Checkliste schneller.",
-        "runde": 3
-      },
-      "thema_vorrunde": "Das Review von erzeugtem Code kostet viel Zeit"
     }
   ],
   "hypothesen": [
@@ -557,21 +542,27 @@
     },
     {
       "id": "H3-2",
-      "beobachtung": "Der Rücklauf des Stimmungs-Checks sinkt von 39 auf 30 Prozent. Im Retro-Slot heißt es, der Check nerve nicht, werde aber vergessen.",
+      "beobachtung": "Der Rücklauf des Stimmungs-Checks sinkt von 39 auf 30 Prozent. Eine Person sagt im Retro-Slot, der Check nerve nicht, werde aber vergessen.",
       "hypothese": "Der Check wird eher vergessen als abgelehnt.",
-      "pruefung": "Den Rücklauf weiter beobachten. Fällt er unter 20 Prozent, im Team besprechen, ob der Check noch hilft."
+      "pruefung": "Im nächsten Check eine freiwillige Zusatzfrage mit einem Klick: Wenn du nicht antwortest, warum? (vergessen · will nicht · anderes)."
     },
     {
       "id": "H3-3",
-      "beobachtung": "In der Gruppe Weitere nutzt niemand Skills oder Claude Code (0 von 3). Alle Probleme dieser Runde mit Ausnahme des Stimmungs-Checks kommen aus dieser Gruppe, ebenso der Wunsch nach neuen Experimenten.",
-      "hypothese": "Für die Arbeit in dieser Gruppe fehlt ein passender Ablauf, nicht die Bereitschaft.",
-      "pruefung": "Den ersten Ablauf-Steckbrief für Design schreiben und in Runde 4 zählen, ob er genutzt wird."
+      "beobachtung": "Kurze Texte für Oberflächen funktionieren, längere Texte und Varianten für einen Teil der Arbeit außerhalb von Code und Produkt brauchen noch viel Nacharbeit. Für diese Arbeit wird nach Beispielen von außen gefragt.",
+      "hypothese": "Für diese Arbeit fehlt ein passender Ablauf, nicht die Bereitschaft.",
+      "pruefung": "Den ersten Ablauf-Steckbrief für diese Arbeit schreiben und in Runde 4 zählen, ob er genutzt wird."
+    },
+    {
+      "id": "H3-4",
+      "beobachtung": "Von 3 inhaltlichen Fragen im Kanal wurden 2 beantwortet, von zwei verschiedenen Personen. Erlaubnis-Fragen gab es keine.",
+      "hypothese": "Der Kanal wird zur festen Stelle für Fragen.",
+      "pruefung": "Weiter zählen. Wird in Runde 4 fast jede Frage beantwortet, kann das Thema „keine feste Stelle für Fragen“ aus Runde 1 als gelöst gelten."
     }
   ],
   "rueckblick": [
     {
       "vorschlag": "V2-1",
-      "titel": "Pairing-Stunden für Produkt und Design",
+      "titel": "Pairing-Stunden über Gruppen hinweg",
       "entscheidung_vorrunde": "angenommen",
       "umgesetzt": true,
       "beleg": "Drei Pairing-Stunden (Retro-Slot, AI-Kanal)",
@@ -579,7 +570,7 @@
       "vorher": 2.8,
       "nachher": 4.0,
       "bewegt": "ja",
-      "einordnung": "Nutzung ist stark gestiegen. In der Gruppe Weitere nutzt weiterhin niemand Skills oder Claude Code."
+      "einordnung": "Nutzung ist stark gestiegen. 5 von 8 nutzen jetzt eigene Skills oder Claude Code."
     },
     {
       "vorschlag": "V2-2",
@@ -603,14 +594,14 @@
       "vorher": 3.0,
       "nachher": 4.0,
       "bewegt": "ja",
-      "einordnung": "Austausch ist auch ohne festes Format gestiegen. Die Annahme hinter dem Vorschlag war nicht nötig."
+      "einordnung": "Austausch ist auch ohne festes Format gestiegen. Ob ein Format zusätzlich geholfen hätte, lässt sich nicht sagen."
     }
   ],
   "vorschlaege": [
     {
       "id": "V3-1",
       "titel": "Ein Ablauf-Steckbrief je Gruppe",
-      "beschreibung": "Jede Gruppe schreibt auf einer halben Seite einen Ablauf mit AI auf, der funktioniert: Aufgabe, Schritte, Anweisungen, Prüfung. Design zuerst.",
+      "beschreibung": "Jede Gruppe schreibt auf einer halben Seite einen Ablauf mit AI auf, der funktioniert: Aufgabe, Schritte, Anweisungen, Prüfung.",
       "kriterium": "nutzung",
       "annahme": "Ein aufgeschriebener Ablauf lässt sich übernehmen, ohne dass jemand daneben sitzt.",
       "einflussbereich": "Das Team dokumentiert seine eigene Arbeit.",
@@ -619,13 +610,13 @@
     },
     {
       "id": "V3-2",
-      "titel": "Beispiele für Design von außen holen",
-      "beschreibung": "Zwei Beispiele aus der Design-Community der Firma holen und im Kanal teilen.",
+      "titel": "Beispiele von außen holen",
+      "beschreibung": "Zwei Beispiele aus einer internen Community der Firma holen und im Kanal teilen. Kommen keine, probiert das Team in einer gemeinsamen Stunde selbst Varianten aus.",
       "kriterium": "austausch",
-      "annahme": "Im Team gibt es nur eine Designerin. Beispiele von außen füllen die Lücke, die das Team selbst nicht füllen kann.",
+      "annahme": "Für einen Teil der Arbeit im Team gibt es keine Vergleichsbeispiele. Beispiele von außen können die Lücke füllen.",
       "einflussbereich": "Fragen in einer internen Community braucht keine Freigabe.",
       "entscheidung": "angenommen",
-      "begruendung_team": "Zwei Beispiele aus der Design-Community, geteilt im Kanal."
+      "begruendung_team": "Zwei Beispiele aus einer internen Community, geteilt im Kanal."
     },
     {
       "id": "V3-3",
@@ -639,9 +630,56 @@
     }
   ],
   "zielvorschlag": {
-    "text": "Das bisherige Ziel ist erreicht. Neu: Bis Mitte November hat jede Rolle einen aufgeschriebenen Ablauf mit AI, den andere übernehmen können, und die Gruppe Weitere hat zwei Abläufe, die sie regelmäßig nutzt.",
-    "begruendung": "Die Teamregel ist fertig, im Kanal sieht man, wer was ausprobiert, und für Entwicklung und Produkt gibt es Abläufe. Für Design fehlt ein Ablauf."
+    "text": "Das bisherige Ziel ist weitgehend erreicht, offen ist ein Ablauf für eine Rolle. Neu: Bis Mitte November hat jede Rolle einen aufgeschriebenen Ablauf mit AI, den andere übernehmen können.",
+    "begruendung": "Die Teamregel ist fertig, im Kanal sieht man, wer was ausprobiert, und für die meisten Rollen gibt es einen Ablauf. Für eine Rolle fehlt er noch."
   },
+  "tldr": [
+    {
+      "satz": "Das Gewicht verschiebt sich deutlich zu dem, was funktioniert: keine Sorgen in dieser Runde, drei Probleme, sieben funktionierende Abläufe.",
+      "grundlage": [
+        "F3-1",
+        "F3-2",
+        "P3-1"
+      ],
+      "vermutung": false
+    },
+    {
+      "satz": "Was wirkt, wird geteilt: eine gemeinsame Review-Checkliste, Abläufe aus den Pairing-Stunden und Anweisungen im Team-Ordner.",
+      "grundlage": [
+        "F3-1",
+        "F3-2",
+        "F3-4",
+        "V2-1",
+        "V2-2"
+      ],
+      "vermutung": false
+    },
+    {
+      "satz": "Die Datenfragen sind geklärt, die Teamregel ist fertig.",
+      "grundlage": [
+        "F3-3",
+        "klarheit"
+      ],
+      "vermutung": false
+    },
+    {
+      "satz": "Offen bleibt ein Teil der Arbeit außerhalb von Code und Produkt, für den die bekannten Abläufe noch nicht passen.",
+      "grundlage": [
+        "P3-1",
+        "W3-1",
+        "H3-3"
+      ],
+      "vermutung": false
+    },
+    {
+      "satz": "Woran der Anstieg der Zuversicht liegt, lässt sich nicht trennen: Checkliste, Pairing-Stunden und geklärte Datenfragen kamen gleichzeitig.",
+      "grundlage": [
+        "H3-1",
+        "zuversicht"
+      ],
+      "vermutung": false
+    }
+  ],
   "ziel": {
     "text": "Bis Mitte November hat jede Rolle einen aufgeschriebenen Ablauf mit AI, den andere übernehmen können. Design zuerst.",
     "entschieden_am": "2026-10-05",

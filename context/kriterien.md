@@ -27,6 +27,8 @@ Beim Stimmungs-Check zählt auch der Rücklauf. Wer nicht antwortet, wird nicht 
 | **Was funktioniert** | Abläufe, die jemand nutzt und als hilfreich beschreibt |
 | **Wünsche** | Was sich jemand wünscht oder vorschlägt |
 
-Themen werden danach geordnet, wie oft sie genannt werden. Jede Nennung hat eine Quelle. Ziel des Teams ist, dass sich das Gewicht von Sorgen und Problemen zu „Was funktioniert“ verschiebt.
+Themen werden danach geordnet, wie oft sie genannt werden. Jede Nennung hat eine Quelle. Zu jedem Thema steht, von wie vielen Personen es kommt: Drei Nennungen einer Person wiegen weniger als drei Nennungen von drei Personen. Ziel des Teams ist, dass sich das Gewicht von Sorgen und Problemen zu „Was funktioniert“ verschiebt.
 
-**Gelöst** ist ein Thema, wenn es in einer früheren Runde unter Sorgen oder Problemen stand und in der aktuellen Runde ein Beleg zeigt, dass es nicht mehr besteht.
+**Gelöst** ist ein Thema, wenn es in einer früheren Runde unter Sorgen oder Problemen stand, in der aktuellen Runde ein Beleg zeigt, dass es nicht mehr besteht, und kein Beleg derselben Runde dagegen spricht. Eine Verbesserung ist kein „gelöst“, sie erscheint unter „Was funktioniert“.
+
+**Messwechsel.** Zuversicht und Klarheit werden in Runde 1 aus der Startumfrage gemessen, danach aus Stimmungs-Check und Handzeichen. Der Vergleich über diesen Wechsel ist mit Vorsicht zu lesen. Die Seiten markieren ihn.

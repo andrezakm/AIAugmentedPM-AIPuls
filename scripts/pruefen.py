@@ -26,6 +26,22 @@ def melde(ak, ok, text):
     ergebnisse.append((ak, ok, text))
 
 
+def einzelrollen():
+    """Rollen, die nur eine Person hat, als Wortstamm (Designerin -> Design)."""
+    text = (ROOT / "context" / "team.md").read_text(encoding="utf-8")
+    abschnitt = text.split("## Personen", 1)[1].split("##", 1)[0]
+    rollen = []
+    for zeile in abschnitt.splitlines():
+        teile = [t.strip() for t in zeile.strip().strip("|").split("|")]
+        if len(teile) >= 3 and teile[0] not in ("Kürzel", "") and not set(teile[0]) <= set("-"):
+            rollen.append(teile[1])
+    stamm = lambda r: re.sub(r"(erin|er|in)$", "", r)
+    zaehler = {}
+    for r in rollen:
+        zaehler[stamm(r)] = zaehler.get(stamm(r), 0) + 1
+    return [st for st, n in zaehler.items() if n == 1]
+
+
 def team():
     text = (ROOT / "context" / "team.md").read_text(encoding="utf-8")
     abschnitt = text.split("## Personen", 1)[1].split("##", 1)[0]
@@ -94,9 +110,53 @@ def main():
                 satz = satz.strip()
                 if len(satz) >= 30 and not satz.startswith(("#", "|", "Datum:")):
                     saetze.add(satz)
-    gefunden = [z for z in zitate if z in text] + [s for s in saetze if s in text]
+    # Ein Zitat erkennt man erst ab vier Wörtern wieder. Kürzere Fragmente („Teamregel ist fertig.“) sind normale Sprache.
+    gefunden = [z for z in zitate if len(z.split()) >= 4 and z in text] + [s for s in saetze if s in text]
     melde("AK-02", not gefunden, f"Kein wörtliches Zitat aus input/ auf der Team-Seite ({len(zitate)} Zitate, {len(saetze)} Sätze geprüft)"
           if not gefunden else f"Zitate gefunden: {gefunden[:3]}")
+
+    # AK-02: keine Einzelrollen in Systemtexten (Ziel und Team-Begründungen sind Worte des Teams)
+    systemtext = text
+    for r in runden:
+        for t in ([r["ziel"]["text"]] if r.get("ziel") else []) + [v.get("begruendung_team") or "" for v in r["vorschlaege"]]:
+            systemtext = systemtext.replace(t, " ")
+    rollen = [st for st in einzelrollen() if re.search(rf"(?<![\w-]){re.escape(st)}\w*(?!-)", systemtext)]
+    melde("AK-02", not rollen, "Keine Rolle mit nur einer Person in den Texten des Systems" if not rollen else f"Einzelrolle genannt: {rollen}")
+    gleich = re.findall(r'data-label="Skills oder Claude Code">(\d+) von (\d+)<', team_html)
+    gleich = [f"{a} von {b}" for a, b in gleich if a == "0" or a == b]
+    melde("AK-02", not gleich, "Kein Gruppenwert, der für alle in der Gruppe gleich ist" if not gleich else f"Gruppenwerte verraten Einzelne: {gleich}")
+
+    # AK-14: Monitoring zuerst
+    nach_kopf = team_html.split("</header>", 1)[1].lstrip()
+    ok = nach_kopf.startswith('<section class="monitor"')
+    probleme = [] if ok else ["Erstes Element nach dem Kopf ist nicht das Monitoring"]
+    mon = re.search(r'<section class="monitor".*?</section>', team_html, flags=re.S)
+    mon = mon.group(0) if mon else ""
+    for k in KRITERIEN:
+        m = re.search(rf'<div class="kurve [a-z]+" data-kurve="{k}" data-runden="(\d+)">(.*?)</svg>', mon, flags=re.S)
+        if not m or int(m.group(1)) != len(runden):
+            probleme.append(f"Kurve {k} fehlt oder hat nicht alle Runden")
+            continue
+        punkte = re.findall(r'data-punkt="([^"]+)"', m.group(2))
+        erwartet = [("leer" if not r["kriterien"][k]["messbar"] else f'{r["kriterien"][k]["wert"]:.1f}'.replace(".", ",")) for r in runden]
+        if punkte != erwartet:
+            probleme.append(f"Kurve {k}: {punkte} statt {erwartet}")
+    melde("AK-14", not probleme, "Monitoring steht zuerst, je Kriterium eine Kurve mit allen Runden, Lücken bei „nicht messbar“" if not probleme else "; ".join(probleme))
+
+    # AK-15: Zusammenfassung je Runde
+    probleme = []
+    for r, sek in zip(runden, sektionen):
+        ids = {t["id"] for liste in r["raster"].values() for t in liste} | {h["id"] for h in r["hypothesen"]} \
+            | {v["id"] for v in r["vorschlaege"]} | {x["vorschlag"] for x in r["rueckblick"]} | set(KRITERIEN)
+        tl = r.get("tldr") or []
+        if not 2 <= len(tl) <= 5:
+            probleme.append(f"R{r['runde']}: {len(tl)} Sätze")
+        for t in tl:
+            if not t.get("grundlage") or any(g not in ids for g in t["grundlage"]) or not isinstance(t.get("vermutung"), bool):
+                probleme.append(f"R{r['runde']}: Grundlage ungültig bei „{t['satz'][:30]}…“")
+        if f'data-tldr="{len(tl)}"' not in sek or sek.find('class="tldr"') > sek.find('class="ziel"'):
+            probleme.append(f"R{r['runde']}: Zusammenfassung nicht oben in der Runde")
+    melde("AK-15", not probleme, "Jede Runde hat 2 bis 5 Sätze, jeder mit gültiger Grundlage, oben in der Runde" if not probleme else "; ".join(probleme))
 
     # AK-03 (Skript-Teil): keine Rangfolge
     rang = [m for p in RANKING for m in re.findall(p, sichtbarer_text(team_html) + sichtbarer_text(tl_html))]
@@ -203,7 +263,7 @@ def ausgabe():
     breite = max(len(t) for _, _, t in ergebnisse)
     for ak, ok, t in ergebnisse:
         print(f"{'grün' if ok else 'ROT '}  {ak}  {t}")
-    print("\nVom Gutachter zu prüfen: AK-03 (Rest), AK-07, AK-10, AK-11, AK-13")
+    print("\nVom Prüf-Agenten zu prüfen: AK-03 (Rest), AK-07, AK-11, AK-15 (Inhalt) → pruefer-auswertung · AK-10, AK-13, AK-14 (Lesbarkeit) → pruefer-nutzung")
     rot = [ak for ak, ok, _ in ergebnisse if not ok]
     print(f"\n{len(ergebnisse) - len(rot)} von {len(ergebnisse)} Prüfungen grün." + (f" Rot: {', '.join(sorted(set(rot)))}" if rot else ""))
     return 1 if rot else 0

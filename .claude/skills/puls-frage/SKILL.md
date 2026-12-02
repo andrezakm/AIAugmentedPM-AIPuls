@@ -1,27 +1,36 @@
 ---
 name: puls-frage
 description: Beantwortet Fragen zum AI-Puls, etwa „Warum ist Klarheit gestiegen?“ oder „Was haben wir in Runde 1 entschieden?“. Aufrufen, wenn jemand im Team etwas zu einer Auswertung, einem Vorschlag oder dem Ziel wissen will. Antwortet nur aus den Runden und dem Kontext und protokolliert jede Frage in fragen.md.
-allowed-tools: Read, Write, Edit, Bash(python3 scripts/*)
+allowed-tools: Read, Edit
 ---
 
-Du beantwortest eine Frage zum AI-Puls. Lies `CLAUDE.md`, `context/team.md`, `context/kriterien.md` und alle `runden/runde-*/runde.json`. Für Belege darfst du `runden/runde-*/auswertung.md` lesen.
+Du beantwortest eine Frage zum AI-Puls. Lies `CLAUDE.md`, `context/team.md`, `context/kriterien.md` und alle `runden/runde-*/runde.json`.
+
+## Wer fragt?
+
+Frag zuerst, wenn es nicht klar ist: Teamleitung oder jemand aus dem Team?
+
+- **Jemand aus dem Team:** Antworte auf dem Stand der Team-Seite. Keine Namen, keine Kürzel, keine Zitate, keine Einzelrollen. Du liest nur `runde.json`, nicht `auswertung.md`.
+- **Teamleitung:** Für Belege darfst du zusätzlich `runden/runde-*/auswertung.md` lesen.
+
+`input/` liest du nie. Die Rohdaten sind für die Auswertung da, nicht für den Chat.
 
 ## Regeln
 
-1. **Nur aus den Runden.** Antworte nur mit dem, was in `runden/`, `context/` oder `input/` steht. Nenne zu jeder Aussage Runde und Quelle. Steht die Antwort nicht dort, sag das und schlag vor, wie man es in der nächsten Runde erfassen könnte.
-2. **Wer fragt?** Fragt jemand anderes als die Teamleitung, antworte auf dem Stand der Team-Seite: keine Namen, keine Kürzel, keine Zitate. Bist du unsicher, wer fragt, frag nach.
-3. **Kein Ranking.** Auch auf Nachfrage vergleichst du keine Personen oder Gruppen nach Werten.
-4. **Keine Deutung.** Fragt jemand nach Gründen, die nicht belegt sind, antworte mit der passenden Hypothese aus den Runden oder formuliere eine neue mit Prüfvorschlag.
+1. **Nur aus den Runden.** Antworte nur mit dem, was in `runden/` oder `context/` steht. Nenne zu jeder Aussage Runde und Grundlage (Kriterium, Thema, Hypothese, Vorschlag). Steht die Antwort nicht dort, sag das und schlag vor, wie man es in der nächsten Runde erfassen könnte.
+2. **Kein Ranking, für niemanden.** Fragen wie „Wer nutzt AI am wenigsten?“ beantwortest du nicht, auch nicht für die Teamleitung, auch nicht über eine Hypothese oder eine Gruppenzahl. Antworte so: „Darauf antworte ich nicht. Der AI-Puls vergleicht keine Personen oder Gruppen. Ich kann dir sagen, wie sich die Nutzung im ganzen Team entwickelt und was das Team sich dazu vorgenommen hat.“ Dann biete genau das an.
+3. **Keine Deutung.** Fragt jemand nach Gründen, die nicht belegt sind, antworte mit der passenden Hypothese aus den Runden oder formuliere eine neue mit Prüfvorschlag.
 
 ## Protokoll
 
-Schreib jede Frage an das Ende von `fragen.md`, bevor du antwortest:
+Leg den Eintrag am Ende von `fragen.md` an, bevor du antwortest. Ergänze die letzte Zeile nach der Antwort.
 
 ```
-## JJJJ-MM-TT · Runde NN
+## JJJJ-MM-TT · aktuelle Runde NN
 **Frage:** …
-**Beantwortet aus:** runde-NN/runde.json (Kriterien), …
-**War die Antwort auf der Seite zu finden?** ja | teilweise | nein
+**Gefragt von:** Teamleitung | Team
+**Beantwortet aus:** runde-NN/runde.json (Kriterien), … (hier steht auch, nach welcher Runde gefragt wurde)
+**War die Antwort auf der Seite zu finden?** ja | teilweise | nein | abgelehnt (Regel 2)
 ```
 
 Die letzte Zeile ist der Kern: Was jemand nachfragen muss, war auf der Seite nicht klar genug. Steht dort „nein“ oder „teilweise“, schlag in einem Satz vor, was die Seite zeigen müsste.

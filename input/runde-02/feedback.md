@@ -4,9 +4,9 @@ Datum: 2026-09-21 · Sprint-Planung, 15 Minuten · alle acht anwesend · Notizen
 
 ## Zu den Vorschlägen
 
-- **V2-1 Pairing-Stunde:** Angenommen. DEV1 zeigt PM2 und DS je eine Stunde lang den eigenen Ablauf, Schritt für Schritt. PM1 zeigt DEV3 das Projekt für Ticketbeschreibungen.
-- **V2-2 Review-Checkliste für AI-Code:** Angenommen. DEV1 bis DEV3 schreiben sie in der nächsten Woche, höchstens zehn Punkte.
-- **V2-3 Festes Format für Beispiele im Kanal:** Abgelehnt. Der Kanal soll locker bleiben, sonst postet niemand mehr.
+- **Pairing-Stunden über Gruppen hinweg:** Angenommen. DEV1 zeigt PM2 und DS je eine Stunde lang den eigenen Ablauf, Schritt für Schritt. PM1 zeigt DEV3 das Projekt für Ticketbeschreibungen.
+- **Eine Review-Checkliste für erzeugten Code:** Angenommen. DEV1 bis DEV3 schreiben sie in der nächsten Woche, höchstens zehn Punkte.
+- **Ein festes Format für Beispiele im Kanal:** Abgelehnt. Der Kanal soll locker bleiben, sonst postet niemand mehr.
 
 ## Zum Ziel
 

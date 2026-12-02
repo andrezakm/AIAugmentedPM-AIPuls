@@ -11,7 +11,7 @@ Lies zuerst `CLAUDE.md`, `context/team.md`, `context/kriterien.md`, [schema.md](
 
 ## Schritt 1 · Eingänge prüfen
 
-- Liste die Dateien in `input/runde-NN/` auf.
+- Liste die Dateien in `input/runde-NN/` auf. Der Unterordner `vorbereitung/` wird nicht ausgewertet.
 - Hat `kanal.csv` keine Spalte `typ`, verschlagworte jede Nachricht nach `vorlagen/kanal.md`, schreib die Datei mit der Spalte zurück und zeig der Teamleitung die Liste. Warte auf ihr Okay.
 - Taucht in einem Eingang ein Kürzel auf, das nicht in `context/team.md` steht, frag nach.
 
@@ -19,7 +19,7 @@ Lies zuerst `CLAUDE.md`, `context/team.md`, `context/kriterien.md`, [schema.md](
 
 Führe `python3 scripts/zaehlen.py NN` aus. Übernimm `quellen`, `kriterien`, `ruecklauf`, `nutzung_nach_gruppe` und `kanal` unverändert aus `runden/runde-NN/zahlen.json`. Du rechnest keine Kriterienwerte selbst und änderst keine.
 
-Ab Runde 2: Trag für jedes Kriterium `veraenderung` ein (Vergleich mit der Vorrunde, siehe Schema).
+Ab Runde 2: Trag für jedes Kriterium `veraenderung` ein (Vergleich mit der Vorrunde, siehe Schema). Hat sich die `rechnung` gegenüber der Vorrunde geändert, setz `messung_geaendert` auf `true`.
 
 ## Schritt 3 · Aussagen ordnen
 
@@ -27,14 +27,14 @@ Geh jeden Text in den Eingängen durch: Umfrage-Freitexte, Interviews, Retro-Slo
 
 1. Ordne jede Aussage einem der vier Raster zu (Sorgen, Probleme, Was funktioniert, Wünsche) oder keinem. Eine Aussage gehört in ein Raster, wenn ihr Wortlaut es trägt, nicht weil du einen Grund vermutest.
 2. Fasse gleiche Aussagen zu einem Thema zusammen. Der Thementitel ist eine neutrale Umschreibung, nie ein Zitat und nie ein Name.
-3. Zähle Nennungen und Gruppen. Ordne die Themen jedes Rasters nach Nennungen.
+3. Zähle Nennungen, Personen und Gruppen. Mehrere Aussagen einer Person zum selben Ereignis sind ein Ereignis: Schreib dann im Thema nichts, was nach mehreren Fällen klingt. Ordne die Themen jedes Rasters nach Nennungen.
 4. Jede Nennung bekommt einen Beleg: Quelle, Runde, Kürzel, wörtliches Zitat. Die Belege sieht nur die Teamleitung.
 5. Zähle in den Freitexten positive, negative und neutrale Äußerungen zur Arbeit mit AI und vermerke, welche Texte du wie gezählt hast (`stimmung.texte`).
-6. **Gelöst:** Stand ein Thema der Vorrunde unter Sorgen oder Problemen und gibt es jetzt einen Beleg, dass es nicht mehr besteht, trag es unter `geloest` ein.
+6. **Gelöst:** Stand ein Thema einer früheren Runde unter Sorgen oder Problemen, gibt es jetzt einen Beleg, dass es nicht mehr besteht, und keinen Gegenbeleg in dieser Runde, trag es unter `geloest` ein. Eine Verbesserung ist kein „gelöst“. Im Zweifel nicht gelöst.
 
 ## Schritt 4 · Hypothesen
 
-Wo Zahl und Worte nicht zusammenpassen, wo eine Gruppe auffällig still ist oder wo du einen Zusammenhang vermutest, schreib eine Hypothese: was du beobachtest (mit Zahl oder Beleg), was die Hypothese ist, wie das Team sie prüfen kann. Keine Aussage über Gefühle oder Motive, die nicht in einer Quelle steht.
+Wo Zahl und Worte nicht zusammenpassen, wo etwas auffällig still ist oder wo du einen Zusammenhang vermutest, schreib eine Hypothese: was du beobachtest (mit Zahl oder Beleg), was die Hypothese ist, wie das Team sie prüfen kann. Keine Aussage über Gefühle oder Motive, die nicht in einer Quelle steht. Kein Vergleich von Gruppen nach Werten („mehr als“, „weniger als“). Beachte die Datenschutzregeln in `CLAUDE.md`, Regel 7: keine Einzelrollen, keine Gruppenwerte, die für alle gleich sind.
 
 ## Schritt 5 · Rückblick (ab Runde 2)
 
@@ -50,12 +50,22 @@ Für **jeden** Vorschlag der Vorrunde, auch die abgelehnten und zurückgestellte
 - Ein Zielvorschlag: Wie könnte das Ziel des Teams für die nächsten Runden lauten? Ab Runde 2 bezogen auf das aktuelle Ziel: beibehalten, ergänzen oder ersetzen.
 - `entscheidung` bleibt `null`, `ziel` bleibt `null`. Beides setzt nur `/puls-entscheiden`.
 
-## Schritt 7 · Schreiben
+## Schritt 7 · Zusammenfassung
+
+Schreib `tldr`: zwei bis fünf kurze Sätze zu den wichtigsten Entwicklungen dieser Runde, vor allem qualitativ. Was hat sich verschoben, was ist neu, was ist verschwunden, wo hakt es? Keine Wiederholung der Zahlen, die schon im Monitoring stehen.
+
+- Jeder Satz nennt in `grundlage` die IDs, auf die er sich stützt: Themen (`S`, `P`, `F`, `W`), Hypothesen (`H`), Vorschläge (`V`), Rückblick (`V` der Vorrunde) oder Kriterien (`nutzung`, `austausch`, `zuversicht`, `klarheit`). Nur IDs, die es in dieser Runde gibt.
+- Ein Satz behauptet nicht mehr, als seine Grundlage trägt.
+- Geht ein Satz über die Daten hinaus, setz `vermutung` auf `true` und formuliere ihn als Vermutung.
+- Keine Namen, Kürzel, Zitate, keine Einzelrollen. Die Zusammenfassung steht auf der Team-Seite.
+
+## Schritt 8 · Schreiben
 
 1. `runden/runde-NN/runde.json` nach [schema.md](schema.md).
-2. `runden/runde-NN/auswertung.md`: dieselbe Auswertung lesbar, mit allen Belegen. Gliederung: Quellen · Kriterien · Raster · Gelöst · Hypothesen · Rückblick · Vorschläge · Zielvorschlag.
-3. Führe `python3 scripts/seiten.py` und `python3 scripts/pruefen.py` aus. Meldet die Prüfung Fehler, behebe sie in `runde.json` und prüfe erneut.
+2. `runden/runde-NN/auswertung.md`: dieselbe Auswertung lesbar, mit allen Belegen. Gliederung: Zusammenfassung · Quellen · Kriterien · Raster · Gelöst · Hypothesen · Rückblick · Vorschläge · Zielvorschlag.
+3. `input/runde-NN/feedback.md` aus `vorlagen/feedback.md` anlegen, mit den Titeln der Vorschläge und dem Zielvorschlag. Die Teamleitung ergänzt es im Gespräch mit dem Team.
+4. Führe `python3 scripts/seiten.py` und `python3 scripts/pruefen.py` aus. Meldet die Prüfung Fehler, behebe sie in `runde.json` und prüfe erneut.
 
-## Schritt 8 · Abschluss
+## Schritt 9 · Abschluss
 
-Sag der Teamleitung in höchstens fünf Sätzen: die zwei wichtigsten Befunde, die Vorschläge, und dass das Team jetzt Feedback geben soll (in `input/runde-NN/feedback.md`), bevor `/puls-entscheiden NN` läuft.
+Sag der Teamleitung in höchstens fünf Sätzen: die zwei wichtigsten Befunde, die Vorschläge, und dass das Team jetzt Feedback geben soll (die vorausgefüllte `input/runde-NN/feedback.md`), bevor `/puls-entscheiden NN` läuft. Empfiehl, die Prüf-Agenten `pruefer-auswertung` und `pruefer-nutzung` laufen zu lassen.

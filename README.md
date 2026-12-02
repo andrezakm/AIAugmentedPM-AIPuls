@@ -12,6 +12,7 @@ Erfassen ──► Auswerten ──► Vorschlagen ──► Feedback ──► 
    └────────────────────── nächste Runde ◄────────────────────┘
 ```
 
+- **Monitoring zuerst:** Ganz oben je Kriterium eine Trendkurve über alle Runden, darunter eine kurze Zusammenfassung der gewählten Runde.
 - **Zwei Ebenen:** Fortschritt (Nutzung, Austausch, was funktioniert, was gelöst ist) und Stimmung (Zuversicht, Klarheit, Sorgen, Probleme, Wünsche).
 - **Zwei Seiten:** `output/team.html` für alle, ohne Namen und Zitate. `output/teamleitung.html` mit Belegen, nur für die Teamleitung.
 - **Das Team entscheidet.** Das System schlägt vor, das Team setzt Ziel und Status.
@@ -29,17 +30,17 @@ Erfassen ──► Auswerten ──► Vorschlagen ──► Feedback ──► 
 1. Repo klonen und in Claude Code öffnen.
 2. `context/team.md` durch dein Team ersetzen: Kürzel, Rollen, Gruppen mit mindestens zwei Personen, Frequenz, AI-Kanal.
 3. Die Beispieldaten entfernen: `input/runde-*`, `runden/runde-*`, `output/*`, Einträge in `fragen.md`.
-4. `/puls-start` ausführen. Es erzeugt Startumfrage, Interviewleitfaden und eine Nachricht an das Team, welche Quellen einfließen.
+4. `/puls-start` ausführen. Es erzeugt Startumfrage, Interviewleitfaden und eine Nachricht an das Team, welche Quellen einfließen. Alles landet in `input/runde-01/vorbereitung/` und wird nicht ausgewertet.
 
 ### Jede Runde
 
 | Schritt | Wer | Was |
 |---|---|---|
 | 1 | Teamleitung | Eingänge nach `input/runde-NN/` legen. Formate stehen in `vorlagen/`. Runde 1: Startumfrage, Interviews, Nutzung. Danach: Retro-Slot, AI-Kanal, Stimmungs-Check, Nutzung. |
-| 2 | Claude | `/puls-runde NN` wertet aus und macht Vorschläge und einen Zielvorschlag. |
-| 3 | Team | Bespricht die Seite in 15 bis 20 Minuten. Notizen nach `input/runde-NN/feedback.md`: Welche Vorschläge gehen wir an, welches Ziel gilt? |
+| 2 | Claude | `/puls-runde NN` wertet aus, schreibt die Zusammenfassung, macht Vorschläge und einen Zielvorschlag und legt `input/runde-NN/feedback.md` vorausgefüllt an. Hat der Kanal-Export keine Spalte `typ`, zeigt Claude zuerst eine Verschlagwortung zur Freigabe. |
+| 3 | Team | Bespricht die Seite in 15 bis 20 Minuten. Die Teamleitung ergänzt `input/runde-NN/feedback.md` (Format: `vorlagen/feedback.md`): Welche Vorschläge gehen wir an, mit Titel wie auf der Seite, welches Ziel gilt, wörtlich? |
 | 4 | Claude | `/puls-entscheiden NN` trägt Entscheidungen und Ziel ein und baut die Seiten. |
-| 5 | Teamleitung | `output/team.html` mit dem Team teilen. |
+| 5 | Teamleitung | Prüf-Agenten laufen lassen (siehe unten), dann `output/team.html` mit dem Team teilen. |
 
 Fragen zwischendurch: `/puls-frage`, zum Beispiel „Warum ist Klarheit gestiegen?“. Jede Frage landet in `fragen.md`. Was jemand nachfragen muss, war auf der Seite nicht klar genug.
 
@@ -51,6 +52,17 @@ python3 scripts/seiten.py       # Seiten bauen
 python3 scripts/pruefen.py      # Abnahmekriterien prüfen
 ```
 
+## Prüfen
+
+Zwei Ebenen, beide nach jeder Runde und jeder Änderung:
+
+1. **Skript:** `python3 scripts/pruefen.py` prüft alles, was sich zählen lässt: Datenschutz, Quellen, Belege, Ziel vom Team, Monitoring, Zusammenfassung.
+2. **Prüf-Agenten** in `.claude/agents/` prüfen, was ein Skript nicht kann. In Claude Code: „Lass den pruefer-auswertung und den pruefer-nutzung laufen.“
+   - `pruefer-auswertung`: Deutung ohne Quelle, Ranking in Worten, Einflussbereich, Zusammenfassung.
+   - `pruefer-nutzung`: Lesbarkeit der Seite als Bild, README aus Sicht einer neuen Teamleitung, Chat mit Testfragen.
+
+Beide liefern ein Urteil je Kriterium und Befunde mit Fundstelle. Die Berichte aus dem Bau stehen in `docs/pruefberichte/`.
+
 ## Aufbau
 
 | Ort | Inhalt |
@@ -61,10 +73,11 @@ python3 scripts/pruefen.py      # Abnahmekriterien prüfen
 | `input/runde-NN/` | Rohdaten einer Runde |
 | `runden/runde-NN/` | `zahlen.json` (Skript), `runde.json` (Auswertung), `auswertung.md` (lesbar) |
 | `.claude/skills/` | `puls-start`, `puls-runde`, `puls-entscheiden`, `puls-frage` |
+| `.claude/agents/` | `pruefer-auswertung`, `pruefer-nutzung` |
 | `scripts/` | `zaehlen.py`, `seiten.py`, `pruefen.py` |
 | `output/` | Die beiden Seiten |
-| `docs/` | Anforderungen, Entscheidungen, Spezifikation, Making-of |
+| `docs/` | Anforderungen, Entscheidungen, Spezifikation, Prüfberichte, Making-of |
 
 ## Datenschutz
 
-Die Team-Seite enthält keine Namen, keine Kürzel und keine wörtlichen Zitate. Rollen mit nur einer Person erscheinen nur in Gruppen. Die Nutzung erscheint nur für Gruppen, nie für Personen. Andere Kanäle, Direktnachrichten und E-Mails fließen nie ein. Für ein echtes Team: `input/`, `runden/` und `output/` nicht in ein öffentliches Repo committen.
+Die Team-Seite enthält keine Namen, keine Kürzel und keine wörtlichen Zitate. Rollen mit nur einer Person erscheinen nur in Gruppen. Die Nutzung erscheint nur für Gruppen, nie für Personen. Haben alle in einer Gruppe denselben Wert, wird er nicht ausgewiesen, weil sonst jeder Einzelwert bekannt wäre. Rollen mit nur einer Person nennt das System nie. Andere Kanäle, Direktnachrichten und E-Mails fließen nie ein. Für ein echtes Team: `input/`, `runden/` und `output/` nicht in ein öffentliches Repo committen.

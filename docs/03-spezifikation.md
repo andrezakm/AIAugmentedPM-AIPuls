@@ -58,7 +58,7 @@ Rollen mit nur einer Person erscheinen auf der Team-Seite nicht einzeln. Sie wer
 
 ## 5 · Abnahmekriterien
 
-**S** = prüft ein Skript · **G** = prüft ein Gutachter (Mensch oder Prüf-Agent).
+**S** = prüft ein Skript (`scripts/pruefen.py`) · **G** = prüft ein Gutachter: Mensch oder Prüf-Agent (`.claude/agents/`).
 
 | ID | Kriterium | Prüfung |
 |---|---|---|
@@ -75,6 +75,8 @@ Rollen mit nur einer Person erscheinen auf der Team-Seite nicht einzeln. Sie wer
 | AK-11 | Die Vorschläge liegen im eigenen Einflussbereich des Teams und brauchen keine Erlaubnis von oben. | G |
 | AK-12 | `scripts/seiten.py` baut beide Seiten aus den drei Beispielrunden ohne Fehler, die Seiten funktionieren ohne Internet. | S |
 | AK-13 | Eine Teamleitung, die das Repo zum ersten Mal öffnet, kommt mit der README in einer Runde bis zur fertigen Seite. | G |
+| AK-14 | Beide Seiten beginnen direkt unter dem Kopf mit dem Monitoring: je Kriterium eine Trendkurve über alle Runden, mit Wert je Runde. Eine Runde ohne Messung erscheint als Lücke, nicht als Null. Die Kurven hängen nicht von der gewählten Runde ab. | S + G |
+| AK-15 | Unter dem Monitoring steht für die gewählte Runde eine Zusammenfassung mit zwei bis fünf Sätzen. Jeder Satz verweist auf Themen, Hypothesen, Vorschläge oder Kriterien derselben Runde, die es gibt. Kein Satz behauptet mehr, als seine Verweise tragen. Vermutungen sind gekennzeichnet. | S + G |
 
 ## 6 · Änderungen beim Bau
 
@@ -88,3 +90,6 @@ Stand: erster Entwurf, 2. Dezember 2026.
 | Nutzung erscheint auch auf der Teamleitungs-Seite nur nach Gruppen. | Einzelwerte pro Person wären der Anfang von Überwachung. Die Gruppe hat das ausdrücklich ausgeschlossen. |
 | AK-02 nimmt `feedback.md` aus. | Ziel und Begründungen sind Entscheidungen des Teams und sollen wörtlich erscheinen (AK-09). Beide Kriterien hatten sich sonst widersprochen. |
 | Zusätzliche Prüfung: Jedes Zitat steht wörtlich in seiner Quelle. | Belege, die es nicht gibt, wären die schlimmste Form von Deutung. |
+| Iteration 1: Zitat-Prüfung ab vier Wörtern. | Kürzere Fragmente wie „Teamregel ist fertig.“ sind normale Sprache und lassen keine Person erkennen. |
+| Iteration 1: Systemtexte nennen keine Rolle mit nur einer Person, Gruppenwerte, die für alle gleich sind, werden nicht ausgewiesen, Themen nennen die Zahl der Personen. | Befunde der Prüf-Agenten: Die Gruppe allein schützt nicht (`docs/pruefberichte/iteration-1-ausgangsstand.md`). |
+| Iteration 1: Feedback nennt Vorschläge mit Titel, `/puls-runde` legt es vorausgefüllt an. | Die Team-Seite zeigt keine IDs. |

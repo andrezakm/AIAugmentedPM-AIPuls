@@ -47,7 +47,8 @@
       "veraenderung": {
         "vorher": 2.6,
         "nachher": 3.0,
-        "richtung": "steigt"
+        "richtung": "steigt",
+        "messung_geaendert": true
       }
     },
     "klarheit": {
@@ -69,7 +70,8 @@
       "veraenderung": {
         "vorher": 2.1,
         "nachher": 3.3,
-        "richtung": "steigt"
+        "richtung": "steigt",
+        "messung_geaendert": true
       }
     },
     "nutzung": {
@@ -91,7 +93,8 @@
       "veraenderung": {
         "vorher": 2.3,
         "nachher": 2.8,
-        "richtung": "steigt"
+        "richtung": "steigt",
+        "messung_geaendert": false
       }
     },
     "austausch": {
@@ -108,7 +111,8 @@
       "veraenderung": {
         "vorher": null,
         "nachher": 3.0,
-        "richtung": "erstmals gemessen"
+        "richtung": "erstmals gemessen",
+        "messung_geaendert": false
       }
     }
   },
@@ -160,11 +164,10 @@
     "sorgen": [
       {
         "id": "S2-1",
-        "thema": "Fehler in erzeugtem Code werden übersehen",
+        "thema": "Fehler in erzeugtem Code könnten übersehen werden",
         "nennungen": 3,
-        "gruppen": {
-          "Entwicklung": 3
-        },
+        "personen": 1,
+        "gruppen": {},
         "belege": [
           {
             "quelle": "retro-slot",
@@ -192,6 +195,7 @@
         "id": "P2-1",
         "thema": "Offene Fragen, was mit Daten erlaubt ist",
         "nennungen": 5,
+        "personen": 3,
         "gruppen": {
           "Entwicklung": 1,
           "Produkt": 1,
@@ -234,9 +238,8 @@
         "id": "P2-2",
         "thema": "Das Review von erzeugtem Code kostet viel Zeit",
         "nennungen": 3,
-        "gruppen": {
-          "Entwicklung": 3
-        },
+        "personen": 1,
+        "gruppen": {},
         "belege": [
           {
             "quelle": "retro-slot",
@@ -262,9 +265,8 @@
         "id": "P2-3",
         "thema": "Ergebnisse sind generisch",
         "nennungen": 3,
-        "gruppen": {
-          "Produkt": 3
-        },
+        "personen": 1,
+        "gruppen": {},
         "belege": [
           {
             "quelle": "retro-slot",
@@ -290,9 +292,8 @@
         "id": "P2-4",
         "thema": "Erzeugte Dokumentation braucht viel Nacharbeit",
         "nennungen": 3,
-        "gruppen": {
-          "Entwicklung": 3
-        },
+        "personen": 1,
+        "gruppen": {},
         "belege": [
           {
             "quelle": "kanal",
@@ -320,6 +321,7 @@
         "id": "F2-1",
         "thema": "Code und Fehlermeldungen erklären lassen",
         "nennungen": 5,
+        "personen": 3,
         "gruppen": {
           "Entwicklung": 3,
           "Weitere": 2
@@ -359,42 +361,9 @@
       },
       {
         "id": "F2-2",
-        "thema": "Tests mit AI schreiben",
-        "nennungen": 4,
-        "gruppen": {
-          "Entwicklung": 4
-        },
-        "belege": [
-          {
-            "quelle": "kanal",
-            "person": "DEV1",
-            "zitat": "Tests für den Export-Service mit Claude Code geschrieben. 40 Minuten statt geschätzt zwei Stunden.",
-            "runde": 2
-          },
-          {
-            "quelle": "stimmung",
-            "person": "DEV1",
-            "zitat": "Tests in der Hälfte der Zeit.",
-            "runde": 2
-          },
-          {
-            "quelle": "kanal",
-            "person": "DEV3",
-            "zitat": "Hat beim ersten Mal gestimmt, Tests dazu auch.",
-            "runde": 2
-          },
-          {
-            "quelle": "stimmung",
-            "person": "DEV3",
-            "zitat": "IBAN-Regex hat beim ersten Mal gestimmt.",
-            "runde": 2
-          }
-        ]
-      },
-      {
-        "id": "F2-3",
         "thema": "Ticketbeschreibungen und Zusammenfassungen",
         "nennungen": 4,
+        "personen": 2,
         "gruppen": {
           "Produkt": 2,
           "Weitere": 2
@@ -427,12 +396,53 @@
         ]
       },
       {
+        "id": "F2-3",
+        "thema": "Tests mit AI schreiben",
+        "nennungen": 2,
+        "personen": 1,
+        "gruppen": {},
+        "belege": [
+          {
+            "quelle": "kanal",
+            "person": "DEV1",
+            "zitat": "Tests für den Export-Service mit Claude Code geschrieben. 40 Minuten statt geschätzt zwei Stunden.",
+            "runde": 2
+          },
+          {
+            "quelle": "stimmung",
+            "person": "DEV1",
+            "zitat": "Tests in der Hälfte der Zeit.",
+            "runde": 2
+          }
+        ]
+      },
+      {
         "id": "F2-4",
+        "thema": "Validierungslogik erzeugen lassen",
+        "nennungen": 2,
+        "personen": 1,
+        "gruppen": {},
+        "belege": [
+          {
+            "quelle": "kanal",
+            "person": "DEV3",
+            "zitat": "Hat beim ersten Mal gestimmt, Tests dazu auch.",
+            "runde": 2
+          },
+          {
+            "quelle": "stimmung",
+            "person": "DEV3",
+            "zitat": "IBAN-Regex hat beim ersten Mal gestimmt.",
+            "runde": 2
+          }
+        ]
+      },
+      {
+        "id": "F2-5",
         "thema": "Muster in Interviewnotizen finden",
         "nennungen": 2,
-        "gruppen": {
-          "Produkt": 2
-        },
+        "personen": 1,
+        "gruppen": {},
         "belege": [
           {
             "quelle": "kanal",
@@ -449,12 +459,11 @@
         ]
       },
       {
-        "id": "F2-5",
+        "id": "F2-6",
         "thema": "Der Kanal macht sichtbar, wer was ausprobiert",
         "nennungen": 2,
-        "gruppen": {
-          "Weitere": 2
-        },
+        "personen": 1,
+        "gruppen": {},
         "belege": [
           {
             "quelle": "stimmung",
@@ -471,12 +480,11 @@
         ]
       },
       {
-        "id": "F2-6",
-        "thema": "Der Entwurf der Teamregel klärt die meisten Datenfragen",
+        "id": "F2-7",
+        "thema": "Der Entwurf der Teamregel klärt viele Datenfragen, drei sind noch offen",
         "nennungen": 1,
-        "gruppen": {
-          "Entwicklung": 1
-        },
+        "personen": 1,
+        "gruppen": {},
         "belege": [
           {
             "quelle": "retro-slot",
@@ -492,6 +500,7 @@
         "id": "W2-1",
         "thema": "Abläufe Schritt für Schritt sehen, nicht nur Ergebnisse",
         "nennungen": 2,
+        "personen": 2,
         "gruppen": {
           "Entwicklung": 1,
           "Produkt": 1
@@ -515,9 +524,8 @@
         "id": "W2-2",
         "thema": "Beispiele für Arbeit außerhalb von Code",
         "nennungen": 1,
-        "gruppen": {
-          "Weitere": 1
-        },
+        "personen": 1,
+        "gruppen": {},
         "belege": [
           {
             "quelle": "retro-slot",
@@ -529,31 +537,25 @@
       }
     ]
   },
-  "geloest": [
-    {
-      "thema": "Es gibt keine feste Stelle, an der man Fragen stellen kann",
-      "aus": "P1-4",
-      "beleg": {
-        "quelle": "retro-slot",
-        "person": "WS",
-        "zitat": "Code erklären lassen, mit dem Tipp aus dem Kanal. Das hat geholfen.",
-        "runde": 2
-      },
-      "thema_vorrunde": "Es gibt keine feste Stelle, an der man Fragen stellen kann"
-    }
-  ],
+  "geloest": [],
   "hypothesen": [
     {
       "id": "H2-1",
-      "beobachtung": "6 von 9 Beispielen im Kanal kommen aus der Entwicklung, 1 aus der Gruppe Weitere. Im Retro-Slot fällt der Satz, die Beispiele seien fast alle Code.",
-      "hypothese": "Die geteilten Beispiele passen kaum zur Arbeit außerhalb der Entwicklung. Deshalb wird dort weniger geteilt und weniger genutzt.",
-      "pruefung": "In der Pairing-Stunde gezielt Abläufe für Produkt und Design zeigen und in Runde 3 zählen, aus welchen Gruppen Beispiele kommen."
+      "beobachtung": "6 von 9 Beispielen im Kanal kommen aus der Entwicklung. Im Retro-Slot fällt der Satz, die Beispiele seien fast alle Code.",
+      "hypothese": "Für Arbeit außerhalb von Code fehlen passende Beispiele. Das könnte erklären, warum von dort wenige Beispiele kommen.",
+      "pruefung": "In den Pairing-Stunden gezielt Abläufe für Arbeit außerhalb von Code zeigen und in Runde 3 zählen, aus welchen Gruppen Beispiele kommen."
     },
     {
       "id": "H2-2",
-      "beobachtung": "Zuversicht steigt auf 3,0, zugleich wird das Review von erzeugtem Code dreimal als Problem und das Übersehen von Fehlern dreimal als Sorge genannt.",
+      "beobachtung": "Zuversicht steht bei 3,0, gemessen erstmals mit dem Stimmungs-Check. Eine Person nennt das Review von erzeugtem Code dreimal als Problem. Eine andere beschreibt einen vergessenen Rollback, der noch rechtzeitig auffiel.",
       "hypothese": "Ein Teil der gewonnenen Zeit geht im Review verloren, weil es keine gemeinsame Art gibt, erzeugten Code zu prüfen.",
-      "pruefung": "Eine kurze Review-Checkliste ausprobieren und in Runde 3 zählen, ob Review und übersehene Fehler seltener genannt werden."
+      "pruefung": "Eine kurze Review-Checkliste ausprobieren und in Runde 3 zählen, wie oft das Review als Problem genannt wird und von wie vielen Personen."
+    },
+    {
+      "id": "H2-3",
+      "beobachtung": "Von 5 Fragen im Kanal wurden 3 beantwortet. Offen blieben zwei Erlaubnis-Fragen.",
+      "hypothese": "Der Kanal wird zur Anlaufstelle für Fragen. Ob damit das Problem gelöst ist, keine feste Stelle für Fragen zu haben, lässt sich noch nicht sagen.",
+      "pruefung": "In Runde 3 zählen, wie viele Fragen beantwortet werden und von wie vielen verschiedenen Personen."
     }
   ],
   "rueckblick": [
@@ -591,19 +593,19 @@
       "vorher": 2.3,
       "nachher": 2.8,
       "bewegt": "ja",
-      "einordnung": "Nutzung ist auch ohne Pairing gestiegen. In der Gruppe Weitere nutzt weiterhin niemand Skills oder Claude Code, und der Wunsch, Abläufe zu sehen, kommt wieder."
+      "einordnung": "Nutzung ist auch ohne Pairing gestiegen. Der Wunsch, Abläufe Schritt für Schritt zu sehen, kommt wieder."
     }
   ],
   "vorschlaege": [
     {
       "id": "V2-1",
-      "titel": "Pairing-Stunden für Produkt und Design",
+      "titel": "Pairing-Stunden über Gruppen hinweg",
       "beschreibung": "Wer einen Ablauf hat, der funktioniert, zeigt ihn einer Person aus einer anderen Gruppe eine Stunde lang Schritt für Schritt.",
       "kriterium": "nutzung",
       "annahme": "Wer einen Ablauf einmal gesehen hat, nutzt AI an mehr Tagen und tiefer.",
       "einflussbereich": "Das Team verteilt seine Zeit selbst.",
       "entscheidung": "angenommen",
-      "begruendung_team": "Je eine Stunde für zwei Personen aus Produkt und Design, dazu ein Austausch innerhalb von Produkt und Entwicklung."
+      "begruendung_team": "Je eine Stunde, Schritt für Schritt, über Gruppen hinweg."
     },
     {
       "id": "V2-2",
@@ -628,8 +630,45 @@
   ],
   "zielvorschlag": {
     "text": "Das Ziel beibehalten und ergänzen: Jede Rolle hat mindestens einen Ablauf mit AI, der im Alltag funktioniert.",
-    "begruendung": "Die Datenfragen sind fast geklärt, und im Kanal sieht man, wer was ausprobiert. Offen ist, dass die Beispiele fast nur aus der Entwicklung kommen."
+    "begruendung": "Der Entwurf der Teamregel klärt viele Datenfragen, drei liegen bei der zuständigen Stelle. Im Kanal sieht man, wer was ausprobiert. Offen ist, dass die Beispiele fast nur aus der Entwicklung kommen."
   },
+  "tldr": [
+    {
+      "satz": "Der neue Kanal funktioniert: Austausch ist zum ersten Mal messbar, und die meisten Fragen bekommen eine Antwort.",
+      "grundlage": [
+        "V1-1",
+        "austausch",
+        "H2-3"
+      ],
+      "vermutung": false
+    },
+    {
+      "satz": "Aus der allgemeinen Unsicherheit über Daten sind drei konkrete Fragen geworden, die bei der zuständigen Stelle liegen.",
+      "grundlage": [
+        "P2-1",
+        "F2-7",
+        "V1-2"
+      ],
+      "vermutung": false
+    },
+    {
+      "satz": "Neu als Problem genannt wird der Aufwand, erzeugten Code zu prüfen.",
+      "grundlage": [
+        "P2-2",
+        "S2-1",
+        "H2-2"
+      ],
+      "vermutung": false
+    },
+    {
+      "satz": "Die geteilten Beispiele kommen fast nur aus der Entwicklung. Vermutlich fehlen passende Beispiele für andere Arbeit.",
+      "grundlage": [
+        "H2-1",
+        "W2-2"
+      ],
+      "vermutung": true
+    }
+  ],
   "ziel": {
     "text": "Bis Anfang Oktober weiß jede und jeder im Team, was mit welchen Daten erlaubt ist. Und wir sehen voneinander, wer was ausprobiert. Neu: Jede Rolle hat mindestens einen Ablauf mit AI, der im Alltag funktioniert.",
     "entschieden_am": "2026-09-21",

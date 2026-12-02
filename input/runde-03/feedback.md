@@ -4,9 +4,9 @@ Datum: 2026-10-05 · Sprint-Planung, 20 Minuten · alle acht anwesend · Notizen
 
 ## Zu den Vorschlägen
 
-- **V3-1 Ablauf-Steckbriefe je Rolle:** Angenommen. Jede Gruppe schreibt auf einer halben Seite ihren Ablauf auf, der funktioniert. Liegt dann im Team-Ordner.
-- **V3-2 Design-Beispiele von außen holen:** Angenommen. DS fragt in der Design-Community der Firma nach zwei Beispielen und teilt sie im Kanal.
-- **V3-3 Rücklauf des Stimmungs-Checks im Retro-Slot ansprechen:** Abgelehnt. Das Team will den Check freiwillig lassen und nicht erinnern. Der sinkende Rücklauf soll aber weiter auf der Seite stehen.
+- **Ein Ablauf-Steckbrief je Gruppe:** Angenommen. Jede Gruppe schreibt auf einer halben Seite ihren Ablauf auf, der funktioniert. Liegt dann im Team-Ordner.
+- **Beispiele von außen holen:** Angenommen. DS fragt in der Design-Community der Firma nach zwei Beispielen und teilt sie im Kanal.
+- **Den Rücklauf des Stimmungs-Checks im Retro-Slot ansprechen:** Abgelehnt. Das Team will den Check freiwillig lassen und nicht erinnern. Der sinkende Rücklauf soll aber weiter auf der Seite stehen.
 
 ## Zum Ziel
 

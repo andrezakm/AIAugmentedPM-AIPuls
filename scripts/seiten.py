@@ -20,6 +20,11 @@ KRIT = {
 }
 RASTER = {"sorgen": "Sorgen", "probleme": "Probleme", "funktioniert": "Was funktioniert", "wuensche": "Wünsche"}
 PFEIL = {"steigt": "↑", "sinkt": "↓", "gleich": "→", "erstmals gemessen": "neu", "nicht messbar": "–"}
+ZIELVORSCHLAG = {"übernommen": "Das Team hat den Zielvorschlag des Systems übernommen",
+                 "angepasst": "Das Team hat den Zielvorschlag des Systems angepasst",
+                 "eigenes": "Das Team hat ein eigenes Ziel gesetzt"}
+VORZIEL = {"erstes Ziel": "Erstes Ziel", "beibehalten": "Ziel der Vorrunde beibehalten", "ergänzt": "Ziel der Vorrunde ergänzt",
+           "erreicht": "Ziel der Vorrunde erreicht", "ersetzt": "Ziel der Vorrunde ersetzt"}
 ENTSCHEIDUNG = {"angenommen": "angenommen", "abgelehnt": "abgelehnt", "zurückgestellt": "zurückgestellt", None: "offen"}
 
 
@@ -108,11 +113,44 @@ th{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:u
 .pflanze{display:flex;gap:14px;align-items:end;margin-top:6px}
 footer{margin-top:40px;border-top:2px solid var(--ink);padding-top:12px;font-family:var(--mono);font-size:11px;color:var(--mute)}
 .verlauf td.v{font-family:var(--mono)}
+.monitor{border-bottom:2px solid var(--ink);padding-bottom:18px;margin-bottom:22px}
+.monitor>h2{font-family:var(--display);font-weight:900;font-size:28px;text-transform:uppercase;margin:0 0 2px}
+.kurven{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:10px}
+@media (max-width:900px){.kurven{grid-template-columns:1fr 1fr}}
+@media (max-width:420px){.kurven{grid-template-columns:1fr}}
+.kurve{border:1px solid var(--rule);padding:10px 12px 6px}
+.kurve .n{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.kurve .eb{font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.kurve svg{width:100%;height:auto;display:block;margin-top:4px}
+.kurve .gitter{stroke:var(--rule);stroke-width:1}
+.kurve .linie{fill:none;stroke-width:2.5}
+.kurve.fortschritt .linie{stroke:var(--blue)}.kurve.fortschritt .punkt{fill:var(--blue)}
+.kurve.stimmung .linie{stroke:var(--red)}.kurve.stimmung .punkt{fill:var(--red)}
+.kurve .linie.wechsel{stroke-dasharray:4 4}
+.kurve .leer-punkt{fill:var(--paper);stroke:var(--mute);stroke-width:1.5;stroke-dasharray:2 2}
+.kurve text{font-family:var(--mono);font-size:11px;fill:var(--ink)}
+.kurve text.achse{fill:var(--mute);font-size:10px}
+.kurve .wahl{fill:var(--soft);opacity:0}.kurve .wahl.on{opacity:1}
+.legende{font-family:var(--mono);font-size:10.5px;color:var(--mute);margin-top:8px}
+.tldr{border-left:4px solid var(--ink);padding:4px 0 4px 16px;margin:0 0 24px}
+.tldr .eyebrow{margin-bottom:6px}
+.tldr ul{margin:0;padding-left:18px;font-size:16px;line-height:1.5}
+.tldr li{margin:3px 0}
+.tldr .verm{font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--mute);color:var(--mute);padding:0 5px;margin-left:6px;white-space:nowrap}
+.tldr .grund{font-family:var(--mono);font-size:10.5px;color:var(--mute);margin-left:6px}
+.karte .wechsel{display:inline-block;margin-top:4px;font-family:var(--mono);font-size:10.5px;color:var(--mute);border:1px dashed var(--mute);padding:1px 6px}
+@media (max-width:640px){
+ table.karten-mobil thead{display:none}
+ table.karten-mobil tr{display:block;border-bottom:1px solid var(--rule);padding:8px 0}
+ table.karten-mobil td{display:block;border:0;padding:3px 0}
+ table.karten-mobil td::before{content:attr(data-label);display:block;font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+}
 """
 
 JS = """
 const b=[...document.querySelectorAll('nav.runden button')],s=[...document.querySelectorAll('section.runde')];
-function zeige(i){b.forEach((x,j)=>x.setAttribute('aria-pressed',j===i));s.forEach((x,j)=>x.classList.toggle('on',j===i));}
+function zeige(i){b.forEach((x,j)=>x.setAttribute('aria-pressed',j===i));s.forEach((x,j)=>x.classList.toggle('on',j===i));
+document.querySelectorAll('.kurve .wahl').forEach(x=>x.classList.toggle('on',+x.dataset.i===i));}
 b.forEach((x,i)=>x.addEventListener('click',()=>zeige(i)));zeige(b.length-1);
 """
 
@@ -145,7 +183,11 @@ def karte(key, k):
     belege = "".join(f'<li>{e(b["text"])} · Runde {b["runde"]}</li>' for b in k["belege"])
     return (f'<div class="karte" data-kriterium="{key}"><div class="n">{e(name)}</div>'
             f'<div class="w">{zahl(k["wert"])}{vt}</div>'
-            f'<div class="bar"><i style="width:{(k["wert"] - 1) / 4 * 100:.0f}%"></i></div><ul>{belege}</ul></div>')
+            + ('<span class="wechsel">Messung geändert, Vergleich mit Vorsicht</span>' if ver and ver.get("messung_geaendert") else "")
+            + f'<div class="bar"><i style="width:{(k["wert"] - 1) / 4 * 100:.0f}%"></i></div><ul>{belege}</ul></div>')
+
+
+LEGENDE = '<p class="legende">Zahl der Nennungen · von wie vielen Personen · aus welchen Gruppen. Kommt ein Thema von einer Person, steht keine Gruppe dabei.</p>'
 
 
 def themen(liste, detail):
@@ -153,8 +195,9 @@ def themen(liste, detail):
         return '<p class="leer">Keine Nennungen in dieser Runde.</p>'
     out = ['<ul class="themen">']
     for t in liste:
-        gr = " · ".join(f"{g} {n}" for g, n in t["gruppen"].items())
-        zeile = f'{e(t["thema"])} <span class="c">{t["nennungen"]}× · {e(gr)}</span>'
+        teile = [f'{t["nennungen"]}×', f'{t["personen"]} ' + ("Person" if t["personen"] == 1 else "Personen")]
+        teile += [f"{g} {n}" for g, n in t["gruppen"].items()]
+        zeile = f'{e(t["thema"])} <span class="c">{e(" · ".join(teile))}</span>'
         if detail:
             zitate = "".join(f'<blockquote>„{e(b["zitat"])}“ · {e(b["person"])}, {e(b["quelle"])}</blockquote>' for b in t["belege"])
             zeile += f'<details><summary>Belege ({len(t["belege"])})</summary>{zitate}</details>'
@@ -168,14 +211,18 @@ def gruppentabelle(r):
     kanal = (r.get("kanal") or {}).get("beispiele_nach_gruppe", {})
     if not ng:
         return ""
+    def tief(v):
+        n, alle = v["skills_oder_claude_code"], v["personen"]
+        return "nicht ausgewiesen*" if n in (0, alle) else f"{n} von {alle}"
     zeilen = "".join(
-        f'<tr><td>{e(g)} ({v["personen"]})</td><td>{zahl(v["aktive_tage_mittel"])} von 10</td>'
-        f'<td>{v["skills_oder_claude_code"]} von {v["personen"]}</td><td>{kanal.get(g, "–") if kanal else "–"}</td></tr>'
+        f'<tr><td data-label="Gruppe">{e(g)} ({v["personen"]})</td><td data-label="Aktive Tage im Mittel">{zahl(v["aktive_tage_mittel"])} von 10</td>'
+        f'<td data-label="Skills oder Claude Code">{tief(v)}</td><td data-label="Beispiele im Kanal">{kanal.get(g, "–") if kanal else "–"}</td></tr>'
         for g, v in ng.items())
-    return ('<h3>Nach Gruppen</h3><div class="tbl"><table><thead><tr><th>Gruppe</th><th>Aktive Tage im Mittel</th>'
+    return ('<h3>Nach Gruppen</h3><div class="tbl"><table class="karten-mobil"><thead><tr><th>Gruppe</th><th>Aktive Tage im Mittel</th>'
             '<th>Skills oder Claude Code</th><th>Beispiele im Kanal</th></tr></thead>'
             f'<tbody>{zeilen}</tbody></table></div>'
-            '<p class="klein">Gruppen in fester Reihenfolge, nicht nach Werten geordnet. Einzelne Personen erscheinen nie.</p>')
+            '<p class="klein">Gruppen in fester Reihenfolge, nicht nach Werten geordnet. Einzelne Personen erscheinen nie. '
+            '* Haben alle in einer Gruppe denselben Wert, wäre jeder Einzelwert erkennbar. Dann steht er nicht hier.</p>')
 
 
 def wirkung(v, naechste):
@@ -188,18 +235,34 @@ def wirkung(v, naechste):
     return "kein Rückblick"
 
 
+def tldr_html(r, detail):
+    saetze = r.get("tldr") or []
+    if not saetze:
+        return '<div class="tldr" data-tldr="0"><div class="eyebrow">Kurz gesagt</div><p class="leer">Noch keine Zusammenfassung.</p></div>'
+    li = ""
+    for t in saetze:
+        li += f'<li>{e(t["satz"])}'
+        if t.get("vermutung"):
+            li += '<span class="verm">Vermutung</span>'
+        if detail:
+            li += f'<span class="grund">{e(", ".join(t["grundlage"]))}</span>'
+        li += "</li>"
+    return (f'<div class="tldr" data-tldr="{len(saetze)}"><div class="eyebrow">Kurz gesagt · Runde {r["runde"]} · '
+            f'Zusammenfassung des Agenten, jeder Satz stützt sich auf die Auswertung unten</div><ul>{li}</ul></div>')
+
+
 def runde_html(r, alle, detail):
     i = alle.index(r)
     naechste = alle[i + 1] if i + 1 < len(alle) else None
     geloest_bis = sum(len(x["geloest"]) for x in alle[: i + 1])
     k = r["kriterien"]
     z = r["ziel"]
-    teile = [f'<section class="runde" id="runde-{r["runde"]:02d}" data-runde="{r["runde"]}">']
+    teile = [f'<section class="runde" id="runde-{r["runde"]:02d}" data-runde="{r["runde"]}">', tldr_html(r, detail)]
 
     if z:
         teile.append(f'<div class="ziel" data-ziel-quelle="{e(z["quelle"])}"><div class="eyebrow">Unser Ziel · vom Team entschieden am {datum(z["entschieden_am"])}</div>'
                      f'<div class="t">{e(z["text"])}</div>'
-                     f'<div class="meta">Zielvorschlag des Systems: {e(z["aus_zielvorschlag"])} · Ziel der Vorrunde: {e(z["vorziel"])}</div></div>')
+                     f'<div class="meta">{e(ZIELVORSCHLAG.get(z["aus_zielvorschlag"], z["aus_zielvorschlag"]))} · {e(VORZIEL.get(z["vorziel"], z["vorziel"]))}</div></div>')
     else:
         teile.append('<div class="ziel" data-ziel-quelle="offen"><div class="eyebrow">Ziel</div><div class="t">Noch nicht entschieden. Das Team gibt zuerst Feedback.</div></div>')
 
@@ -210,7 +273,7 @@ def runde_html(r, alle, detail):
                  '<p class="sub">Was das Team mit AI tut, was läuft und was gelöst ist.</p>'
                  f'<div class="karten">{karte("nutzung", k["nutzung"])}{karte("austausch", k["austausch"])}</div>'
                  f'{gruppentabelle(r)}'
-                 f'<h3>Was funktioniert</h3>{themen(funkt, detail)}'
+                 f'<h3>Was funktioniert</h3>{LEGENDE}{themen(funkt, detail)}'
                  f'<h3>Gelöst</h3><div class="pflanze">{pflanze(geloest_bis)}<div>'
                  f'<p class="klein">{geloest_bis} gelöste Themen seit Runde 1</p>'
                  f'<ul class="themen">{geloest or "<li class=leer>In dieser Runde nichts gelöst.</li>"}</ul></div></div></div>')
@@ -224,27 +287,27 @@ def runde_html(r, alle, detail):
                  '<p class="sub">Wie es dem Team damit geht. Kann vom Fortschritt abweichen.</p>'
                  f'<div class="karten">{karte("zuversicht", k["zuversicht"])}{karte("klarheit", k["klarheit"])}</div>'
                  f'{rltext}<p class="klein">Freitexte: {st["positiv"]} positiv · {st["negativ"]} negativ · {st["neutral"]} neutral. {e(r["stimmung"]["hinweis"])}</p>'
-                 f'<h3>Sorgen</h3>{themen(r["raster"]["sorgen"], detail)}'
+                 f'<h3>Sorgen</h3>{LEGENDE}{themen(r["raster"]["sorgen"], detail)}'
                  f'<h3>Probleme</h3>{themen(r["raster"]["probleme"], detail)}'
                  f'<h3>Wünsche</h3>{themen(r["raster"]["wuensche"], detail)}</div></div>')
 
     # Rückblick
     if r["rueckblick"]:
         zeilen = "".join(
-            f'<tr data-vorschlag="{e(x["vorschlag"])}"><td>{e(x["titel"])}</td><td><span class="tag {e(x["entscheidung_vorrunde"])}">{e(x["entscheidung_vorrunde"])}</span></td>'
-            f'<td>{"ja" if x["umgesetzt"] else "nein"}</td><td>{e(KRIT[x["kriterium"]][0])}: {zahl(x["vorher"])} → {zahl(x["nachher"])}</td>'
-            f'<td>{e(x["bewegt"])}</td><td>{e(x["einordnung"])}</td></tr>' for x in r["rueckblick"])
-        teile.append('<div class="block"><h2>Was aus den Vorschlägen der letzten Runde wurde</h2><div class="tbl"><table>'
+            f'<tr data-vorschlag="{e(x["vorschlag"])}"><td data-label="Vorschlag"><b>{e(x["titel"])}</b></td><td data-label="Entscheidung"><span class="tag {e(x["entscheidung_vorrunde"])}">{e(x["entscheidung_vorrunde"])}</span></td>'
+            f'<td data-label="Umgesetzt">{"ja" if x["umgesetzt"] else "nein"}</td><td data-label="Kriterium">{e(KRIT[x["kriterium"]][0])}: {zahl(x["vorher"])} → {zahl(x["nachher"])}</td>'
+            f'<td data-label="Bewegt">{e(x["bewegt"])}</td><td data-label="Einordnung">{e(x["einordnung"])}</td></tr>' for x in r["rueckblick"])
+        teile.append('<div class="block"><h2>Was aus den Vorschlägen der letzten Runde wurde</h2><div class="tbl"><table class="karten-mobil">'
                      '<thead><tr><th>Vorschlag</th><th>Entscheidung</th><th>Umgesetzt</th><th>Kriterium</th><th>Bewegt</th><th>Einordnung</th></tr></thead>'
                      f'<tbody>{zeilen}</tbody></table></div></div>')
 
     # Vorschläge
     zeilen = "".join(
-        f'<tr data-vorschlag="{e(v["id"])}" data-kriterium="{e(v["kriterium"])}"><td><b>{e(v["titel"])}</b><br><span class="klein">{e(v["beschreibung"])}</span></td>'
-        f'<td>{e(KRIT[v["kriterium"]][0])}<br><span class="klein">{e(v["annahme"])}</span></td>'
-        f'<td><span class="tag {e(ENTSCHEIDUNG[v["entscheidung"]])}">{e(ENTSCHEIDUNG[v["entscheidung"]])}</span><br><span class="klein">{e(v["begruendung_team"] or "")}</span></td>'
-        f'<td class="klein">{e(wirkung(v, naechste))}</td></tr>' for v in r["vorschlaege"])
-    teile.append('<div class="block"><h2>Vorschläge dieser Runde</h2><div class="tbl"><table>'
+        f'<tr data-vorschlag="{e(v["id"])}" data-kriterium="{e(v["kriterium"])}"><td data-label="Vorschlag"><b>{e(v["titel"])}</b><br><span class="klein">{e(v["beschreibung"])}</span></td>'
+        f'<td data-label="Soll verbessern">{e(KRIT[v["kriterium"]][0])}<br><span class="klein">{e(v["annahme"])}</span></td>'
+        f'<td data-label="Team"><span class="tag {e(ENTSCHEIDUNG[v["entscheidung"]])}">{e(ENTSCHEIDUNG[v["entscheidung"]])}</span><br><span class="klein">{e(v["begruendung_team"] or "")}</span></td>'
+        f'<td data-label="Wirkung" class="klein">{e(wirkung(v, naechste))}</td></tr>' for v in r["vorschlaege"])
+    teile.append('<div class="block"><h2>Vorschläge dieser Runde</h2><div class="tbl"><table class="karten-mobil">'
                  '<thead><tr><th>Vorschlag</th><th>Soll verbessern</th><th>Team</th><th>Wirkung</th></tr></thead>'
                  f'<tbody>{zeilen}</tbody></table></div>'
                  f'<p class="klein">Zielvorschlag des Systems: {e(r["zielvorschlag"]["text"])}</p></div>')
@@ -263,15 +326,56 @@ def runde_html(r, alle, detail):
     return "".join(teile)
 
 
+def kurve(key, alle):
+    name, ebene = KRIT[key]
+    w, h, links, rechts, oben, unten = 260, 120, 22, 8, 18, 22
+    innen = 22  # Abstand der ersten und letzten Runde zur Achse, damit Beschriftungen nicht kollidieren
+    n = len(alle)
+    xs = [links + innen + (w - links - rechts - 2 * innen) * (i / (n - 1) if n > 1 else 0.5) for i in range(n)]
+
+    def y(v):
+        return oben + (h - oben - unten) * (5 - v) / 4
+
+    t = [f'<svg viewBox="0 0 {w} {h}" role="img" aria-label="{e(name)} über {n} Runden">']
+    breite = (w - links - rechts - 2 * innen) / max(n - 1, 1)
+    for i, x in enumerate(xs):
+        t.append(f'<rect class="wahl" data-i="{i}" x="{x - breite / 2:.1f}" y="{oben - 14}" width="{breite:.1f}" height="{h - oben - unten + 18}"/>')
+    for v in (1, 3, 5):
+        t.append(f'<line class="gitter" x1="{links}" x2="{w - rechts}" y1="{y(v):.1f}" y2="{y(v):.1f}"/>'
+                 f'<text class="achse" x="{links - 8}" y="{y(v) + 3:.1f}" text-anchor="end">{v}</text>')
+    werte = [r["kriterien"][key]["wert"] if r["kriterien"][key]["messbar"] else None for r in alle]
+    for i in range(1, n):
+        if werte[i - 1] is not None and werte[i] is not None:
+            ver = alle[i]["kriterien"][key].get("veraenderung") or {}
+            kl = "linie wechsel" if ver.get("messung_geaendert") else "linie"
+            t.append(f'<line class="{kl}" x1="{xs[i - 1]:.1f}" y1="{y(werte[i - 1]):.1f}" x2="{xs[i]:.1f}" y2="{y(werte[i]):.1f}"/>')
+    for i, (x, v) in enumerate(zip(xs, werte)):
+        if v is None:
+            t.append(f'<circle class="leer-punkt" data-punkt="leer" cx="{x:.1f}" cy="{y(1):.1f}" r="4"/>'
+                     f'<text class="achse" x="{x:.1f}" y="{y(2):.1f}" text-anchor="middle">n. m.</text>')
+        else:
+            t.append(f'<circle class="punkt" data-punkt="{zahl(v)}" cx="{x:.1f}" cy="{y(v):.1f}" r="4"/>'
+                     f'<text x="{x:.1f}" y="{y(v) - 8:.1f}" text-anchor="middle">{zahl(v)}</text>')
+        t.append(f'<text class="achse" x="{x:.1f}" y="{h - 5}" text-anchor="middle">R{alle[i]["runde"]}</text>')
+    t.append("</svg>")
+    return (f'<div class="kurve {ebene}" data-kurve="{key}" data-runden="{n}"><div class="n">{e(name)}</div>'
+            f'<div class="eb">{"Fortschritt" if ebene == "fortschritt" else "Stimmung"}</div>{"".join(t)}</div>')
+
+
+def monitoring(alle):
+    kurven = "".join(kurve(k, alle) for k in KRIT)
+    return ('<section class="monitor" id="monitoring"><h2>Monitoring</h2>'
+            '<p class="klein">Die vier Kriterien über alle Runden, Skala 1 bis 5. Blau: Fortschritt, Rot: Stimmung. '
+            'Die gewählte Runde ist hinterlegt.</p>'
+            f'<div class="kurven">{kurven}</div>'
+            '<p class="legende">n. m. = nicht messbar, die Kurve hat dort eine Lücke · gestrichelt = Messung geändert, Vergleich mit Vorsicht</p></section>')
+
+
 def verlauf(alle):
-    kopf = "".join(f"<th>Runde {r['runde']}</th>" for r in alle)
-    zeilen = ""
-    for key, (name, _) in KRIT.items():
-        zellen = "".join(f'<td class="v">{zahl(r["kriterien"][key]["wert"]) if r["kriterien"][key]["messbar"] else "nicht messbar"}</td>' for r in alle)
-        zeilen += f"<tr><td>{e(name)}</td>{zellen}</tr>"
-    ziele = "".join(f'<td class="klein">{e(r["ziel"]["text"]) if r["ziel"] else "offen"}</td>' for r in alle)
-    return (f'<div class="block verlauf"><h2>Verlauf</h2><div class="tbl"><table><thead><tr><th>Kriterium</th>{kopf}</tr></thead>'
-            f'<tbody>{zeilen}<tr><td>Ziel</td>{ziele}</tr></tbody></table></div></div>')
+    zeilen = "".join(f'<tr><td data-label="Runde">Runde {r["runde"]}</td><td data-label="Entschieden">{datum(r["ziel"]["entschieden_am"]) if r["ziel"] else "–"}</td>'
+                     f'<td data-label="Ziel">{e(r["ziel"]["text"]) if r["ziel"] else "offen"}</td></tr>' for r in alle)
+    return ('<div class="block verlauf"><h2>Ziele im Verlauf</h2><div class="tbl"><table class="karten-mobil"><thead><tr><th>Runde</th><th>Entschieden</th><th>Ziel</th></tr></thead>'
+            f'<tbody>{zeilen}</tbody></table></div></div>')
 
 
 def seite(alle, detail):
@@ -285,7 +389,7 @@ def seite(alle, detail):
 <body><div class="wrap">
 <header class="top"><div><div class="eyebrow">{e(teamname())} · {"Detailansicht" if detail else "für alle im Team"}</div><h1>AI-<span>Puls</span></h1></div>
 <nav class="runden" aria-label="Runde wählen">{knoepfe}</nav></header>
-{warn}{rumpf}{verlauf(alle)}
+{warn}{monitoring(alle)}{rumpf}{verlauf(alle)}
 <footer>Gebaut mit scripts/seiten.py aus runden/runde-NN/runde.json. Ziel und Entscheidungen setzt das Team, Vorschläge macht das System.</footer>
 </div><script>{JS}</script></body></html>
 """

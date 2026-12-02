@@ -83,3 +83,15 @@ Status je Anforderung: **klar** = in der Gruppe so benannt und nicht bestritten 
 | U-07 | Drill-down zur Quelle in Version 1? | Als später benannt. | Ja, aber schlicht: Jede Aussage nennt Quelle und Runde. |
 | U-08 | Spielerisches Element? | Einmal genannt, nicht vertieft. | Ein schlichtes Bild, das mit gelösten Themen wächst. Kein Punktesystem. |
 | U-09 | Mit welchen Daten wird das Beispiel gebaut? | Es gibt kein echtes Team. | Ein erfundenes Team, wie im Workshop-Deck: Teamlead, zwei PMs, Designerin, drei Entwickler, Werkstudent. Drei Runden mit Beispieldaten. |
+
+---
+
+## F · Anforderungen aus der Prüfung des ersten Entwurfs
+
+Quelle: Feedback von Markus zum ersten Entwurf, 2. Dezember 2026.
+
+| ID | Anforderung | Status |
+|---|---|---|
+| F-01 | Ganz oben auf der Seite, vor allem anderen, steht ein Monitoring der Werte über die Zeit: je Kriterium eine Trendkurve über alle Runden. | klar |
+| F-02 | Die Qualitätskriterien, die kein Skript prüfen kann, prüfen Prüf-Agenten. Sie stehen vor dem nächsten Bauschritt bereit, damit jede Iteration gleich geprüft wird. | klar |
+| F-03 | Unter dem Monitoring steht für jede Runde eine kurze Zusammenfassung (TLDR) des Agenten zu den wichtigsten Entwicklungen, vor allem qualitativ. Jeder Satz verweist auf seine Grundlage, Vermutungen sind als solche gekennzeichnet (vereinbar mit D-01, D-02). | klar |

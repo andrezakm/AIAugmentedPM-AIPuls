@@ -116,8 +116,9 @@
     "sorgen": [
       {
         "id": "S1-1",
-        "thema": "AI erzeugt falsche oder erfundene Inhalte, die niemand bemerkt",
+        "thema": "Falsche oder erfundene Inhalte in AI-Ergebnissen",
         "nennungen": 4,
+        "personen": 4,
         "gruppen": {
           "Entwicklung": 2,
           "Produkt": 2
@@ -153,9 +154,8 @@
         "id": "S1-2",
         "thema": "Die eigene Arbeit könnte durch AI an Wert verlieren",
         "nennungen": 2,
-        "gruppen": {
-          "Weitere": 2
-        },
+        "personen": 1,
+        "gruppen": {},
         "belege": [
           {
             "quelle": "startumfrage",
@@ -175,6 +175,7 @@
         "id": "S1-3",
         "thema": "Angst, beim Ausprobieren etwas falsch zu machen",
         "nennungen": 2,
+        "personen": 2,
         "gruppen": {
           "Produkt": 1,
           "Weitere": 1
@@ -199,11 +200,12 @@
       {
         "id": "P1-1",
         "thema": "Unklar, was mit Kunden-, Nutzer- und Produktionsdaten erlaubt ist",
-        "nennungen": 8,
+        "nennungen": 7,
+        "personen": 6,
         "gruppen": {
           "Entwicklung": 2,
           "Produkt": 2,
-          "Weitere": 4
+          "Weitere": 3
         },
         "belege": [
           {
@@ -237,12 +239,6 @@
             "runde": 1
           },
           {
-            "quelle": "startumfrage",
-            "person": "WS",
-            "zitat": "Ich weiß nicht, ob ich als Werkstudent die gleichen Werkzeuge nutzen darf.",
-            "runde": 1
-          },
-          {
             "quelle": "interview-01",
             "person": "PM2",
             "zitat": "Ich weiß nicht, ob ich die Transkripte hochladen darf.",
@@ -260,6 +256,7 @@
         "id": "P1-2",
         "thema": "Ergebnisse sind generisch und brauchen viel Nacharbeit",
         "nennungen": 3,
+        "personen": 2,
         "gruppen": {
           "Produkt": 2,
           "Weitere": 1
@@ -287,11 +284,13 @@
       },
       {
         "id": "P1-3",
-        "thema": "Unklar, wofür AI im Team genutzt werden soll",
-        "nennungen": 2,
+        "thema": "Unklar, wofür und mit welchen Werkzeugen AI genutzt werden soll",
+        "nennungen": 3,
+        "personen": 3,
         "gruppen": {
           "Entwicklung": 1,
-          "Produkt": 1
+          "Produkt": 1,
+          "Weitere": 1
         },
         "belege": [
           {
@@ -305,6 +304,12 @@
             "person": "DEV3",
             "zitat": "Nicht klar, ob das Team will, dass wir es nutzen.",
             "runde": 1
+          },
+          {
+            "quelle": "startumfrage",
+            "person": "WS",
+            "zitat": "Ich weiß nicht, ob ich als Werkstudent die gleichen Werkzeuge nutzen darf.",
+            "runde": 1
           }
         ]
       },
@@ -312,6 +317,7 @@
         "id": "P1-4",
         "thema": "Es gibt keine feste Stelle, an der man Fragen stellen kann",
         "nennungen": 2,
+        "personen": 2,
         "gruppen": {
           "Produkt": 1,
           "Weitere": 1
@@ -337,6 +343,7 @@
         "id": "F1-1",
         "thema": "Tests schreiben und Code verstehen",
         "nennungen": 3,
+        "personen": 3,
         "gruppen": {
           "Entwicklung": 2,
           "Weitere": 1
@@ -366,6 +373,7 @@
         "id": "F1-2",
         "thema": "Texte und erste Entwürfe",
         "nennungen": 3,
+        "personen": 2,
         "gruppen": {
           "Produkt": 2,
           "Weitere": 1
@@ -395,6 +403,7 @@
         "id": "F1-3",
         "thema": "Zusammenfassungen von Gesprächen und Threads",
         "nennungen": 2,
+        "personen": 2,
         "gruppen": {
           "Produkt": 1,
           "Weitere": 1
@@ -420,6 +429,7 @@
         "id": "W1-1",
         "thema": "Sehen, was andere im Team ausprobieren, mit Beispielen aus dem Alltag",
         "nennungen": 5,
+        "personen": 4,
         "gruppen": {
           "Entwicklung": 1,
           "Produkt": 2,
@@ -462,6 +472,7 @@
         "id": "W1-2",
         "thema": "Eine klare Regel, welche Daten in welches Werkzeug dürfen",
         "nennungen": 2,
+        "personen": 2,
         "gruppen": {
           "Produkt": 2
         },
@@ -482,34 +493,10 @@
       },
       {
         "id": "W1-3",
-        "thema": "Jemand zeigt einen Ablauf, der für die eigene Arbeit funktioniert",
-        "nennungen": 2,
-        "gruppen": {
-          "Entwicklung": 1,
-          "Weitere": 1
-        },
-        "belege": [
-          {
-            "quelle": "startumfrage",
-            "person": "DEV3",
-            "zitat": "Jemand zeigt mir einen Ablauf, der für unsere Codebasis funktioniert.",
-            "runde": 1
-          },
-          {
-            "quelle": "startumfrage",
-            "person": "WS",
-            "zitat": "Wissen, wen ich fragen kann.",
-            "runde": 1
-          }
-        ]
-      },
-      {
-        "id": "W1-4",
         "thema": "Zeit zum Ausprobieren ohne Ergebnisdruck",
         "nennungen": 2,
-        "gruppen": {
-          "Weitere": 2
-        },
+        "personen": 1,
+        "gruppen": {},
         "belege": [
           {
             "quelle": "startumfrage",
@@ -526,12 +513,41 @@
         ]
       },
       {
+        "id": "W1-4",
+        "thema": "Jemand zeigt einen Ablauf, der für die eigene Arbeit funktioniert",
+        "nennungen": 1,
+        "personen": 1,
+        "gruppen": {},
+        "belege": [
+          {
+            "quelle": "startumfrage",
+            "person": "DEV3",
+            "zitat": "Jemand zeigt mir einen Ablauf, der für unsere Codebasis funktioniert.",
+            "runde": 1
+          }
+        ]
+      },
+      {
         "id": "W1-5",
+        "thema": "Wissen, wen man fragen kann",
+        "nennungen": 1,
+        "personen": 1,
+        "gruppen": {},
+        "belege": [
+          {
+            "quelle": "startumfrage",
+            "person": "WS",
+            "zitat": "Wissen, wen ich fragen kann.",
+            "runde": 1
+          }
+        ]
+      },
+      {
+        "id": "W1-6",
         "thema": "Eine gemeinsame Art, AI-Code zu prüfen",
         "nennungen": 1,
-        "gruppen": {
-          "Entwicklung": 1
-        },
+        "personen": 1,
+        "gruppen": {},
         "belege": [
           {
             "quelle": "startumfrage",
@@ -559,7 +575,7 @@
     },
     {
       "id": "H1-3",
-      "beobachtung": "Die Gruppe Weitere ist im Mittel an 2,7 von 10 Tagen aktiv, niemand dort nutzt Skills oder Claude Code. Im Interview fällt der Satz, AI sei kein reines Entwicklerthema.",
+      "beobachtung": "Die Gruppe Weitere ist im Mittel an 2,7 von 10 Tagen aktiv. Im Interview fällt der Satz, AI sei kein reines Entwicklerthema.",
       "hypothese": "Die bekannten Beispiele passen kaum zur Arbeit außerhalb der Entwicklung.",
       "pruefung": "Im AI-Kanal beobachten, aus welchen Gruppen Beispiele kommen."
     }
@@ -601,6 +617,41 @@
     "text": "In vier Wochen weiß jede Person, was sie mit AI darf, und hat ein eigenes Beispiel geteilt.",
     "begruendung": "Unklarheit über Daten ist das häufigste Problem, der Wunsch nach sichtbaren Beispielen der häufigste Wunsch."
   },
+  "tldr": [
+    {
+      "satz": "Die häufigste Unsicherheit ist, was mit Daten erlaubt ist. Sie kommt aus allen Gruppen.",
+      "grundlage": [
+        "P1-1",
+        "klarheit"
+      ],
+      "vermutung": false
+    },
+    {
+      "satz": "Wer AI schon nutzt, nutzt sie vor allem für Tests, Texte und Zusammenfassungen. Eigene Abläufe mit Skills oder Claude Code sind selten.",
+      "grundlage": [
+        "F1-1",
+        "F1-2",
+        "F1-3",
+        "nutzung"
+      ],
+      "vermutung": false
+    },
+    {
+      "satz": "Der häufigste Wunsch ist, voneinander zu sehen, was funktioniert. Einen Ort dafür gibt es noch nicht, deshalb ist Austausch nicht messbar.",
+      "grundlage": [
+        "W1-1",
+        "austausch"
+      ],
+      "vermutung": false
+    },
+    {
+      "satz": "Vermutlich wird im Team mehr ausprobiert, als sichtbar ist.",
+      "grundlage": [
+        "H1-2"
+      ],
+      "vermutung": true
+    }
+  ],
   "ziel": {
     "text": "Bis Anfang Oktober weiß jede und jeder im Team, was mit welchen Daten erlaubt ist. Und wir sehen voneinander, wer was ausprobiert.",
     "entschieden_am": "2026-09-07",
