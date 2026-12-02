@@ -47,9 +47,15 @@
   .flow .bt.mono { font-family: var(--mono); font-size: 11px; }
   .flow .ar { stroke: var(--ink); stroke-width: 1.5; }
   .flow .ar.d, .flow .ar.loop { stroke: var(--mute); stroke-dasharray: 4 3; }
+  .flow .doc { stroke-width: 1.5; }
+  .flow .doc.du { fill: var(--tint); stroke: var(--blue); }
+  .flow .doc.sy { fill: var(--paper); stroke: var(--ink); }
+  .flow .doc.rd { fill: none; stroke: var(--mute); stroke-dasharray: 3 3; }
+  .flow .dt { font-family: var(--mono); font-size: 11px; fill: var(--ink); }
   .flow .lp { font-family: var(--mono); font-size: 11px; fill: var(--mute); }
   .legend { display: flex; flex-wrap: wrap; gap: 6px 20px; font-family: var(--mono); font-size: 12px; color: var(--mute); margin-top: 10px; }
   .legend i { display: inline-block; width: 14px; height: 10px; vertical-align: -1px; margin-right: 6px; border: 2px solid var(--blue); background: var(--tint); }
+  .legend i.r { border: 2px dashed var(--mute); background: none; }
   .legend i.o { border-color: var(--ink); background: var(--paper); border-width: 1.5px; }
 
   .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0; border-top: 2px solid var(--ink); }
@@ -114,9 +120,9 @@
 
   <section>
     <h2 class="sec">Eine Runde auf einen Blick</h2>
-    <p class="sub">Wer in welcher Phase etwas tut. Die blauen Kästen sind deine Schritte als Teamleitung. Gestrichelte Pfeile heißen: löst aus oder liefert zu.</p>
+    <p class="sub">Wer in welcher Phase etwas tut, und welche Dateien dabei entstehen oder sich ändern. Die blauen Kästen sind deine Schritte als Teamleitung. Gestrichelte Pfeile heißen: löst aus oder liefert zu. Alle Dateien liegen im Repo, Rohdaten und Feedback unter <code>input/runde-NN/</code>, die Auswertung unter <code>runden/runde-NN/</code>, die Seiten unter <code>output/</code>.</p>
     <div class="flowbox">
-<svg class="flow" viewBox="0 0 988 410" role="img" aria-labelledby="flowt"><title id="flowt">Ablauf einer Runde: was du, Claude, die Skripte und das Team in sechs Phasen tun</title>
+<svg class="flow" viewBox="0 0 988 600" role="img" aria-labelledby="flowt"><title id="flowt">Ablauf einer Runde: was du, Claude, die Skripte und das Team in sechs Phasen tun</title>
 <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--ink)"/></marker><marker id="ahm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--mute)"/></marker></defs>
 <text x="177.0" y="22" class="ph" text-anchor="middle">1 · Sammeln</text>
 <text x="323.0" y="22" class="ph" text-anchor="middle">2 · Auswerten</text>
@@ -194,10 +200,49 @@
 <line x1="907.0" y1="115.0" x2="907.0" y2="299.0" class="ar d" marker-end="url(#ahm)"/>
 <path d="M907.0,355.0 V386 H177.0 V357.0" class="ar loop" fill="none" marker-end="url(#ahm)"/>
 <text x="542.0" y="402" text-anchor="middle" class="lp">alle zwei Wochen die nächste Runde, mit Rückblick auf die Vorschläge</text>
+<rect x="0" y="418" width="988" height="168" class="lane du"/>
+<text x="12" y="502.0" class="ln">Dateien</text>
+<rect x="109.0" y="430" width="136" height="20" class="doc du"/>
+<text x="117.0" y="444" class="dt">input/…/*.csv</text>
+<rect x="109.0" y="455" width="136" height="20" class="doc du"/>
+<text x="117.0" y="469" class="dt">input/…/*.md</text>
+<rect x="255.0" y="430" width="136" height="20" class="doc sy"/>
+<text x="263.0" y="444" class="dt">zahlen.json</text>
+<rect x="255.0" y="455" width="136" height="20" class="doc sy"/>
+<text x="263.0" y="469" class="dt">runde.json</text>
+<rect x="255.0" y="480" width="136" height="20" class="doc sy"/>
+<text x="263.0" y="494" class="dt">auswertung.md</text>
+<rect x="255.0" y="505" width="136" height="20" class="doc sy"/>
+<text x="263.0" y="519" class="dt">feedback.md, leer</text>
+<rect x="255.0" y="530" width="136" height="20" class="doc sy"/>
+<text x="263.0" y="544" class="dt">team.html</text>
+<rect x="255.0" y="555" width="136" height="20" class="doc sy"/>
+<text x="263.0" y="569" class="dt">teamleitung.html</text>
+<rect x="401.0" y="430" width="136" height="20" class="doc rd"/>
+<text x="409.0" y="444" class="dt">teamleitung.html</text>
+<rect x="401.0" y="455" width="136" height="20" class="doc rd"/>
+<text x="409.0" y="469" class="dt">team.html</text>
+<rect x="547.0" y="430" width="136" height="20" class="doc du"/>
+<text x="555.0" y="444" class="dt">feedback.md</text>
+<rect x="693.0" y="430" width="136" height="20" class="doc sy"/>
+<text x="701.0" y="444" class="dt">runde.json</text>
+<rect x="693.0" y="455" width="136" height="20" class="doc sy"/>
+<text x="701.0" y="469" class="dt">team.html</text>
+<rect x="693.0" y="480" width="136" height="20" class="doc sy"/>
+<text x="701.0" y="494" class="dt">teamleitung.html</text>
+<rect x="693.0" y="505" width="136" height="20" class="doc sy"/>
+<text x="701.0" y="519" class="dt">fragen.md</text>
+<rect x="839.0" y="430" width="136" height="20" class="doc rd"/>
+<text x="847.0" y="444" class="dt">team.html</text>
+<line x1="250" y1="418" x2="250" y2="586" class="grid"/>
+<line x1="396" y1="418" x2="396" y2="586" class="grid"/>
+<line x1="542" y1="418" x2="542" y2="586" class="grid"/>
+<line x1="688" y1="418" x2="688" y2="586" class="grid"/>
+<line x1="834" y1="418" x2="834" y2="586" class="grid"/>
 </svg>
 
     </div>
-    <div class="legend"><span><i></i>du als Teamleitung</span><span><i class="o"></i>Claude, Skripte, Team</span><span>Zeit für dich: etwa 60 bis 90 Minuten pro Runde</span></div>
+    <div class="legend"><span><i></i>du als Teamleitung, Datei schreibst du</span><span><i class="o"></i>Claude, Skripte, Team, Datei schreibt das System</span><span><i class="r"></i>Datei wird nur gelesen oder geteilt</span><span>Zeit für dich: etwa 60 bis 90 Minuten pro Runde</span></div>
   </section>
 
   <section>
