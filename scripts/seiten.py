@@ -62,7 +62,8 @@ def teamname():
 CSS = """
 :root{--paper:#FAFAF8;--ink:#0B0B0B;--mute:#5E5E66;--rule:#DCDCE0;--blue:#1A4FFF;--red:#E30613;--tint:#EEF1FF;--soft:#F1F1EE;--green:#1E7A46;
 --display:"Big Shoulders Display","Arial Narrow",Impact,sans-serif;--sans:"Space Grotesk",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;--mono:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,monospace}
-@media (prefers-color-scheme:dark){:root{--paper:#0E0E10;--ink:#F2F2EE;--mute:#A0A0A8;--rule:#2A2A30;--blue:#6E8BFF;--red:#FF4A55;--tint:#161A2E;--soft:#17171A;--green:#4CC27E;color-scheme:dark}}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#0E0E10;--ink:#F2F2EE;--mute:#A0A0A8;--rule:#2A2A30;--blue:#6E8BFF;--red:#FF4A55;--tint:#161A2E;--soft:#17171A;--green:#4CC27E;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#0E0E10;--ink:#F2F2EE;--mute:#A0A0A8;--rule:#2A2A30;--blue:#6E8BFF;--red:#FF4A55;--tint:#161A2E;--soft:#17171A;--green:#4CC27E;color-scheme:dark}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.55}
 .wrap{max-width:1120px;margin:0 auto;padding:32px 16px 72px}
@@ -159,10 +160,10 @@ footer{margin-top:40px;border-top:2px solid var(--ink);padding-top:12px;font-fam
 """
 
 JS = """
-const b=[...document.querySelectorAll('nav.runden button')],s=[...document.querySelectorAll('section.runde')];
+(()=>{const b=[...document.querySelectorAll('nav.runden button')],s=[...document.querySelectorAll('section.runde')];
 function zeige(i){b.forEach((x,j)=>x.setAttribute('aria-pressed',j===i));s.forEach((x,j)=>x.classList.toggle('on',j===i));
 document.querySelectorAll('.kurve .wahl').forEach(x=>x.classList.toggle('on',+x.dataset.i===i));}
-b.forEach((x,i)=>x.addEventListener('click',()=>zeige(i)));zeige(b.length-1);
+b.forEach((x,i)=>x.addEventListener('click',()=>zeige(i)));zeige(b.length-1);})();
 """
 
 

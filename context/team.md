@@ -1,11 +1,9 @@
 # Team
 
-> Beispiel. Das Team ist erfunden. Ersetze diese Datei durch dein eigenes Team.
-
-**Team:** Produktteam „Abrechnung“, acht Personen
+**Team:** Team „Lager“, sechs Personen (erfunden, für den Anwendungslauf)
 **Frequenz:** zweiwöchentlich, Retro-Slot von 15 Minuten in der Sprint-Retro
-**AI-Kanal:** `#ai-abrechnung` (offen für alle im Team, freiwillig)
-**Werkzeuge:** Chat-Assistent für alle, Claude Code für Entwicklung und Produkt
+**AI-Kanal:** `#ai-lager` (offen für alle im Team, freiwillig, ab Runde 2)
+**Werkzeuge:** Chat-Assistent für alle, Claude Code für die Entwicklung
 
 ## Personen
 
@@ -13,14 +11,12 @@ Die Kürzel stehen in allen Eingängen. Namen erscheinen nirgends außer hier.
 
 | Kürzel | Rolle | Gruppe |
 |---|---|---|
-| TL | Teamlead | Weitere |
-| PM1 | Product Manager | Produkt |
-| PM2 | Product Manager | Produkt |
-| DS | Designerin | Weitere |
+| SM | Scrum Masterin | Weitere |
+| PO | Product Owner | Weitere |
 | DEV1 | Entwickler | Entwicklung |
 | DEV2 | Entwicklerin | Entwicklung |
 | DEV3 | Entwickler | Entwicklung |
-| WS | Werkstudent | Weitere |
+| QA | Testerin | Entwicklung |
 
 ## Gruppen
 
@@ -28,9 +24,16 @@ Rollen mit nur einer Person erscheinen nie einzeln, sondern nur in einer Gruppe 
 
 | Gruppe | Personen |
 |---|---|
-| Entwicklung | 3 |
-| Produkt | 2 |
-| Weitere | 3 |
+| Entwicklung | 4 |
+| Weitere | 2 |
+
+## Gemeinsame Arbeitsgebiete
+
+Das Arbeitsgebiet einer Rolle mit nur einer Person wird nie genannt (Regel 7). Ausnahme: Das Team hat entschieden, dass es ein gemeinsames Arbeitsgebiet ist, und die Person hat zugestimmt. Die Rolle selbst wird auch dann nie genannt.
+
+| Arbeitsgebiet | Entschieden | Beleg |
+|---|---|---|
+| Test | 2026-11-30, Team mit Zustimmung der Person | `input/runde-02/feedback.md` |
 
 ## Rahmen
 

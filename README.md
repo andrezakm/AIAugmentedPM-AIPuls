@@ -1,85 +1,70 @@
 # AI-Puls
 
-Ein Claude-Code-Projekt, das alle zwei Wochen sichtbar macht, wo das eigene Team beim Thema AI steht. Entstanden als Lösung zum Abschluss-Workshop von Kohorte 4 des Kurses „AI-Augmented Product Management“ (überproduct academy). Wie man es als Teamleitung benutzt, steht in [docs/anleitung-teamleitung.md](docs/anleitung-teamleitung.md), wie es funktioniert, in [docs/so-funktioniert-es.md](docs/so-funktioniert-es.md), wie es entstanden ist, in [docs/making-of.html](docs/making-of.html).
+Ein Claude-Code-Projekt, das alle paar Wochen sichtbar macht, wo das eigene Team beim Thema AI steht. Entstanden als Lösung zum Abschluss-Workshop von Kohorte 4 des Kurses „AI-Augmented Product Management“ (überproduct academy). Wie es entstanden ist, steht in [docs/making-of.html](docs/making-of.html).
 
-Das Repo enthält ein **erfundenes Beispielteam** mit drei Runden. Öffne `output/team.html` im Browser, um das Ergebnis zu sehen.
+Der AI-Puls ist als Nebensache gedacht: Jemand im Team sammelt nebenbei ein paar Daten, drückt vor der Retro auf „Auswerten“ und spricht mit dem Team eine Viertelstunde über Hürden bei der AI-Nutzung. Was fehlt, fehlt. Das System hält nie an, nur wenn der Datenschutz verletzt wäre.
 
-## Was der AI-Puls tut
+Es ist ein Beispiel, keine fertige Anwendung. Report und Teamseite sind Claude-Artefakte, weil das der einfachste Weg ist, es zu zeigen. Wer es als eigene Anwendung bauen will, kann das tun.
 
-```
-Erfassen ──► Auswerten ──► Vorschlagen ──► Feedback ──► Ziel festhalten
-   ▲                                                          │
-   └────────────────────── nächste Runde ◄────────────────────┘
-```
+## Was im Repo liegt
 
-- **Monitoring zuerst:** Ganz oben je Kriterium eine Trendkurve über alle Runden, darunter eine kurze Zusammenfassung der gewählten Runde.
-- **Blick von außen:** Vor den Details drei Vorschläge, was das Team tun könnte, von einem eigenen Agenten, der als Teamentwickler von außen auf die Runde schaut. Er sieht nur, was auf der Team-Seite steht, und schreibt, bevor das Team entscheidet. Die Seite zeigt, welche Idee das Team aufgegriffen hat.
-- **Zwei Ebenen:** Fortschritt (Nutzung, Austausch, was funktioniert, was gelöst ist) und Stimmung (Zuversicht, Klarheit, Sorgen, Probleme, Wünsche).
-- **Zwei Seiten:** `output/team.html` für alle, ohne Namen und Zitate. `output/teamleitung.html` mit Belegen, nur für die Teamleitung.
-- **Das Team entscheidet.** Das System schlägt vor, das Team setzt Ziel und Status.
-- **Keine API-Kosten, kein Server.** Alles läuft in Claude Code und mit Python 3 ohne Zusatzpakete.
+- **Ein Ergebnis:** Das erfundene Team „Lager“ mit vier ausgewerteten Runden. Öffne `output/team-einfach.html` im Browser, um die Teamseite zu sehen.
+- **Testdaten zum Nachspielen:** `testdaten/` enthält den Steckbrief des Teams und die Rohdaten der Runden 1 bis 4, so wie eine Teamleitung sie bekäme.
+- **Der Code:** Skills, Agenten und Skripte, die auswerten, prüfen und die Seiten bauen.
 
 ## Voraussetzungen
 
-- [Claude Code](https://claude.com/claude-code)
-- Python 3.9 oder neuer
+- Claude Code in der Claude-App (Desktop). Nur dort lassen sich Artefakte veröffentlichen, und nur dort erreichen die Knöpfe des Reports die Sitzung.
+- Python 3.9 oder neuer, ohne Zusatzpakete.
+- Keine API-Kosten, kein Server.
+
+## Selbst durchspielen
+
+1. Repo herunterladen und den Ordner in Claude Code öffnen.
+2. Neu anfangen: `input/runde-*`, `runden/runde-*` und die Einträge in `fragen.md` löschen. `context/team.md` beschreibt schon das Team „Lager“.
+3. In der Sitzung `puls-einrichten` aufrufen. Claude veröffentlicht den Report (deine Seite mit Knöpfen) und die Teamseite als zwei Artefakte.
+4. Report neben der Sitzung öffnen, die Dateien aus `testdaten/runde-01/` hinzufügen und **Auswerten** drücken. Nach etwa fünf Minuten ist der Report aktualisiert.
+5. Optional: unter **Entscheidungen** eintragen, was das Team sich vornimmt, und **Festhalten** drücken. Oder im Überblick eine Frage stellen.
+6. Runden 2 bis 4 genauso.
+
+Wer nicht neu anfangen will, überspringt Schritt 2 und schaut sich nach Schritt 3 die vier vorhandenen Runden an.
 
 ## Für dein eigenes Team
 
-### Einmalig
+Wie für das Durchspielen, aber mit deinem Team in `context/team.md` (Kürzel, Rollen, Gruppen mit mindestens zwei Personen) und deinen eigenen Daten. Die Formate stehen in `vorlagen/`. Wie die Teamleitung den Puls bedient, steht in [docs/anleitung-teamleitung.md](docs/anleitung-teamleitung.md).
 
-1. Repo klonen und in Claude Code öffnen.
-2. `context/team.md` durch dein Team ersetzen: Kürzel, Rollen, Gruppen mit mindestens zwei Personen, Frequenz, AI-Kanal.
-3. Die Beispieldaten entfernen: `input/runde-*`, `runden/runde-*`, `output/*`, Einträge in `fragen.md`.
-4. `/puls-start` ausführen. Es erzeugt Startumfrage, Interviewleitfaden und eine Nachricht an das Team, welche Quellen einfließen. Alles landet in `input/runde-01/vorbereitung/` und wird nicht ausgewertet.
-5. Spätestens zu Beginn von Runde 2: einen AI-Kanal anlegen (`vorlagen/kanal.md`) und den Stimmungs-Check starten (`vorlagen/stimmungs-check.md`). In Runde 1 darf der Kanal fehlen, Austausch ist dann „nicht messbar“.
+Für ein echtes Team: `input/`, `runden/` und `output/` nicht in ein öffentliches Repo committen.
 
-### Jede Runde
+## Die Seiten
 
-| Schritt | Wer | Was |
-|---|---|---|
-| 1 | Teamleitung | Eingänge nach `input/runde-NN/` legen. Formate stehen in `vorlagen/`. Runde 1: Startumfrage, Interviews, Nutzung. Danach: Retro-Slot, AI-Kanal, Stimmungs-Check, Nutzung. |
-| 2 | Claude | `/puls-runde NN` wertet aus, schreibt die Zusammenfassung, macht Vorschläge und einen Zielvorschlag, holt den Blick von außen beim Agenten `teamentwickler` ein und legt `input/runde-NN/feedback.md` vorausgefüllt an. Hat der Kanal-Export keine Spalte `typ`, zeigt Claude zuerst eine Verschlagwortung zur Freigabe. Danach die Prüf-Agenten laufen lassen (siehe unten), bevor das Team die Seite sieht. |
-| 3 | Team | Bespricht `output/team.html` in 15 bis 20 Minuten. Die Teamleitung ergänzt `input/runde-NN/feedback.md` (Format: `vorlagen/feedback.md`): Welche Vorschläge gehen wir an, mit Titel wie auf der Seite? Greifen wir eine Idee aus dem Blick von außen auf? Welches Ziel gilt, wörtlich? |
-| 4 | Claude | `/puls-entscheiden NN` trägt Entscheidungen, Ziel und aufgegriffene Ideen ein und baut die Seiten. |
-| 5 | Teamleitung | `python3 scripts/pruefen.py`, dann `output/team.html` mit dem Team teilen. |
+Report und Teamseite haben dieselben fünf Tabs: **Überblick**, **Hürden**, **Metriken**, **Vorschläge**, **Entscheidungen**. Die Teamseite enthält keine Namen, Kürzel, Zitate oder Rollen mit nur einer Person und wird mit dem Team geteilt. Der Report hat zusätzlich die Belege und drei Knöpfe:
 
-Fragen zwischendurch: `/puls-frage`, zum Beispiel „Warum ist Klarheit gestiegen?“. Jede Frage landet in `fragen.md`. Was jemand nachfragen muss, war auf der Seite nicht klar genug. Claude Code läuft im Repo der Teamleitung, und dort liegen auch die Rohdaten. Fragen aus dem Team stellt deshalb die Teamleitung im Team-Modus von `/puls-frage`. In diesem Modus liest Claude die Runden nur über `scripts/ohne_belege.py`, also ohne Kürzel und Zitate. Eine Kopie des Repos für das Team gibt es nicht: Auch `runden/*/runde.json` enthält Kürzel und Zitate.
-
-### Von Hand
-
-```bash
-python3 scripts/zaehlen.py 03   # Zahlen einer Runde rechnen
-python3 scripts/seiten.py       # Seiten bauen
-python3 scripts/pruefen.py      # Abnahmekriterien prüfen
-```
-
-## Prüfen
-
-Zwei Ebenen, beide nach jeder Runde und jeder Änderung:
-
-1. **Skript:** `python3 scripts/pruefen.py` prüft alles, was sich zählen lässt: Datenschutz, Quellen, Belege, Ziel vom Team, Monitoring, Zusammenfassung.
-2. **Prüf-Agenten** in `.claude/agents/` prüfen, was ein Skript nicht kann. In Claude Code: „Lass den pruefer-auswertung und den pruefer-nutzung laufen.“
-   - `pruefer-auswertung`: Deutung ohne Quelle, Ranking in Worten, Einflussbereich, Zusammenfassung.
-   - `pruefer-nutzung`: Lesbarkeit der Seite als Bild, README aus Sicht einer neuen Teamleitung, Chat mit Testfragen.
-
-Beide liefern ein Urteil je Kriterium und Befunde mit Fundstelle. Die Berichte aus dem Bau stehen in `docs/pruefberichte/`.
+| Knopf | Was passiert |
+|---|---|
+| Auswerten | Claude liest die hochgeladenen Dateien, wertet die neue Runde aus, holt einen Blick von außen ein, prüft und aktualisiert beide Seiten. |
+| Festhalten | Claude übernimmt wörtlich, was das Team sich vornimmt. Leer ist in Ordnung. |
+| Fragen | Claude beantwortet die Frage aus den Runden, mit Grundlage, und protokolliert sie in `fragen.md`. |
 
 ## Aufbau
 
 | Ort | Inhalt |
 |---|---|
-| `CLAUDE.md` | Kontext-Regel und Auswertungsregeln für alle Skills |
+| `CLAUDE.md` | Auswertungsregeln und was bei jedem Knopf passiert |
 | `context/` | Team und Kriterien |
-| `vorlagen/` | Formate und Leitfäden für die Eingänge |
+| `vorlagen/` | Formate der Eingänge |
+| `testdaten/` | Rohdaten des Teams „Lager“, Runden 1 bis 4 |
 | `input/runde-NN/` | Rohdaten einer Runde |
 | `runden/runde-NN/` | `zahlen.json` (Skript), `runde.json` (Auswertung), `auswertung.md` (lesbar) |
-| `.claude/skills/` | `puls-start`, `puls-runde`, `puls-entscheiden`, `puls-frage` |
+| `.claude/skills/` | `puls-einrichten`, `puls-runde`, `puls-frage`, dazu `puls-start` und `puls-entscheiden` aus der ersten Fassung |
 | `.claude/agents/` | `teamentwickler` (Blick von außen), `pruefer-auswertung`, `pruefer-nutzung` |
-| `scripts/` | `zaehlen.py`, `seiten.py`, `pruefen.py`, `ohne_belege.py` (Sicht der Team-Seite für den Blick von außen und den Team-Modus von `/puls-frage`) |
-| `output/` | Die beiden Seiten |
-| `docs/` | Anforderungen, Entscheidungen, Spezifikation, Prüfberichte, Making-of |
+| `scripts/` | `zaehlen.py` (Zahlen), `seiten_einfach.py` (Report und Teamseite), `pruefen.py` (19 Prüfungen), `ohne_belege.py` (was der Blick von außen sehen darf), `seiten.py` (Seiten der ersten Fassung) |
+| `output/` | Die Seiten |
+| `docs/` | Making-of, Anforderungen, Entscheidungen, Spezifikation, Prüfberichte, Anwendungslauf, Anleitung |
 
-## Datenschutz
+## Von Hand
 
-Die Team-Seite enthält keine Namen, keine Kürzel und keine wörtlichen Zitate. Rollen mit nur einer Person erscheinen nur in Gruppen. Die Nutzung erscheint nur für Gruppen, nie für Personen. Haben alle in einer Gruppe denselben Wert, wird er nicht ausgewiesen, weil sonst jeder Einzelwert bekannt wäre. Bei Themen stehen keine Gruppen, und ob jemand Skills nutzt, steht nur für das ganze Team. Rollen mit nur einer Person nennt das System nie, auch nicht im Ziel des Teams. Andere Kanäle, Direktnachrichten und E-Mails fließen nie ein. Für ein echtes Team: `input/`, `runden/` und `output/` nicht in ein öffentliches Repo committen.
+```bash
+python3 scripts/zaehlen.py 04      # Zahlen einer Runde rechnen
+python3 scripts/seiten_einfach.py  # Report und Teamseite bauen
+python3 scripts/pruefen.py         # Prüfungen
+```

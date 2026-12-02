@@ -1,32 +1,11 @@
 datum,kuerzel,wert,text
-2026-09-07,TL,3,"Kanal ist gestartet, gute Idee."
-2026-09-07,DEV1,4,
-2026-09-07,PM1,3,
-2026-09-08,DEV1,4,"Tests in der Hälfte der Zeit."
-2026-09-08,PM1,3,
-2026-09-08,,2,
-2026-09-09,PM2,2,"Wieder generische Ergebnisse."
-2026-09-09,DEV2,3,
-2026-09-09,PM1,4,"Interviewmuster gefunden, eins war erfunden. Trotzdem hilfreich."
-2026-09-10,DEV2,4,"Erklärung vom Log hat mich direkt zur Stelle geführt."
-2026-09-10,WS,3,
-2026-09-10,DEV1,3,
-2026-09-11,DEV3,2,"Migration ohne Rollback erzeugt, zum Glück gesehen."
-2026-09-11,TL,3,
-2026-09-11,,3,
-2026-09-14,PM1,4,
-2026-09-14,DEV1,3,"Review von AI-Code dauert ewig."
-2026-09-14,DEV3,3,
-2026-09-15,DEV1,2,"Review kostet mehr Zeit, als die AI spart."
-2026-09-15,TL,3,
-2026-09-15,WS,3,"Code erklären mit dem Tipp aus dem Kanal klappt."
-2026-09-15,DEV2,3,
-2026-09-16,DS,2,"Unsicher, was ich mit Nutzertests darf."
-2026-09-16,PM1,3,
-2026-09-16,DEV2,2,"Viel Nacharbeit bei der Doku."
-2026-09-16,DEV3,4,
-2026-09-17,PM2,2,
-2026-09-17,DEV3,4,"IBAN-Regex hat beim ersten Mal gestimmt."
-2026-09-17,TL,3,
-2026-09-18,PM1,3,
-2026-09-18,DEV1,4,
+2026-11-18,DEV1,4,"Läuft."
+2026-11-18,PO,3,"Stories werden besser."
+2026-11-19,QA,2,"Datenfrage nervt."
+2026-11-20,DEV3,3,"Pairing hat geholfen."
+2026-11-21,SM,4,
+2026-11-24,DEV2,3,"Skill wackelt noch."
+2026-11-25,DEV1,4,
+2026-11-25,QA,3,"Testfälle gut, Daten unklar."
+2026-11-26,DEV3,4,"Traue dem Ergebnis mehr."
+2026-11-26,PO,3,

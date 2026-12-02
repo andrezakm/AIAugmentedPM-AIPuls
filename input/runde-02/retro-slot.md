@@ -1,37 +1,41 @@
 # Retro-Slot · Runde 2
 
-Datum: 2026-09-17 · 15 Minuten in der Sprint-Retro · anwesend: 8 von 8
+Datum: 2026-11-27 · 15 Minuten in der Sprint-Retro · anwesend: 6 von 6
 
-Klarheit (Handzeichen): 3, 4, 3, 4, 3, 3, 4, 2
+Klarheit (Handzeichen): 3, 4, 3, 4, 3, 4
 
 ## Runde: Was hast du ausprobiert?
 
-DEV1: Tests und Review-Vorarbeit. Das läuft. Was mich stört: Das Review von AI-Code dauert länger als bei Code von Menschen, weil ich nicht weiß, wo die Fehler stecken.
+DEV1: Ich habe DEV3 eine Stunde lang gezeigt, wie ich Refactorings mit Claude Code mache. Danach hat DEV3 es selbst probiert.
 
-DEV2: Logs erklären lassen und Doku. Die Doku war mehr Arbeit als gedacht.
+DEV3: Hat geklappt, beim zweiten Mal schon schneller. Ich traue dem Ergebnis mehr, wenn ich die Tests vorher habe.
 
-DEV3: Ich habe es öfter genutzt als vorher. Bei der Migration hat es den Rollback vergessen, das hätte in Produktion gehen können.
+DEV2: Einen ersten Skill für unsere Log-Auswertung gebaut. Noch wackelig.
 
-PM1: Ticketbeschreibungen und Interviewmuster. Das spart mir jeden Tag Zeit.
+QA: Testfälle aus Akzeptanzkriterien laufen gut. Die Frage zu echten Bestelldaten ist immer noch offen.
 
-PM2: Ich habe es zweimal probiert und war wieder nicht zufrieden. Die Ergebnisse klingen wie aus einem Ratgeber.
+PO: User Stories lasse ich mir jetzt mit drei Beispielen aus unserem Backlog vorschlagen. Weniger Nacharbeit.
 
-DS: Nicht viel. Ich warte auf die Teamregel, vorher fasse ich Nutzertests nicht an.
-
-TL: Zusammenfassungen. Ich finde gut, dass der Kanal läuft. Ich sehe jetzt, wer was macht.
-
-WS: Code erklären lassen, mit dem Tipp aus dem Kanal. Das hat geholfen.
+SM: Agenden und Protokolle. Und ich sehe im Kanal, wer was macht.
 
 ## Vorschläge aus Runde 1
 
-TL: Kanal ist da, 22 Beiträge in zwei Wochen. Teamregel?
+SM: Die Datenabsprache wollten wir heute machen. Die Antwort vom Datenschutz ist noch nicht da.
 
-PM1: Entwurf steht, eine Seite. Drei Fragen sind offen, die Vorgabe sagt dazu nichts: Kundennamen in Tickets, anonymisierte Logs, Screenshots aus Nutzertests. Wir haben sie an die Datenschutzbeauftragte geschickt.
+PO: Ich habe am 19. nachgefragt. Es heißt, Anfang Dezember.
 
-DEV2: Für alles andere ist es jetzt klar. Das hat schon viel gebracht.
+SM: Der Kanal läuft. Fast alle haben etwas geteilt.
+
+DEV1: Das Aufschreiben, was klappt, ist eigentlich der Kanal geworden. Der Tipp mit den drei Beispiel-Stories war gut.
+
+## Runde: Was hat nicht geklappt?
+
+DEV2: Der Skill hat zweimal eine Funktion erfunden.
+
+PO: Für Release-Kommunikation passt es noch nicht.
+
+QA: Ich weiß immer noch nicht, welche Daten ich nehmen darf.
 
 ## Offen
 
-PM2: Ich würde gern mal sehen, wie jemand das Schritt für Schritt macht, statt nur das Ergebnis im Kanal.
-
-DS: Die Beispiele sind fast alle Code. Für mich ist da wenig dabei.
+DEV3: Die Seite fand ich gut, aber es stand nichts über Tests drauf.

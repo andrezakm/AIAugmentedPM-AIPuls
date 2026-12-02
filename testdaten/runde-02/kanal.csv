@@ -1,0 +1,11 @@
+datum,kuerzel,text
+2026-11-17,SM,"Willkommen im Kanal. Hier gerne alles zu AI, auch was nicht geklappt hat."
+2026-11-17,DEV1,"Refactoring der Bestellmaske mit Claude Code, Tests vorher geschrieben. Lief sauber."
+2026-11-18,PO,"Tipp: drei echte Stories aus unserem Backlog als Beispiel mitgeben, dann passt der Ton."
+2026-11-18,QA,"Darf ich anonymisierte Bestelldaten für Testfälle nehmen?"
+2026-11-19,DEV2,"Erster Skill für die Log-Auswertung, noch wackelig."
+2026-11-19,DEV1,"Cool, zeigst du den mal?"
+2026-11-20,DEV3,"Pairing mit DEV1 heute, Refactoring selbst gemacht."
+2026-11-24,QA,"Testfälle aus den Akzeptanzkriterien für den Versand erzeugt, zwei Randfälle selbst ergänzt."
+2026-11-25,DEV2,"Skill hat eine Funktion erfunden, die es nicht gibt. Vorsicht."
+2026-11-25,DEV3,"Danke für die Warnung."

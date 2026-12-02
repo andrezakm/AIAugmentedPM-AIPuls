@@ -1,27 +1,28 @@
-# Interview 2 · Bestandsaufnahme
+# Interview 02
 
-Datum: 2026-09-03 · Person: DS · Dauer: 27 Minuten · Interviewer: TL
+Datum: 2026-11-11
+Kürzel: PO
 
-I: Wobei hast du AI in den letzten zwei Wochen genutzt?
+I: Wobei hast du AI in den letzten zwei Wochen genutzt? Erzähl ein konkretes Beispiel.
 
-DS: Einmal, um Texte für einen Prototyp zu schreiben, also Platzhalter, die nicht nach Lorem Ipsum aussehen. Das ging gut.
+PO: Für die Stories zur Retourenabwicklung habe ich mir Entwürfe schreiben lassen. Die Struktur war gut, Akzeptanzkriterien auch. Aber der Ton passte nicht zu uns, ich habe fast alles umgeschrieben.
 
-I: Was hat nicht funktioniert?
+I: Was hat gut funktioniert, was nicht?
 
-DS: Ich habe versucht, Varianten für einen Screen erzeugen zu lassen. Das sah alles gleich aus und hatte mit unserem Design-System nichts zu tun.
+PO: Gut ist, dass ich nicht vor einem leeren Blatt sitze. Nicht gut ist, dass die Texte alle gleich klingen. Und ich weiß nicht, ob ich Kundennamen aus den Tickets reinkopieren darf, deshalb lasse ich sie raus, und dann fehlt der Zusammenhang.
 
-I: Wo hast du AI bewusst nicht genutzt?
+I: Wo hast du AI bewusst nicht genutzt? Warum?
 
-DS: Bei allem mit Nutzerfotos aus der Forschung. Und ehrlich gesagt auch bei Konzeptarbeit. Ich habe Sorge, dass wenn ich zeige, dass das mit AI schneller geht, die Erwartung ist, dass Design einfach weniger Zeit braucht.
+PO: Bei der Priorisierung. Das ist meine Entscheidung, das soll keine Maschine machen.
 
 I: Was müsste passieren, damit du sie öfter nutzt?
 
-DS: Ich bräuchte Zeit, um es auszuprobieren, ohne dass gleich ein Ergebnis da sein muss. Und es wäre gut zu sehen, wie andere Designer das machen. Hier im Team bin ich ja allein.
+PO: Eine klare Regel, welche Daten in den Chat dürfen. Und Beispiele, wie andere das machen, gerne auch aus anderen Teams.
 
 I: Wen fragst du, wenn du nicht weiterkommst?
 
-DS: Niemanden eigentlich. Ich suche im Internet.
+PO: Manchmal DEV1, der kennt sich gut aus. Aber ich will ihn nicht ständig stören.
 
 I: Was möchtest du dem Team noch sagen?
 
-DS: Dass AI nicht nur ein Entwicklerthema ist. Die Beispiele, die ich mitbekomme, sind alle aus dem Code.
+PO: Ich fände gut, wenn wir uns auf zwei, drei Dinge einigen, statt dass jeder für sich herumprobiert.

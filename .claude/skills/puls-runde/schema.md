@@ -51,6 +51,9 @@
 
   "tldr": [{"satz": "…", "grundlage": ["F3-1", "zuversicht"], "vermutung": false}],
 
+  "frage": "…",
+  "vorhaben_rueckblick": {"vorhaben": "Text des Vorhabens der Vorrunde", "getan": "ja | teils | nein | unklar", "satz": "…", "beleg": "…"},
+
   "blick_von_aussen": [{"titel": "…", "was": "…", "warum": "…", "grundlage": ["F3-2", "V2-3"]}],
   "blick_aufgegriffen": null,
 
@@ -81,7 +84,9 @@
 - `personen`: Zahl der verschiedenen Kürzel.
 - `gruppen`: Zahl der verschiedenen Personen je Gruppe nach `context/team.md`, nur für die Teamleitungs-Seite. Bleibt leer (`{}`), wenn weniger als drei Personen das Thema nennen oder eine Gruppe vollständig vertreten ist. `scripts/pruefen.py` rechnet das nach.
 - Keine Einzelrollen, auch nicht als Arbeitsgebiet.
-- `tldr`: zwei bis fünf Sätze, jede ID in `grundlage` gibt es in dieser Runde (bei Rückblicken: die Vorschlags-ID der Vorrunde).
+- `frage`: eine Frage fürs Gespräch, höchstens 20 Wörter, ohne Namen, Kürzel, Zitate, Einzelrollen.
+- `vorhaben_rueckblick`: nur, wenn die Vorrunde ein `ziel` hat, sonst `null`. `satz` ohne Namen, Kürzel, Zitate. `beleg` nennt Quellen, keine Zitate.
+- `tldr`: zwei bis drei Sätze (ältere Runden: bis fünf), jede ID in `grundlage` gibt es in dieser Runde (bei Rückblicken: die Vorschlags-ID der Vorrunde).
 - `blick_von_aussen`: genau drei Einträge vom Agenten `teamentwickler`, unverändert übernommen. `was` und `warum` je höchstens zwei Sätze. `grundlage` darf IDs dieser und früherer Runden nennen. Keine Namen, Kürzel, Zitate, Einzelrollen.
 - `blick_aufgegriffen`: `null`, bis `/puls-entscheiden` läuft. Dann die Liste der Titel aus `blick_von_aussen`, die das Team aufgreift (leer, wenn keine).
 - IDs: `S`, `P`, `F`, `W` für die Raster, `H` für Hypothesen, `V` für Vorschläge, jeweils `Runde-laufende Nummer`.

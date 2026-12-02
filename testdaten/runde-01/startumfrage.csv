@@ -1,0 +1,7 @@
+kuerzel,f1,f1_text,f2,f2_text,f3,f3_text,f4_text
+SM,3,"Für Protokolle gut, aber ich weiß nicht, wie das Team damit umgeht.",3,"Ob ich Retro-Notizen mit Namen hochladen darf.",3,"Protokolle und Agenden.","Dass wir offen darüber reden, was klappt."
+PO,2,"Die Texte klingen alle gleich, ich schreibe vieles neu.",2,"Ich weiß nicht, welche Kundendaten in den Chat dürfen.",2,"Erste Entwürfe für User Stories.","Beispiele, wie andere POs das machen."
+DEV1,4,"Claude Code spart mir beim Refactoring viel Zeit.",4,"Bei Produktionsdaten bin ich vorsichtig.",4,"Refactoring, Tests, Code lesen.","Eine gemeinsame Regel, wie wir AI-Code reviewen."
+DEV2,3,"Manchmal erfindet es Funktionen, die es in unserer Bibliothek nicht gibt.",3,"Unklar, ob wir eigene Skills bauen dürfen.",3,"Fehler suchen und Tests.","Zeit, um Skills auszuprobieren."
+DEV3,2,"Ich nutze es kaum, weil ich dem Ergebnis nicht traue.",3,"Eigentlich klar, aber ich weiß nicht, ob das Team es will.",1,"Fast gar nicht.","Jemand zeigt mir, wie er es im Alltag nutzt."
+QA,3,"Für Testfälle hilfreich, für Randfälle noch nicht.",2,"Darf ich echte Bestelldaten für Testfälle nehmen?",3,"Testfälle aus Akzeptanzkriterien ableiten.","Eine klare Regel zu Testdaten."

@@ -1,0 +1,444 @@
+{
+  "runde": 4,
+  "zeitraum": {
+    "von": "2026-12-14",
+    "bis": "2026-12-23"
+  },
+  "art": "Regelrunde",
+  "quellen": [
+    {
+      "id": "stimmung",
+      "name": "Stimmungs-Check",
+      "umfang": "8 Antworten"
+    },
+    {
+      "id": "nutzung",
+      "name": "Nutzungstabelle",
+      "umfang": "6 Personen, 10 Arbeitstage"
+    },
+    {
+      "id": "kanal",
+      "name": "AI-Kanal",
+      "umfang": "9 Beiträge"
+    }
+  ],
+  "kriterien": {
+    "zuversicht": {
+      "wert": 3.6,
+      "messbar": true,
+      "rechnung": "Mittelwert Stimmungs-Check",
+      "belege": [
+        {
+          "quelle": "stimmung",
+          "text": "Mittelwert 3,6 aus 8 Antworten",
+          "runde": 4
+        }
+      ],
+      "veraenderung": {
+        "vorher": 3.7,
+        "nachher": 3.6,
+        "richtung": "sinkt",
+        "messung_geaendert": false
+      }
+    },
+    "klarheit": {
+      "wert": null,
+      "messbar": false,
+      "grund": "Weder Retro-Slot noch Startumfrage in dieser Runde",
+      "belege": []
+    },
+    "nutzung": {
+      "wert": 4.0,
+      "messbar": true,
+      "rechnung": "1 + 2 × Anteil aktiv + 2 × Anteil Skills oder Claude Code",
+      "belege": [
+        {
+          "quelle": "nutzung",
+          "text": "5 von 6 an mindestens 5 Tagen aktiv",
+          "runde": 4
+        },
+        {
+          "quelle": "nutzung",
+          "text": "4 von 6 nutzen eigene Skills oder Claude Code",
+          "runde": 4
+        }
+      ],
+      "veraenderung": {
+        "vorher": 4.0,
+        "nachher": 4.0,
+        "richtung": "gleich",
+        "messung_geaendert": false
+      }
+    },
+    "austausch": {
+      "wert": 3.0,
+      "messbar": true,
+      "rechnung": "Stufe nach Beispielen und Antworten pro Person",
+      "belege": [
+        {
+          "quelle": "kanal",
+          "text": "3 Beispiele und 4 Antworten, 1,2 pro Person",
+          "runde": 4
+        }
+      ],
+      "veraenderung": {
+        "vorher": 3.0,
+        "nachher": 3.0,
+        "richtung": "gleich",
+        "messung_geaendert": false
+      }
+    }
+  },
+  "ruecklauf": {
+    "antworten": 8,
+    "moeglich": 60,
+    "anteil": 0.13,
+    "mit_text": 6
+  },
+  "nutzung_nach_gruppe": {
+    "Entwicklung": {
+      "personen": 4,
+      "aktive_tage_mittel": 6.5,
+      "skills_oder_claude_code": 4
+    },
+    "Weitere": {
+      "personen": 2,
+      "aktive_tage_mittel": 4.5,
+      "skills_oder_claude_code": 0
+    }
+  },
+  "kanal": {
+    "beitraege": 9,
+    "beispiel": 3,
+    "antwort": 4,
+    "frage": 1,
+    "frage-erlaubnis": 1,
+    "sonstiges": 0,
+    "beispiele_nach_gruppe": {
+      "Entwicklung": 3,
+      "Weitere": 0
+    }
+  },
+  "stimmung": {
+    "texte": {
+      "positiv": 3,
+      "negativ": 2,
+      "neutral": 1
+    },
+    "hinweis": "Gezählt sind die sechs Texte im Stimmungs-Check. Es kamen nur 8 Antworten, der Mittelwert ist deshalb unsicherer als in Runde 3."
+  },
+  "raster": {
+    "sorgen": [
+      {
+        "id": "S4-1",
+        "thema": "Ob auch Vorlagen ohne Code in den Ordner gehören; im Kanal mit ja beantwortet",
+        "nennungen": 1,
+        "personen": 1,
+        "gruppen": {},
+        "belege": [
+          {
+            "quelle": "stimmung",
+            "runde": 4,
+            "person": "QA",
+            "zitat": "Ich weiß nicht, ob meine Testfall-Vorlage in den Ordner gehört, ist ja kein Code.",
+            "ereignis": "testfaelle"
+          },
+          {
+            "quelle": "kanal",
+            "runde": 4,
+            "person": "QA",
+            "zitat": "Darf meine Vorlage für Testfälle aus Akzeptanzkriterien auch in skills/? Ist ja kein Code.",
+            "ereignis": "testfaelle"
+          }
+        ]
+      }
+    ],
+    "probleme": [
+      {
+        "id": "P4-1",
+        "thema": "Für eine Art von Texten reichen die Ergebnisse weiterhin nicht (betrifft eine Person, deshalb nicht genauer beschrieben)",
+        "nennungen": 1,
+        "personen": 1,
+        "gruppen": {},
+        "belege": [
+          {
+            "quelle": "kanal",
+            "runde": 4,
+            "person": "PO",
+            "zitat": "Hat jemand eine Idee für Release-Notizen? Meine Versuche klingen alle gleich.",
+            "ereignis": "release-notizen"
+          },
+          {
+            "quelle": "stimmung",
+            "runde": 4,
+            "person": "PO",
+            "zitat": "Für Release-Notizen habe ich immer noch nichts Gutes.",
+            "ereignis": "release-notizen"
+          }
+        ]
+      },
+      {
+        "id": "P4-2",
+        "thema": "Vor Weihnachten blieb wenig Zeit zum Ausprobieren",
+        "nennungen": 1,
+        "personen": 1,
+        "gruppen": {},
+        "belege": [
+          {
+            "quelle": "stimmung",
+            "runde": 4,
+            "person": "SM",
+            "zitat": "Vor Weihnachten wenig Zeit zum Ausprobieren.",
+            "ereignis": "zeit"
+          }
+        ]
+      }
+    ],
+    "funktioniert": [
+      {
+        "id": "F4-1",
+        "thema": "Es gibt einen gemeinsamen Ordner für Skills und Kontextdateien, jede Datei sagt in einer Zeile, wofür sie gut ist",
+        "nennungen": 2,
+        "personen": 2,
+        "gruppen": {},
+        "belege": [
+          {
+            "quelle": "kanal",
+            "runde": 4,
+            "person": "DEV2",
+            "zitat": "Ordner skills/ im Repo angelegt. Drin: log-auswertung (fasst Logs nach Fehlerart zusammen) und konventionen.md. Jede Datei hat oben eine Zeile, wofür sie gut ist.",
+            "ereignis": "ordner"
+          },
+          {
+            "quelle": "stimmung",
+            "runde": 4,
+            "person": "DEV2",
+            "zitat": "Skill-Ordner steht, zwei Skills liegen schon drin.",
+            "ereignis": "ordner"
+          },
+          {
+            "quelle": "kanal",
+            "runde": 4,
+            "person": "DEV3",
+            "zitat": "Danke! Habe konventionen.md gleich in meine CLAUDE.md eingebunden.",
+            "ereignis": "konventionen"
+          }
+        ]
+      },
+      {
+        "id": "F4-2",
+        "thema": "Ein geteilter Skill wurde übernommen, mit Rückmeldung, was gepasst hat und was er spart",
+        "nennungen": 2,
+        "personen": 2,
+        "gruppen": {},
+        "belege": [
+          {
+            "quelle": "kanal",
+            "runde": 4,
+            "person": "DEV1",
+            "zitat": "Log-Skill übernommen. Hat gepasst, nur den Pfad zu unseren Logs musste ich anpassen. Rückmeldung wie verabredet: spart mir pro Störung etwa zehn Minuten.",
+            "ereignis": "log-skill"
+          },
+          {
+            "quelle": "stimmung",
+            "runde": 4,
+            "person": "DEV1",
+            "zitat": "Den Log-Skill übernommen, hat sofort gepasst.",
+            "ereignis": "log-skill"
+          },
+          {
+            "quelle": "kanal",
+            "runde": 4,
+            "person": "DEV2",
+            "zitat": "Danke für die Rückmeldung, den Pfad mache ich konfigurierbar.",
+            "ereignis": "log-skill"
+          }
+        ]
+      },
+      {
+        "id": "F4-3",
+        "thema": "Die erste Vorlage für eine Aufgabe außerhalb des Codes liegt im Ordner",
+        "nennungen": 2,
+        "personen": 2,
+        "gruppen": {},
+        "belege": [
+          {
+            "quelle": "kanal",
+            "runde": 4,
+            "person": "QA",
+            "zitat": "Testfall-Vorlage liegt jetzt in skills/testfaelle.md.",
+            "ereignis": "testfaelle"
+          },
+          {
+            "quelle": "kanal",
+            "runde": 4,
+            "person": "SM",
+            "zitat": "Klar, der Ordner ist für alles, was uns hilft. Genau dafür ist er da.",
+            "ereignis": "testfaelle"
+          }
+        ]
+      }
+    ],
+    "wuensche": []
+  },
+  "geloest": [],
+  "hypothesen": [
+    {
+      "id": "H4-1",
+      "beobachtung": "Der Ordner steht (F4-1), ein geteilter Skill wurde übernommen (F4-2), und alle vier in der Entwicklung nutzen jetzt eigene Skills oder Claude Code, in den weiteren Rollen niemand. Die erste Vorlage außerhalb des Codes liegt seit dem 22.12. im Ordner (F4-3).",
+      "hypothese": "Was im Ordner liegt, wird genutzt, wenn es jemand ankündigt und ein anderer es übernimmt. Außerhalb des Codes hat das bisher noch nicht stattgefunden, weil die erste Vorlage erst am Ende der Runde kam.",
+      "pruefung": "In Runde 5 sehen, ob jemand die Testfall-Vorlage übernimmt und ob sich die Zahl in den weiteren Rollen bewegt."
+    }
+  ],
+  "rueckblick": [
+    {
+      "vorschlag": "V3-1",
+      "titel": "Skills und Kontextdateien an einer Stelle im Repo sammeln und im Kanal ankündigen",
+      "entscheidung_vorrunde": "angenommen",
+      "umgesetzt": true,
+      "beleg": "AI-Kanal Runde 4: Ordner skills/ am 15.12. angelegt und angekündigt, drei Dateien liegen drin.",
+      "kriterium": "austausch",
+      "vorher": 3.0,
+      "nachher": 3.0,
+      "bewegt": "nein",
+      "einordnung": "Umgesetzt, der Austausch bleibt aber gleich; in einer kurzen Runde vor Weihnachten kamen insgesamt weniger Beiträge."
+    },
+    {
+      "vorschlag": "V3-2",
+      "titel": "In einer Vorführung einen Skill für eine Aufgabe außerhalb des Codes gemeinsam anlegen",
+      "entscheidung_vorrunde": "angenommen",
+      "umgesetzt": false,
+      "beleg": "Die Vorführung ist für Januar verabredet. Eine Vorlage außerhalb des Codes kam trotzdem, ohne Vorführung (F4-3).",
+      "kriterium": "nutzung",
+      "vorher": 4.0,
+      "nachher": 4.0,
+      "bewegt": "nein",
+      "einordnung": "Noch nicht dran; die Nutzung bleibt gleich."
+    },
+    {
+      "vorschlag": "V3-3",
+      "titel": "Zeit zum Ausprobieren in die erste Sprintwoche legen",
+      "entscheidung_vorrunde": "abgelehnt",
+      "umgesetzt": false,
+      "beleg": "Abgelehnt. Im Stimmungs-Check wird fehlende Zeit vor Weihnachten genannt (P4-2).",
+      "kriterium": "zuversicht",
+      "vorher": 3.7,
+      "nachher": 3.6,
+      "bewegt": "nein",
+      "einordnung": "Die Zuversicht sinkt leicht, bei nur 8 Antworten ist das kein klares Zeichen."
+    }
+  ],
+  "vorhaben_rueckblick": {
+    "vorhaben": "Bis Ende Januar gibt es einen gemeinsamen Ort für unsere Skills und mindestens einen Skill für eine Aufgabe außerhalb des Codes.",
+    "getan": "teils",
+    "satz": "Der gemeinsame Ort steht und wird genutzt. Eine erste Vorlage außerhalb des Codes liegt drin; ein Skill dafür fehlt noch, die Vorführung ist im Januar.",
+    "beleg": "AI-Kanal Runde 4, 15.12. und 22.12."
+  },
+  "vorschlaege": [
+    {
+      "id": "V4-1",
+      "titel": "Die Testfall-Vorlage in der Vorführung im Januar zum Skill machen",
+      "beschreibung": "Die Vorführung aus Runde 3 nimmt die neue Vorlage als Ausgangspunkt. Danach probiert sie jemand außerhalb der Entwicklung an einer echten Aufgabe aus.",
+      "kriterium": "nutzung",
+      "annahme": "Wenn ein Skill außerhalb des Codes gemeinsam entsteht und jemand anderes ihn nutzt, nutzen mehr Personen eigene Skills.",
+      "einflussbereich": "Vorführung und Ordner gehören dem Team.",
+      "entscheidung": null,
+      "begruendung_team": null
+    },
+    {
+      "id": "V4-2",
+      "titel": "Frühere Release-Notizen als Beispiele in den Ordner legen",
+      "beschreibung": "Zwei, drei gelungene Release-Notizen kommen als Vorlage in den Ordner. Das greift den Tipp aus dem Kanal auf.",
+      "kriterium": "zuversicht",
+      "annahme": "Mit eigenen Beispielen klingen die Ergebnisse weniger gleich, und die Zuversicht bei dieser Aufgabe steigt.",
+      "einflussbereich": "Die Texte liegen im Team.",
+      "entscheidung": null,
+      "begruendung_team": null
+    },
+    {
+      "id": "V4-3",
+      "titel": "Beim Übernehmen weiter kurz zurückmelden, was gepasst hat",
+      "beschreibung": "Die Rückmeldung zum Log-Skill hat dem Autor eine Verbesserung gebracht. Das gilt auch für Vorlagen außerhalb des Codes.",
+      "kriterium": "austausch",
+      "annahme": "Rückmeldungen erzeugen Antworten und Verbesserungen, der Austausch steigt.",
+      "einflussbereich": "Eine Verabredung im Kanal.",
+      "entscheidung": null,
+      "begruendung_team": null
+    }
+  ],
+  "zielvorschlag": {
+    "text": "Bis Ende Januar gibt es einen Skill für eine Aufgabe außerhalb des Codes, und jemand außerhalb der Entwicklung nutzt ihn.",
+    "begruendung": "Der Ort ist erreicht, der zweite Teil des Vorhabens noch nicht."
+  },
+  "tldr": [
+    {
+      "satz": "Der gemeinsame Ordner für Skills steht, ein geteilter Skill wurde übernommen und spart Zeit.",
+      "grundlage": [
+        "V3-1",
+        "F4-1",
+        "F4-2"
+      ],
+      "vermutung": false
+    },
+    {
+      "satz": "Die erste Vorlage außerhalb des Codes liegt im Ordner; genutzt werden eigene Skills bisher nur in der Entwicklung.",
+      "grundlage": [
+        "F4-3",
+        "H4-1",
+        "nutzung"
+      ],
+      "vermutung": false
+    },
+    {
+      "satz": "Vor Weihnachten kamen weniger Antworten, die Werte sind deshalb unsicherer; Klarheit wurde diesmal nicht gemessen.",
+      "grundlage": [
+        "zuversicht",
+        "klarheit"
+      ],
+      "vermutung": false
+    }
+  ],
+  "frage": "Wer außerhalb der Entwicklung probiert im Januar die Testfall-Vorlage aus?",
+  "blick_von_aussen": [
+    {
+      "titel": "Im Ordner in einem Satz festhalten, was hineingehört",
+      "was": "Ihr könntet am Anfang des Ordners in einem Satz festhalten, was dort hineingehört, ausdrücklich auch Vorlagen ohne Code. So steht die Antwort aus dem Kanal dort, wo man beim Ablegen nachschaut.",
+      "warum": "Ob Vorlagen ohne Code in den Ordner gehören, war in dieser Runde unsicher und wurde nur im Kanal beantwortet (S4-1), und die erste solche Vorlage liegt gerade erst im Ordner (F4-3). Jede Datei sagt schon in einer Zeile, wofür sie gut ist (F4-1); ein solcher Satz für den Ordner selbst würde vermutlich ähnliche Rückfragen ersparen, das ist eine Annahme.",
+      "grundlage": [
+        "S4-1",
+        "F4-3",
+        "F4-1"
+      ]
+    },
+    {
+      "titel": "In knappen Wochen eine vorhandene Datei übernehmen statt Neues ausprobieren",
+      "was": "Ihr könntet verabreden, dass Ausprobieren in Wochen mit wenig Zeit auch heißen kann, eine Datei aus dem Ordner an einer eigenen Aufgabe zu verwenden. Das braucht kein festes Zeitfenster und passt dazu, dass ihr ausprobiert, wenn es passt.",
+      "warum": "Fehlende Zeit zum Ausprobieren wurde am Sprintende (P3-2) und vor Weihnachten (P4-2) genannt, ein festes Zeitfenster habt ihr abgelehnt (V3-3). Ein übernommener Skill hat bereits Zeit gespart (F4-2), deshalb ist Übernehmen vermutlich kleiner als ein neuer Versuch und passt eher in knappe Wochen; das ist eine Annahme.",
+      "grundlage": [
+        "P3-2",
+        "P4-2",
+        "V3-3",
+        "F4-2"
+      ]
+    },
+    {
+      "titel": "Anschauen, was ohne Verabredung entstanden ist, und entscheiden, was bleibt",
+      "was": "Ihr könntet in der ersten Retro im Januar zehn Minuten auf das schauen, was ohne Verabredung entstanden ist, und bei jedem entscheiden, ob ihr es beibehalten wollt. Beispiele sind das einmalige gemeinsame Arbeiten in Runde 2, die Antwort auf einen Fehlschlag in Runde 3 und die Vorlage ohne Code in dieser Runde.",
+      "warum": "Laut den Rückblicken kam mehrfach etwas ohne Verabredung zustande: gemeinsames Arbeiten statt des zurückgestellten Vorführens (V1-3), eine Antwort auf einen Fehlschlag (V2-3) und die erste Vorlage ohne die geplante Vorführung (V3-2). Ein bewusster Blick darauf würde zeigen, was davon zur Gewohnheit werden soll; das ist eine Annahme, keine Aussage über Gründe.",
+      "grundlage": [
+        "V1-3",
+        "V2-3",
+        "V3-2"
+      ]
+    }
+  ],
+  "blick_aufgegriffen": [],
+  "ziel": {
+    "text": "Vor Weihnachten keine neuen Pläne, aber intensiv beobachen. Ernst nehmen.",
+    "entschieden_am": "2026-12-02",
+    "quelle": "Report",
+    "beleg": "input/runde-04/feedback.md",
+    "aus_zielvorschlag": "eigenes",
+    "vorziel": "ersetzt"
+  }
+}

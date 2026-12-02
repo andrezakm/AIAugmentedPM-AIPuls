@@ -1,16 +1,15 @@
 {
   "runde": 1,
-  "team_groesse": 8,
+  "team_groesse": 6,
   "gruppen": {
-    "Entwicklung": 3,
-    "Produkt": 2,
-    "Weitere": 3
+    "Entwicklung": 4,
+    "Weitere": 2
   },
   "quellen": [
     {
       "id": "startumfrage",
       "name": "Startumfrage",
-      "umfang": "8 von 8 Antworten"
+      "umfang": "6 von 6 Antworten"
     },
     {
       "id": "interview-01",
@@ -25,35 +24,30 @@
     {
       "id": "nutzung",
       "name": "Nutzungstabelle",
-      "umfang": "8 Personen, 10 Arbeitstage"
-    },
-    {
-      "id": "feedback",
-      "name": "Feedback des Teams",
-      "umfang": "Notizen aus der Sprint-Planung"
+      "umfang": "6 Personen, 10 Arbeitstage"
     }
   ],
   "kriterien": {
     "zuversicht": {
-      "wert": 2.6,
+      "wert": 2.8,
       "messbar": true,
       "rechnung": "Mittelwert Startumfrage F1",
       "belege": [
         {
           "quelle": "startumfrage",
-          "text": "Frage 1, Mittelwert 2,6 aus 8 Antworten",
+          "text": "Frage 1, Mittelwert 2,8 aus 6 Antworten",
           "runde": 1
         }
       ]
     },
     "klarheit": {
-      "wert": 2.1,
+      "wert": 2.8,
       "messbar": true,
       "rechnung": "Mittelwert Startumfrage F2",
       "belege": [
         {
           "quelle": "startumfrage",
-          "text": "Frage 2, Mittelwert 2,1 aus 8 Antworten",
+          "text": "Frage 2, Mittelwert 2,8 aus 6 Antworten",
           "runde": 1
         }
       ]
@@ -65,12 +59,12 @@
       "belege": [
         {
           "quelle": "nutzung",
-          "text": "3 von 8 an mindestens 5 Tagen aktiv",
+          "text": "2 von 6 an mindestens 5 Tagen aktiv",
           "runde": 1
         },
         {
           "quelle": "nutzung",
-          "text": "2 von 8 nutzen eigene Skills oder Claude Code",
+          "text": "2 von 6 nutzen eigene Skills oder Claude Code",
           "runde": 1
         }
       ]
@@ -84,18 +78,13 @@
   },
   "nutzung_nach_gruppe": {
     "Entwicklung": {
-      "personen": 3,
-      "aktive_tage_mittel": 5.0,
+      "personen": 4,
+      "aktive_tage_mittel": 4.5,
       "skills_oder_claude_code": 2
     },
-    "Produkt": {
-      "personen": 2,
-      "aktive_tage_mittel": 4.5,
-      "skills_oder_claude_code": 0
-    },
     "Weitere": {
-      "personen": 3,
-      "aktive_tage_mittel": 2.7,
+      "personen": 2,
+      "aktive_tage_mittel": 3.5,
       "skills_oder_claude_code": 0
     }
   }

@@ -1,0 +1,10 @@
+datum,kuerzel,typ,text
+2026-12-15,DEV2,beispiel,"Ordner skills/ im Repo angelegt. Drin: log-auswertung (fasst Logs nach Fehlerart zusammen) und konventionen.md. Jede Datei hat oben eine Zeile, wofür sie gut ist."
+2026-12-15,DEV3,antwort,Danke! Habe konventionen.md gleich in meine CLAUDE.md eingebunden.
+2026-12-16,DEV1,beispiel,"Log-Skill übernommen. Hat gepasst, nur den Pfad zu unseren Logs musste ich anpassen. Rückmeldung wie verabredet: spart mir pro Störung etwa zehn Minuten."
+2026-12-16,DEV2,antwort,"Danke für die Rückmeldung, den Pfad mache ich konfigurierbar."
+2026-12-17,QA,frage-erlaubnis,Darf meine Vorlage für Testfälle aus Akzeptanzkriterien auch in skills/? Ist ja kein Code.
+2026-12-17,SM,antwort,"Klar, der Ordner ist für alles, was uns hilft. Genau dafür ist er da."
+2026-12-18,PO,frage,Hat jemand eine Idee für Release-Notizen? Meine Versuche klingen alle gleich.
+2026-12-18,DEV3,antwort,Vielleicht frühere Release-Notizen als Beispiele mitgeben? Bei Commit-Texten hat das bei mir geholfen.
+2026-12-22,QA,beispiel,Testfall-Vorlage liegt jetzt in skills/testfaelle.md.

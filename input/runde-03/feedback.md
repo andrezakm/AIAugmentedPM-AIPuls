@@ -1,34 +1,31 @@
-# Feedback des Teams zu Runde 3
+# Feedback des Teams zu Runde 03
 
-Datum: 2026-10-05 · Sprint-Planung, 20 Minuten · alle acht anwesend · Notizen: TL
+Datum: 2026-12-14 · Sprint-Planung, 20 Minuten · anwesend: 6 von 6 · Notizen: SM
 
 ## Zu den Vorschlägen
 
-- **Ein Ablauf-Steckbrief je Gruppe:** angenommen. Jede Gruppe schreibt auf einer halben Seite ihren Ablauf auf.
-  Notiz: Die Steckbriefe liegen dann im Team-Ordner.
-- **Beispiele von außen holen:** angenommen. Zwei Beispiele aus einer internen Community, geteilt im Kanal.
-  Notiz: DS fragt in der Design-Community der Firma.
-- **Den Rücklauf des Stimmungs-Checks im Retro-Slot ansprechen:** abgelehnt. Der Check soll freiwillig bleiben, ohne Erinnerung. Der sinkende Rücklauf soll weiter auf der Seite stehen.
+- **Skills und Kontextdateien an einer Stelle im Repo sammeln und im Kanal ankündigen:** angenommen. Das haben wir uns selbst gewünscht, und es kostet kaum Zeit.
+  Notiz: DEV2 legt den Ordner bis 16.12. an.
+- **In einer Vorführung einen Skill für eine Aufgabe außerhalb des Codes gemeinsam anlegen:** angenommen. Dann profitieren auch die, die nicht im Code arbeiten.
+  Notiz: Vorführung im Januar, PO bringt Beispiele mit.
+- **Zeit zum Ausprobieren in die erste Sprintwoche legen:** abgelehnt. Wir wollen keine feste Zeit, ausprobiert wird, wenn es passt.
 
 ## Zum Blick von außen
 
-- **Zeit zum Ausprobieren einplanen:** nicht aufgegriffen.
-- **In den Pairing-Stunden die Rollen tauschen:** nicht aufgegriffen.
-- **Gemeinsame Hilfsmittel an einer Stelle verlinken:** aufgegriffen.
+- **Bei zurückgestellten Vorschlägen festhalten, woran ihr merkt, dass sie wieder dran sind:** nicht aufgegriffen.
+- **Die nächste Teamabsprache wieder als Entwurf mit Einwänden im Kanal entstehen lassen:** nicht aufgegriffen.
+- **Beim Übernehmen eines geteilten Skills zurückmelden, was gepasst hat:** aufgegriffen.
+
+Eine aufgegriffene Idee wird damit nicht automatisch zum Vorschlag des Systems. `/puls-entscheiden` vermerkt sie, die Seite zeigt es an der Idee, und der Agent sieht es in der nächsten Runde.
 
 ## Zum Ziel
 
-Das alte Ziel gilt als erreicht: Die Teamregel ist fertig, alle offenen Fragen sind geklärt, im Kanal sieht man, wer was ausprobiert. Für jede Rolle gibt es einen Ablauf, nur für Design noch nicht ganz.
+Der Vorschlag des Systems war: „Wir arbeiten weiter nach unserer Datenabsprache, sammeln unsere Skills und Kontextdateien an einer Stelle, und bis Ende Januar gibt es mindestens einen eigenen Skill für eine Aufgabe außerhalb des Codes.“. Was das Team daraus macht.
 
-Neues Ziel, aus dem Vorschlag des Systems übernommen und gekürzt:
+> **Bis Ende Januar gibt es einen gemeinsamen Ort für unsere Skills und mindestens einen Skill für eine Aufgabe außerhalb des Codes.**
 
-> **Bis Mitte November hat jede Rolle einen aufgeschriebenen Ablauf mit AI, den andere übernehmen können. Design zuerst.**
-
-Nachtrag 2026-10-06 (TL): `/puls-entscheiden` hat darauf hingewiesen, dass „Design“ im Team nur eine Person betrifft, dass drei Rollen nur eine Person haben und dass das Ziel auf der Team-Seite steht. Das Team hat im Stand-up am 6.10. umformuliert:
-
-> **Bis Mitte November hat jede Gruppe einen aufgeschriebenen Ablauf mit AI, den andere übernehmen können. Wir fangen dort an, wo noch keiner läuft.**
+Mit Termin, wieder als Experiment begrenzt.
 
 ## Zur Auswertung
 
-- TL: Gut, dass die Seite sagt, dass der Anstieg bei Zuversicht nicht sicher an der Checkliste liegt.
-- DEV3: Die Pflanze ist albern, aber ich mag sie.
+- Keine Hinweise.

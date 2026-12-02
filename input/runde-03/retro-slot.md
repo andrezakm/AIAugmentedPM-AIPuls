@@ -1,35 +1,39 @@
 # Retro-Slot · Runde 3
 
-Datum: 2026-10-01 · 15 Minuten in der Sprint-Retro · anwesend: 8 von 8
+Datum: 2026-12-11 · 15 Minuten in der Sprint-Retro · anwesend: 6 von 6
 
-Klarheit (Handzeichen): 4, 4, 4, 3, 4, 5, 4, 3
+Klarheit (Handzeichen): 4, 4, 4, 3, 4, 5
 
 ## Runde: Was hast du ausprobiert?
 
-DEV1: Pairing mit PM2 und DS. Hat mir selbst gezeigt, wie viel ich stillschweigend mache. Die Checkliste macht mein Review schneller.
+DEV3: Den Log-Skill von DEV2. Und eine CLAUDE.md mit unseren Konventionen, das klappt jetzt viel besser.
 
-DEV2: Checkliste geschrieben und angewendet. Wir haben in alten Tests Lücken gefunden.
+QA: Ich habe gezeigt, wie ich Testfälle aus Akzeptanzkriterien ableite. Seit der Absprache nehme ich nur ausgedachte Daten, das ist entspannter.
 
-DEV3: Ein ganzer Bugfix mit Claude Code. Mit der Checkliste fühle ich mich sicherer.
+DEV1: Beim Umbau Tests vorschlagen lassen. Hat zwei Randfälle gefunden.
 
-PM1: Ticketbeschreibungen laufen, Stakeholder-Updates neu. Teamregel ist fertig.
+PO: Für Stories klappt es gut. Release-Notizen immer noch nicht.
 
-PM2: Mit dem Ablauf aus dem Pairing klappen Interviewmuster jetzt. Das erste Mal, dass ich es wirklich nutze.
+DEV2: Den Skill weiter ausgebaut, er erfindet kaum noch etwas, seit die Konventionen drinstehen.
 
-DS: Texte für leere Zustände gehen gut. Für Varianten, die zum Design-System passen, habe ich noch nichts gefunden.
-
-TL: Weniger als sonst, zu viel los. Die Teamregel im Onboarding finde ich wichtig.
-
-WS: Eigene Tests mit Checkliste. Ich frage jetzt im Kanal, statt allein zu suchen.
+SM: Die Datenabsprache geschrieben und die offenen Fragen gesammelt.
 
 ## Vorschläge aus Runde 2
 
-TL: Pairing-Stunden gab es drei. Checkliste ist da. Das Kanal-Format haben wir nicht gemacht, und trotzdem ist der Kanal voller geworden.
+SM: Die vorläufige Absprache steht seit dem 4. Am 9. kam die Antwort vom Datenschutz, sie passt dazu. Wir behalten sie.
 
-DEV1: Das zeigt, dass es kein Format brauchte.
+DEV2: Vorführungen gab es zwei, meine am 3. und die zu Testfällen am 10.
+
+SM: Erste Schritte mit Datum haben wir beim letzten Mal aufgeschrieben. Beide waren erledigt, bevor die Retro kam.
+
+## Runde: Was hat nicht geklappt?
+
+PO: Release-Notizen. Zu glatt.
+
+DEV3: Ich hätte gern mehr ausprobiert, aber am Sprintende war keine Zeit.
+
+DEV2: Zum Sprintende hin wird der Kanal ruhig.
 
 ## Offen
 
-DS: Für Design braucht es eigene Beispiele. Vielleicht von außerhalb des Teams.
-
-PM2: Der Stimmungs-Check nervt mich nicht, aber ich vergesse ihn.
+DEV1: Ich wünsche mir, dass wir die Skills und CLAUDE.md-Dateien an einer Stelle sammeln.

@@ -1,15 +1,15 @@
 {
   "runde": 2,
   "zeitraum": {
-    "von": "2026-09-07",
-    "bis": "2026-09-18"
+    "von": "2026-11-16",
+    "bis": "2026-11-27"
   },
   "art": "Regelrunde",
   "quellen": [
     {
       "id": "stimmung",
       "name": "Stimmungs-Check",
-      "umfang": "31 Antworten"
+      "umfang": "10 Antworten"
     },
     {
       "id": "retro-slot",
@@ -19,80 +19,75 @@
     {
       "id": "nutzung",
       "name": "Nutzungstabelle",
-      "umfang": "8 Personen, 10 Arbeitstage"
+      "umfang": "6 Personen, 10 Arbeitstage"
     },
     {
       "id": "kanal",
       "name": "AI-Kanal",
-      "umfang": "22 Beiträge"
-    },
-    {
-      "id": "feedback",
-      "name": "Feedback des Teams",
-      "umfang": "Notizen aus der Sprint-Planung"
+      "umfang": "10 Beiträge"
     }
   ],
   "kriterien": {
     "zuversicht": {
-      "wert": 3.0,
+      "wert": 3.3,
       "messbar": true,
       "rechnung": "Mittelwert Stimmungs-Check",
       "belege": [
         {
           "quelle": "stimmung",
-          "text": "Mittelwert 3,0 aus 31 Antworten",
+          "text": "Mittelwert 3,3 aus 10 Antworten",
           "runde": 2
         }
       ],
       "veraenderung": {
-        "vorher": 2.6,
-        "nachher": 3.0,
-        "richtung": "steigt",
-        "messung_geaendert": true
-      }
-    },
-    "klarheit": {
-      "wert": 3.3,
-      "messbar": true,
-      "rechnung": "Mittelwert Handzeichen",
-      "belege": [
-        {
-          "quelle": "retro-slot",
-          "text": "Handzeichen, Mittelwert 3,3 aus 8 Stimmen",
-          "runde": 2
-        },
-        {
-          "quelle": "kanal",
-          "text": "3 Erlaubnis-Fragen im Kanal",
-          "runde": 2
-        }
-      ],
-      "veraenderung": {
-        "vorher": 2.1,
+        "vorher": 2.8,
         "nachher": 3.3,
         "richtung": "steigt",
         "messung_geaendert": true
       }
     },
+    "klarheit": {
+      "wert": 3.5,
+      "messbar": true,
+      "rechnung": "Mittelwert Handzeichen",
+      "belege": [
+        {
+          "quelle": "retro-slot",
+          "text": "Handzeichen, Mittelwert 3,5 aus 6 Stimmen",
+          "runde": 2
+        },
+        {
+          "quelle": "kanal",
+          "text": "1 Erlaubnis-Fragen im Kanal",
+          "runde": 2
+        }
+      ],
+      "veraenderung": {
+        "vorher": 2.8,
+        "nachher": 3.5,
+        "richtung": "steigt",
+        "messung_geaendert": true
+      }
+    },
     "nutzung": {
-      "wert": 2.8,
+      "wert": 3.7,
       "messbar": true,
       "rechnung": "1 + 2 × Anteil aktiv + 2 × Anteil Skills oder Claude Code",
       "belege": [
         {
           "quelle": "nutzung",
-          "text": "4 von 8 an mindestens 5 Tagen aktiv",
+          "text": "5 von 6 an mindestens 5 Tagen aktiv",
           "runde": 2
         },
         {
           "quelle": "nutzung",
-          "text": "3 von 8 nutzen eigene Skills oder Claude Code",
+          "text": "3 von 6 nutzen eigene Skills oder Claude Code",
           "runde": 2
         }
       ],
       "veraenderung": {
         "vorher": 2.3,
-        "nachher": 2.8,
+        "nachher": 3.7,
         "richtung": "steigt",
         "messung_geaendert": false
       }
@@ -104,7 +99,7 @@
       "belege": [
         {
           "quelle": "kanal",
-          "text": "9 Beispiele und 7 Antworten, 2,0 pro Person",
+          "text": "6 Beispiele und 2 Antworten, 1,3 pro Person",
           "runde": 2
         }
       ],
@@ -117,231 +112,131 @@
     }
   },
   "ruecklauf": {
-    "antworten": 31,
-    "moeglich": 80,
-    "anteil": 0.39,
-    "mit_text": 12
+    "antworten": 10,
+    "moeglich": 60,
+    "anteil": 0.17,
+    "mit_text": 7
   },
   "nutzung_nach_gruppe": {
     "Entwicklung": {
-      "personen": 3,
-      "aktive_tage_mittel": 6.7,
-      "skills_oder_claude_code": 2
-    },
-    "Produkt": {
-      "personen": 2,
-      "aktive_tage_mittel": 5.5,
-      "skills_oder_claude_code": 1
+      "personen": 4,
+      "aktive_tage_mittel": 6.3,
+      "skills_oder_claude_code": 3
     },
     "Weitere": {
-      "personen": 3,
-      "aktive_tage_mittel": 3.7,
+      "personen": 2,
+      "aktive_tage_mittel": 5.0,
       "skills_oder_claude_code": 0
     }
   },
   "kanal": {
-    "beitraege": 22,
-    "beispiel": 9,
-    "antwort": 7,
-    "frage": 2,
-    "frage-erlaubnis": 3,
+    "beitraege": 10,
+    "beispiel": 6,
+    "antwort": 2,
+    "frage": 0,
+    "frage-erlaubnis": 1,
     "sonstiges": 1,
     "beispiele_nach_gruppe": {
-      "Entwicklung": 6,
-      "Produkt": 2,
+      "Entwicklung": 5,
       "Weitere": 1
     }
   },
   "stimmung": {
     "texte": {
-      "positiv": 6,
-      "negativ": 6,
-      "neutral": 0
+      "positiv": 4,
+      "negativ": 2,
+      "neutral": 1
     },
-    "hinweis": "Mittelwert 3,0 und ausgeglichene Texte passen zusammen. Zuversicht und Klarheit werden ab dieser Runde aus anderen Quellen gemessen als in Runde 1 (Stimmungs-Check und Handzeichen statt Startumfrage). Der Anstieg gegenüber Runde 1 ist deshalb mit Vorsicht zu lesen."
+    "hinweis": "Gezählt sind die sieben Texte im Stimmungs-Check; sie fallen eher positiv aus, der Mittelwert liegt etwas über der Mitte, beides zeigt in dieselbe Richtung, stützt sich aber auf wenige Antworten."
   },
   "raster": {
-    "sorgen": [
-      {
-        "id": "S2-1",
-        "thema": "Fehler in erzeugtem Code könnten übersehen werden",
-        "nennungen": 1,
-        "personen": 1,
-        "gruppen": {},
-        "belege": [
-          {
-            "quelle": "retro-slot",
-            "person": "DEV3",
-            "zitat": "das hätte in Produktion gehen können",
-            "ereignis": "rollback",
-            "runde": 2
-          },
-          {
-            "quelle": "kanal",
-            "person": "DEV3",
-            "zitat": "Ging, aber den Rollback hat es vergessen.",
-            "ereignis": "rollback",
-            "runde": 2
-          },
-          {
-            "quelle": "stimmung",
-            "person": "DEV3",
-            "zitat": "Migration ohne Rollback erzeugt, zum Glück gesehen.",
-            "ereignis": "rollback",
-            "runde": 2
-          }
-        ]
-      }
-    ],
+    "sorgen": [],
     "probleme": [
       {
         "id": "P2-1",
-        "thema": "Offene Fragen, was mit Daten erlaubt ist",
-        "nennungen": 3,
-        "personen": 3,
-        "gruppen": {
-          "Entwicklung": 1,
-          "Produkt": 1,
-          "Weitere": 1
-        },
+        "thema": "Ergebnisse sind noch unzuverlässig oder reichen für einen Teil der Aufgaben noch nicht",
+        "nennungen": 2,
+        "personen": 2,
+        "gruppen": {},
         "belege": [
           {
             "quelle": "kanal",
-            "person": "PM2",
-            "zitat": "Darf ich Support-Tickets mit Kundennamen in den Chat geben?",
-            "runde": 2
-          },
-          {
-            "quelle": "kanal",
+            "runde": 2,
             "person": "DEV2",
-            "zitat": "Dürfen wir Produktionslogs zum Debuggen verwenden, wenn wir die IDs entfernen?",
-            "runde": 2
+            "zitat": "Erster Skill für die Log-Auswertung, noch wackelig.",
+            "ereignis": "skill-unzuverlaessig"
           },
           {
             "quelle": "kanal",
-            "person": "DS",
-            "zitat": "Darf ich Screenshots aus Nutzertests verwenden, wenn keine Gesichter drauf sind?",
-            "ereignis": "nutzertests",
-            "runde": 2
-          },
-          {
-            "quelle": "stimmung",
-            "person": "DS",
-            "zitat": "Unsicher, was ich mit Nutzertests darf.",
-            "ereignis": "nutzertests",
-            "runde": 2
+            "runde": 2,
+            "person": "DEV2",
+            "zitat": "Skill hat eine Funktion erfunden, die es nicht gibt. Vorsicht.",
+            "ereignis": "skill-unzuverlaessig"
           },
           {
             "quelle": "retro-slot",
-            "person": "DS",
-            "zitat": "Ich warte auf die Teamregel, vorher fasse ich Nutzertests nicht an.",
-            "ereignis": "nutzertests",
-            "runde": 2
+            "runde": 2,
+            "person": "DEV2",
+            "zitat": "Der Skill hat zweimal eine Funktion erfunden.",
+            "ereignis": "skill-unzuverlaessig"
+          },
+          {
+            "quelle": "stimmung",
+            "runde": 2,
+            "person": "DEV2",
+            "zitat": "Skill wackelt noch.",
+            "ereignis": "skill-unzuverlaessig"
+          },
+          {
+            "quelle": "retro-slot",
+            "runde": 2,
+            "person": "PO",
+            "zitat": "Für Release-Kommunikation passt es noch nicht.",
+            "ereignis": "release-kommunikation"
           }
         ]
       },
       {
         "id": "P2-2",
-        "thema": "Das Review von erzeugtem Code kostet viel Zeit",
-        "nennungen": 1,
-        "personen": 1,
-        "gruppen": {},
-        "belege": [
-          {
-            "quelle": "retro-slot",
-            "person": "DEV1",
-            "zitat": "Das Review von AI-Code dauert länger als bei Code von Menschen",
-            "ereignis": "review",
-            "runde": 2
-          },
-          {
-            "quelle": "stimmung",
-            "person": "DEV1",
-            "zitat": "Review von AI-Code dauert ewig.",
-            "ereignis": "review",
-            "runde": 2
-          },
-          {
-            "quelle": "stimmung",
-            "person": "DEV1",
-            "zitat": "Review kostet mehr Zeit, als die AI spart.",
-            "ereignis": "review",
-            "runde": 2
-          }
-        ]
-      },
-      {
-        "id": "P2-3",
-        "thema": "Ergebnisse sind generisch",
-        "nennungen": 1,
-        "personen": 1,
-        "gruppen": {},
-        "belege": [
-          {
-            "quelle": "retro-slot",
-            "person": "PM2",
-            "zitat": "Die Ergebnisse klingen wie aus einem Ratgeber.",
-            "ereignis": "generisch",
-            "runde": 2
-          },
-          {
-            "quelle": "stimmung",
-            "person": "PM2",
-            "zitat": "Wieder generische Ergebnisse.",
-            "ereignis": "generisch",
-            "runde": 2
-          },
-          {
-            "quelle": "kanal",
-            "person": "PM2",
-            "zitat": "Hat jemand eine Idee, wie man Ergebnisse weniger generisch bekommt?",
-            "ereignis": "generisch",
-            "runde": 2
-          }
-        ]
-      },
-      {
-        "id": "P2-4",
-        "thema": "Erzeugte Dokumentation braucht viel Nacharbeit",
+        "thema": "Weiterhin unklar, welche Daten in AI-Werkzeuge eingegeben werden dürfen",
         "nennungen": 1,
         "personen": 1,
         "gruppen": {},
         "belege": [
           {
             "quelle": "kanal",
-            "person": "DEV2",
-            "zitat": "Musste viel nacharbeiten, aber das Gerüst war da.",
-            "ereignis": "doku",
-            "runde": 2
+            "runde": 2,
+            "person": "QA",
+            "zitat": "Darf ich anonymisierte Bestelldaten für Testfälle nehmen?",
+            "ereignis": "daten"
           },
           {
             "quelle": "retro-slot",
-            "person": "DEV2",
-            "zitat": "Die Doku war mehr Arbeit als gedacht.",
-            "ereignis": "doku",
-            "runde": 2
+            "runde": 2,
+            "person": "QA",
+            "zitat": "Die Frage zu echten Bestelldaten ist immer noch offen.",
+            "ereignis": "daten"
+          },
+          {
+            "quelle": "retro-slot",
+            "runde": 2,
+            "person": "QA",
+            "zitat": "Ich weiß immer noch nicht, welche Daten ich nehmen darf.",
+            "ereignis": "daten"
           },
           {
             "quelle": "stimmung",
-            "person": "DEV2",
-            "zitat": "Viel Nacharbeit bei der Doku.",
-            "ereignis": "doku",
-            "runde": 2
-          }
-        ]
-      },
-      {
-        "id": "P2-5",
-        "thema": "Die geteilten Beispiele passen nicht zu jeder Arbeit",
-        "nennungen": 1,
-        "personen": 1,
-        "gruppen": {},
-        "belege": [
+            "runde": 2,
+            "person": "QA",
+            "zitat": "Datenfrage nervt.",
+            "ereignis": "daten"
+          },
           {
-            "quelle": "retro-slot",
-            "person": "DS",
-            "zitat": "Die Beispiele sind fast alle Code. Für mich ist da wenig dabei.",
-            "runde": 2
+            "quelle": "stimmung",
+            "runde": 2,
+            "person": "QA",
+            "zitat": "Daten unklar",
+            "ereignis": "daten"
           }
         ]
       }
@@ -349,400 +244,332 @@
     "funktioniert": [
       {
         "id": "F2-1",
-        "thema": "Code und Fehlermeldungen erklären lassen",
-        "nennungen": 3,
-        "personen": 3,
-        "gruppen": {
-          "Entwicklung": 2,
-          "Weitere": 1
-        },
-        "belege": [
-          {
-            "quelle": "kanal",
-            "person": "DEV2",
-            "zitat": "Fehlermeldung aus dem Log erklären lassen. Hat mir die richtige Stelle im Code gezeigt.",
-            "ereignis": "log",
-            "runde": 2
-          },
-          {
-            "quelle": "stimmung",
-            "person": "DEV2",
-            "zitat": "Erklärung vom Log hat mich direkt zur Stelle geführt.",
-            "ereignis": "log",
-            "runde": 2
-          },
-          {
-            "quelle": "kanal",
-            "person": "DEV1",
-            "zitat": "Die zweite Hälfte macht den Unterschied.",
-            "runde": 2
-          },
-          {
-            "quelle": "stimmung",
-            "person": "WS",
-            "zitat": "Code erklären mit dem Tipp aus dem Kanal klappt.",
-            "ereignis": "tipp",
-            "runde": 2
-          },
-          {
-            "quelle": "retro-slot",
-            "person": "WS",
-            "zitat": "Code erklären lassen, mit dem Tipp aus dem Kanal. Das hat geholfen.",
-            "ereignis": "tipp",
-            "runde": 2
-          }
-        ]
-      },
-      {
-        "id": "F2-2",
-        "thema": "Ticketbeschreibungen und Zusammenfassungen",
+        "thema": "Refactoring mit Claude Code gelingt",
         "nennungen": 2,
         "personen": 2,
         "gruppen": {},
         "belege": [
           {
             "quelle": "kanal",
-            "person": "PM1",
-            "zitat": "Ticketbeschreibung aus einer Slack-Diskussion zusammenfassen lassen. Spart mir jeden Morgen eine Viertelstunde.",
-            "ereignis": "tickets",
-            "runde": 2
+            "runde": 2,
+            "person": "DEV1",
+            "zitat": "Refactoring der Bestellmaske mit Claude Code, Tests vorher geschrieben. Lief sauber.",
+            "ereignis": "refactoring"
           },
           {
             "quelle": "retro-slot",
-            "person": "PM1",
-            "zitat": "Das spart mir jeden Tag Zeit.",
-            "ereignis": "tickets",
-            "runde": 2
-          },
-          {
-            "quelle": "kanal",
-            "person": "TL",
-            "zitat": "alte Notizen zusammenfassen lassen. Hat gut funktioniert.",
-            "ereignis": "notizen",
-            "runde": 2
+            "runde": 2,
+            "person": "DEV3",
+            "zitat": "Hat geklappt, beim zweiten Mal schon schneller.",
+            "ereignis": "refactoring"
           },
           {
             "quelle": "retro-slot",
-            "person": "TL",
-            "zitat": "Zusammenfassungen.",
-            "ereignis": "notizen",
-            "runde": 2
+            "runde": 2,
+            "person": "DEV3",
+            "zitat": "Ich traue dem Ergebnis mehr, wenn ich die Tests vorher habe.",
+            "ereignis": "refactoring"
+          },
+          {
+            "quelle": "stimmung",
+            "runde": 2,
+            "person": "DEV3",
+            "zitat": "Traue dem Ergebnis mehr.",
+            "ereignis": "refactoring"
+          }
+        ]
+      },
+      {
+        "id": "F2-2",
+        "thema": "Der AI-Kanal macht sichtbar, was im Team mit AI klappt",
+        "nennungen": 2,
+        "personen": 2,
+        "gruppen": {},
+        "belege": [
+          {
+            "quelle": "retro-slot",
+            "runde": 2,
+            "person": "SM",
+            "zitat": "Der Kanal läuft. Fast alle haben etwas geteilt.",
+            "ereignis": "kanal"
+          },
+          {
+            "quelle": "retro-slot",
+            "runde": 2,
+            "person": "SM",
+            "zitat": "Und ich sehe im Kanal, wer was macht.",
+            "ereignis": "kanal"
+          },
+          {
+            "quelle": "retro-slot",
+            "runde": 2,
+            "person": "DEV1",
+            "zitat": "Das Aufschreiben, was klappt, ist eigentlich der Kanal geworden.",
+            "ereignis": "kanal"
+          },
+          {
+            "quelle": "retro-slot",
+            "runde": 2,
+            "person": "DEV1",
+            "zitat": "Der Tipp mit den drei Beispiel-Stories war gut.",
+            "ereignis": "kanal"
           }
         ]
       },
       {
         "id": "F2-3",
-        "thema": "Tests mit AI schreiben",
+        "thema": "Sich an einer echten Aufgabe zeigen lassen, wie jemand anderes im Team mit AI arbeitet",
         "nennungen": 1,
         "personen": 1,
         "gruppen": {},
         "belege": [
           {
             "quelle": "kanal",
-            "person": "DEV1",
-            "zitat": "Tests für den Export-Service mit Claude Code geschrieben. 40 Minuten statt geschätzt zwei Stunden.",
-            "ereignis": "tests",
-            "runde": 2
+            "runde": 2,
+            "person": "DEV3",
+            "zitat": "Pairing mit DEV1 heute, Refactoring selbst gemacht.",
+            "ereignis": "pairing"
           },
           {
             "quelle": "stimmung",
-            "person": "DEV1",
-            "zitat": "Tests in der Hälfte der Zeit.",
-            "ereignis": "tests",
-            "runde": 2
-          },
-          {
-            "quelle": "retro-slot",
-            "person": "DEV1",
-            "zitat": "Tests und Review-Vorarbeit. Das läuft.",
-            "ereignis": "tests",
-            "runde": 2
+            "runde": 2,
+            "person": "DEV3",
+            "zitat": "Pairing hat geholfen.",
+            "ereignis": "pairing"
           }
         ]
       },
       {
         "id": "F2-4",
-        "thema": "Validierungslogik erzeugen lassen",
+        "thema": "Textentwürfe passen besser, wenn eigene Beispiele mitgegeben werden",
         "nennungen": 1,
         "personen": 1,
         "gruppen": {},
         "belege": [
           {
             "quelle": "kanal",
-            "person": "DEV3",
-            "zitat": "Hat beim ersten Mal gestimmt, Tests dazu auch.",
-            "ereignis": "iban",
-            "runde": 2
+            "runde": 2,
+            "person": "PO",
+            "zitat": "Tipp: drei echte Stories aus unserem Backlog als Beispiel mitgeben, dann passt der Ton.",
+            "ereignis": "beispiele-mitgeben"
+          },
+          {
+            "quelle": "retro-slot",
+            "runde": 2,
+            "person": "PO",
+            "zitat": "User Stories lasse ich mir jetzt mit drei Beispielen aus unserem Backlog vorschlagen. Weniger Nacharbeit.",
+            "ereignis": "beispiele-mitgeben"
           },
           {
             "quelle": "stimmung",
-            "person": "DEV3",
-            "zitat": "IBAN-Regex hat beim ersten Mal gestimmt.",
-            "ereignis": "iban",
-            "runde": 2
+            "runde": 2,
+            "person": "PO",
+            "zitat": "Stories werden besser.",
+            "ereignis": "beispiele-mitgeben"
           }
         ]
       },
       {
         "id": "F2-5",
-        "thema": "Muster in Interviewnotizen finden",
+        "thema": "Eine weitere Aufgabe, bei der AI hilft (betrifft eine Person, deshalb nicht genauer beschrieben)",
         "nennungen": 1,
         "personen": 1,
         "gruppen": {},
         "belege": [
           {
             "quelle": "kanal",
-            "person": "PM1",
-            "zitat": "Interviewnotizen ohne Namen in den Chat gegeben und nach Mustern gefragt.",
-            "ereignis": "muster",
-            "runde": 2
-          },
-          {
-            "quelle": "stimmung",
-            "person": "PM1",
-            "zitat": "Interviewmuster gefunden, eins war erfunden. Trotzdem hilfreich.",
-            "ereignis": "muster",
-            "runde": 2
-          }
-        ]
-      },
-      {
-        "id": "F2-6",
-        "thema": "Der Kanal macht sichtbar, wer was ausprobiert",
-        "nennungen": 1,
-        "personen": 1,
-        "gruppen": {},
-        "belege": [
-          {
-            "quelle": "stimmung",
-            "person": "TL",
-            "zitat": "Kanal ist gestartet, gute Idee.",
-            "ereignis": "kanal",
-            "runde": 2
+            "runde": 2,
+            "person": "QA",
+            "zitat": "Testfälle aus den Akzeptanzkriterien für den Versand erzeugt, zwei Randfälle selbst ergänzt.",
+            "ereignis": "testfaelle"
           },
           {
             "quelle": "retro-slot",
-            "person": "TL",
-            "zitat": "Ich sehe jetzt, wer was macht.",
-            "ereignis": "kanal",
-            "runde": 2
-          }
-        ]
-      },
-      {
-        "id": "F2-7",
-        "thema": "Der Entwurf der Teamregel klärt viele Datenfragen, drei sind noch offen",
-        "nennungen": 1,
-        "personen": 1,
-        "gruppen": {},
-        "belege": [
+            "runde": 2,
+            "person": "QA",
+            "zitat": "Testfälle aus Akzeptanzkriterien laufen gut.",
+            "ereignis": "testfaelle"
+          },
           {
-            "quelle": "retro-slot",
-            "person": "DEV2",
-            "zitat": "Für alles andere ist es jetzt klar.",
-            "runde": 2
+            "quelle": "stimmung",
+            "runde": 2,
+            "person": "QA",
+            "zitat": "Testfälle gut",
+            "ereignis": "testfaelle"
           }
         ]
       }
     ],
-    "wuensche": [
-      {
-        "id": "W2-1",
-        "thema": "Abläufe Schritt für Schritt sehen, nicht nur Ergebnisse",
-        "nennungen": 1,
-        "personen": 1,
-        "gruppen": {},
-        "belege": [
-          {
-            "quelle": "retro-slot",
-            "person": "PM2",
-            "zitat": "Ich würde gern mal sehen, wie jemand das Schritt für Schritt macht",
-            "runde": 2
-          }
-        ]
-      }
-    ]
+    "wuensche": []
   },
-  "geloest": [],
+  "geloest": [
+    {
+      "thema": "Für Fragen zur AI gibt es keinen gemeinsamen Ort",
+      "aus": "P1-4",
+      "beleg": {
+        "quelle": "retro-slot",
+        "runde": 2,
+        "person": "SM",
+        "zitat": "Der Kanal läuft. Fast alle haben etwas geteilt."
+      }
+    }
+  ],
   "hypothesen": [
     {
       "id": "H2-1",
-      "beobachtung": "6 von 9 Beispielen im Kanal betreffen Code. Eine Person sagt, für ihre Arbeit sei wenig dabei.",
-      "hypothese": "Für Arbeit ohne Code fehlen passende Beispiele.",
-      "pruefung": "In den Pairing-Stunden auch Abläufe ohne Code zeigen und in Runde 3 zählen, wie viele geteilte Beispiele Code betreffen und wie viele nicht."
+      "beobachtung": "Die Klarheit liegt bei 3,5 (Runde 1: 2,8, damals aus der Startumfrage gemessen, daher nur mit Vorsicht vergleichbar). Zugleich steht im Kanal eine Erlaubnis-Frage, und die Frage, welche Daten in AI-Werkzeuge dürfen, ist weiter offen (P2-2). Die Datenabsprache aus V1-1 wurde nicht getroffen, weil das Team auf eine Antwort von außen wartet.",
+      "hypothese": "Die gestiegene Klarheit betrifft eher das Wozu als das Dürfen; offen bleibt das Dürfen bei Aufgaben mit echten Daten. Weil das Team die eigene Absprache an die Antwort von außen gekoppelt hat, ist auch der Teil liegen geblieben, den es selbst festlegen kann.",
+      "pruefung": "Das Team trifft eine vorläufige Absprache (V2-1). In Runde 3 zeigen Handzeichen und Erlaubnis-Fragen im Kanal, ob die Klarheit weiter steigt; im Retro-Slot kann das Team kurz sammeln, ob offene Punkte nur noch Daten betreffen."
     },
     {
       "id": "H2-2",
-      "beobachtung": "Zuversicht steht bei 3,0, gemessen erstmals mit dem Stimmungs-Check. Eine Person beschreibt, dass das Review von erzeugtem Code viel Zeit kostet. Eine andere beschreibt einen vergessenen Rollback, der noch rechtzeitig auffiel.",
-      "hypothese": "Ein Teil der gewonnenen Zeit geht im Review verloren, weil es keine gemeinsame Art gibt, erzeugten Code zu prüfen.",
-      "pruefung": "Eine kurze Review-Checkliste ausprobieren und in Runde 3 zählen, wie oft das Review als Problem genannt wird und von wie vielen Personen."
+      "beobachtung": "Ein gemeinsames Arbeiten an einer echten Aufgabe, bei dem eine Person einer anderen ihr Vorgehen gezeigt hat, wird als hilfreich beschrieben (F2-3), und das Nachmachen gelang (F2-1). Im Team nutzen jetzt 3 von 6 Personen eigene Skills oder Claude Code (Runde 1: 2 von 6), 5 von 6 sind an mindestens fünf Tagen aktiv (Runde 1: 2 von 6).",
+      "hypothese": "Sich an einer echten Aufgabe zeigen zu lassen senkt die Schwelle, eine Arbeitsweise selbst auszuprobieren, stärker als ein geschriebenes Beispiel im Kanal.",
+      "pruefung": "Mit dem Vorführen (V2-2) beobachten, ob nach einer Vorführung jemand die gezeigte Arbeitsweise selbst ausprobiert und im Kanal oder im Retro-Slot davon berichtet."
     },
     {
       "id": "H2-3",
-      "beobachtung": "Von 5 Fragen im Kanal wurden 3 beantwortet. Offen blieben zwei Erlaubnis-Fragen.",
-      "hypothese": "Der Kanal wird zur Anlaufstelle für Fragen. Ob damit das Problem gelöst ist, keine feste Stelle für Fragen zu haben, lässt sich noch nicht sagen.",
-      "pruefung": "In Runde 3 zählen, wie viele Fragen beantwortet werden und von wie vielen verschiedenen Personen."
+      "beobachtung": "In dieser Runde gibt es kein Thema unter Wünschen und keines unter Sorgen. Die fünf Wunsch-Themen aus Runde 1 kamen aus Startumfrage und Interviews; Retro-Slot und Stimmungs-Check fragen nicht ausdrücklich nach Wünschen oder Befürchtungen.",
+      "hypothese": "Die Stille bei Wünschen und Sorgen hängt eher an den Fragen, die die Quellen dieser Runde stellen, als daran, dass es keine gibt.",
+      "pruefung": "Im nächsten Retro-Slot in der Runde einmal zusätzlich fragen, was sich jemand für die Arbeit mit AI im Team wünscht oder was ihn daran beschäftigt. Bleibt es dann still, ist das ein Befund."
+    },
+    {
+      "id": "H2-4",
+      "beobachtung": "Der Stimmungs-Check hat 10 von 60 möglichen Antworten, 7 davon mit Text. Mittelwert und Texte zeigen in dieselbe Richtung.",
+      "hypothese": "Der Check wird gelegentlich statt täglich genutzt; der Mittelwert stützt sich auf wenige Antworten und kann deshalb von Runde zu Runde deutlich schwanken, ohne dass sich viel verändert hat.",
+      "pruefung": "In Runde 3 den Rücklauf vergleichen; sinkt er, ist das selbst ein Befund. Ob eine tägliche Frage zum Team passt, kann das Team im Retro-Slot unter „Offen“ ansprechen."
     }
   ],
   "rueckblick": [
     {
       "vorschlag": "V1-1",
-      "titel": "Einen offenen AI-Kanal eröffnen",
+      "titel": "Eine Teamabsprache zu Daten in AI-Werkzeugen festhalten",
+      "entscheidung_vorrunde": "angenommen",
+      "umgesetzt": false,
+      "beleg": "Retro-Slot Runde 2, Abschnitt zu den Vorschlägen: Die Absprache war für diese Retro geplant und wurde vertagt, weil die angefragte Antwort von außen noch aussteht.",
+      "kriterium": "klarheit",
+      "vorher": 2.8,
+      "nachher": 3.5,
+      "bewegt": "ja",
+      "einordnung": "Die Klarheit ist gestiegen, obwohl die Absprache nicht getroffen wurde; die Bewegung geht also nicht auf diesen Vorschlag zurück und ist wegen des Messwechsels nur mit Vorsicht zu lesen."
+    },
+    {
+      "vorschlag": "V1-2",
+      "titel": "Den AI-Kanal mit einem Beispiel pro Person starten, auch mit Fehlschlägen",
       "entscheidung_vorrunde": "angenommen",
       "umgesetzt": true,
-      "beleg": "Kanal seit 7. September, 22 Beiträge (AI-Kanal)",
+      "beleg": "AI-Kanal Runde 2: Der Kanal wurde am ersten Tag der Runde mit einer Einladung eröffnet, auch Fehlschläge zu teilen; es folgten sechs Beispiele, darunter ein Fehlschlag. Retro-Slot Runde 2: Laut Rückblick im Team haben fast alle etwas geteilt.",
       "kriterium": "austausch",
       "vorher": null,
       "nachher": 3.0,
       "bewegt": "nicht bewertbar",
-      "einordnung": "Austausch ist zum ersten Mal messbar. Ob er sich bewegt, zeigt erst Runde 3."
-    },
-    {
-      "vorschlag": "V1-2",
-      "titel": "Eine Teamregel zu Daten auf einer Seite",
-      "entscheidung_vorrunde": "angenommen",
-      "umgesetzt": true,
-      "beleg": "Entwurf auf einer Seite, drei Fragen an die Datenschutzbeauftragte (Retro-Slot)",
-      "kriterium": "klarheit",
-      "vorher": 2.1,
-      "nachher": 3.3,
-      "bewegt": "ja",
-      "einordnung": "Klarheit ist deutlich gestiegen, drei Fragen sind noch offen. Ob die Teamregel den Anstieg bewirkt hat, lässt sich wegen des Messwechsels nicht trennen."
+      "einordnung": "Austausch ist erstmals messbar, weil es den Kanal erst seit diesem Vorschlag gibt; eine Veränderung lässt sich deshalb noch nicht ablesen."
     },
     {
       "vorschlag": "V1-3",
-      "titel": "Eine Pairing-Stunde pro Woche",
+      "titel": "Zehn Minuten Vorführen einer echten Aufgabe mit AI",
       "entscheidung_vorrunde": "zurückgestellt",
       "umgesetzt": false,
-      "beleg": "Zurückgestellt, keine Pairing-Stunde in dieser Runde (Retro-Slot)",
+      "beleg": "Retro-Slot und AI-Kanal Runde 2: Ein regelmäßiges Vorführen wurde nicht eingeführt; es gab aber ein einmaliges gemeinsames Arbeiten, bei dem eine Person einer anderen eine Stunde lang ihr Vorgehen gezeigt hat.",
       "kriterium": "nutzung",
       "vorher": 2.3,
-      "nachher": 2.8,
+      "nachher": 3.7,
       "bewegt": "ja",
-      "einordnung": "Nutzung ist auch ohne Pairing gestiegen. Der Wunsch, Abläufe Schritt für Schritt zu sehen, kommt wieder."
+      "einordnung": "Die Nutzung ist deutlich gestiegen, ohne dass der Vorschlag umgesetzt wurde; mögliche Ursachen sind unter anderem der Kanal und das einmalige gemeinsame Arbeiten, das dem Vorschlag ähnelt, ohne es zu sein."
     }
   ],
   "vorschlaege": [
     {
       "id": "V2-1",
-      "titel": "Pairing-Stunden über Gruppen hinweg",
-      "beschreibung": "Wer einen Ablauf hat, der funktioniert, zeigt ihn einer Person aus einer anderen Gruppe eine Stunde lang Schritt für Schritt.",
-      "kriterium": "nutzung",
-      "annahme": "Wer einen Ablauf einmal gesehen hat, nutzt AI an mehr Tagen und tiefer.",
-      "einflussbereich": "Das Team verteilt seine Zeit selbst.",
+      "titel": "Eine vorläufige Datenabsprache treffen, ohne auf die Antwort von außen zu warten",
+      "beschreibung": "In der nächsten Retro hält das Team in 15 Minuten fest, wie es bis zur Antwort von außen mit Daten umgeht: etwa nur ausgedachte oder vollständig unkenntlich gemachte Beispieldaten, keine echten Kundendaten. Dazu kommt eine Liste der offenen Fragen. Kommt die Antwort, passt das Team die Absprache an.",
+      "kriterium": "klarheit",
+      "annahme": "Wenn das Team eine schriftliche Zwischenantwort hat, die vorsichtiger ist als alles, was später erlaubt sein könnte, weiß jede Person, wie sie jetzt vorgehen kann, und die Klarheit steigt, ohne dass die Antwort von außen schon da sein muss.",
+      "einflussbereich": "Das Team legt nur fest, wie es selbst vorsichtig mit Daten umgeht, bis die Klärung da ist. Die verbindliche Antwort bleibt dort, wo sie angefragt ist, und ist nicht Teil des Vorschlags.",
       "entscheidung": "angenommen",
-      "begruendung_team": "Je eine Stunde, Schritt für Schritt, über Gruppen hinweg."
+      "begruendung_team": "Wir wollen nicht länger warten, eine vorsichtige Regel ist besser als keine."
     },
     {
       "id": "V2-2",
-      "titel": "Eine Review-Checkliste für erzeugten Code",
-      "beschreibung": "Die Entwicklung schreibt höchstens zehn Prüfpunkte für Code, den AI erzeugt hat, und nutzt sie zwei Wochen lang.",
-      "kriterium": "zuversicht",
-      "annahme": "Gemeinsame Prüfpunkte senken den Aufwand im Review und die Sorge, Fehler zu übersehen.",
-      "einflussbereich": "Wie das Team reviewt, entscheidet es selbst.",
+      "titel": "Zehn Minuten Vorführen einer echten Aufgabe, mit Themen aus dem Kanal",
+      "beschreibung": "Einmal im Sprint, etwa im Anschluss an ein Daily, zeigt eine Person zehn Minuten lang an einer echten Aufgabe, wie sie AI einsetzt, mit allen Umwegen. Das Thema kommt aus dem Kanal: ein Beispiel, zu dem jemand nachgefragt hat oder das andere nachmachen wollen. Wer zeigt, wechselt und wird freiwillig vereinbart.",
+      "kriterium": "nutzung",
+      "annahme": "Wenn Personen an einer echten Aufgabe sehen, wie andere AI einsetzen, probieren sie die Arbeitsweise öfter selbst aus, und mehr Personen nutzen eigene Skills oder Claude Code.",
+      "einflussbereich": "Das Team gestaltet seine eigenen Termine. Es braucht keine neuen Werkzeuge und keine Freigabe. Der Vorschlag greift den zurückgestellten Vorschlag aus Runde 1 auf, dessen Bedingung, ein laufender Kanal, jetzt erfüllt ist.",
       "entscheidung": "angenommen",
-      "begruendung_team": "Die Entwicklung schreibt sie in der nächsten Woche, höchstens zehn Punkte."
+      "begruendung_team": "Der Kanal liefert jetzt genug Themen, die andere sehen wollen."
     },
     {
       "id": "V2-3",
-      "titel": "Ein festes Format für Beispiele im Kanal",
-      "beschreibung": "Jedes Beispiel nennt: Aufgabe, Ablauf, Zeit vorher und nachher, was schiefging.",
+      "titel": "Auf geteilte Fehlschläge mit dem eigenen Umgang antworten",
+      "beschreibung": "Wenn im Kanal jemand teilt, was nicht geklappt hat, antwortet, wer etwas Ähnliches erlebt hat, mit einem Satz dazu, wie er oder sie damit umgeht, etwa wie man erfundene Funktionen früh bemerkt. Wer nichts Ähnliches erlebt hat, muss nicht antworten.",
       "kriterium": "austausch",
-      "annahme": "Mit einem Format fällt es leichter, ein Beispiel zu teilen und es zu übernehmen.",
-      "einflussbereich": "Der Kanal gehört dem Team.",
-      "entscheidung": "abgelehnt",
-      "begruendung_team": "Der Kanal soll locker bleiben, sonst postet niemand mehr."
+      "annahme": "Wenn auf Fehlschläge Erfahrungen statt nur Dank folgen, wird der Kanal zum Ort, an dem man voneinander lernt, und die Zahl der Antworten pro Person steigt.",
+      "einflussbereich": "Der Kanal gehört dem Team, die Verabredung trifft das Team selbst. Antworten bleiben freiwillig.",
+      "entscheidung": "zurückgestellt",
+      "begruendung_team": "Erst schauen, ob der Kanal so weiterläuft."
     }
   ],
   "zielvorschlag": {
-    "text": "Das Ziel beibehalten und ergänzen: Jede Gruppe hat mindestens einen Ablauf mit AI, der im Alltag funktioniert.",
-    "begruendung": "Der Entwurf der Teamregel klärt viele Datenfragen, drei liegen bei der zuständigen Stelle. Im Kanal sieht man, wer was ausprobiert. Offen ist, dass zwei Drittel der geteilten Beispiele Code betreffen."
+    "text": "Bis die Antwort von außen da ist, arbeiten wir nach einer eigenen vorläufigen Datenabsprache, und wir zeigen uns gegenseitig an echten Aufgaben, wie wir AI nutzen.",
+    "begruendung": "Vorschlag: das aktuelle Ziel ersetzen. Seine Frist Ende November ist vorbei; der Datenteil hängt an einer Antwort, die das Team nicht beeinflussen kann, und lässt sich mit einer vorläufigen Absprache in den eigenen Einflussbereich holen. Der Kanalteil ist weitgehend erreicht, noch nicht von allen, und kann zum gegenseitigen Zeigen weiterwachsen, das in dieser Runde als hilfreich beschrieben wurde."
   },
   "tldr": [
     {
-      "satz": "Der neue Kanal wird genutzt: Austausch ist zum ersten Mal messbar, 3 von 5 Fragen bekamen eine Antwort.",
-      "grundlage": [
-        "V1-1",
-        "austausch",
-        "H2-3"
-      ],
+      "satz": "Der AI-Kanal ist in Gang gekommen: Dort wird geteilt, was klappt und was nicht, und für Fragen gibt es jetzt einen gemeinsamen Ort.",
+      "grundlage": ["F2-2", "V1-2", "austausch"],
       "vermutung": false
     },
     {
-      "satz": "Aus der allgemeinen Unsicherheit über Daten sind drei konkrete Fragen geworden, die bei der zuständigen Stelle liegen.",
-      "grundlage": [
-        "P2-1",
-        "F2-7",
-        "V1-2"
-      ],
+      "satz": "Neu ist ein gemeinsames Arbeiten an einer echten Aufgabe, bei dem eine Person einer anderen ihr Vorgehen mit AI gezeigt hat; es wird als hilfreich beschrieben, und das Nachmachen gelang.",
+      "grundlage": ["F2-3", "F2-1", "H2-2"],
       "vermutung": false
     },
     {
-      "satz": "Neu ist der Zeitaufwand beim Prüfen von erzeugtem Code. Die Sorge, Fehler darin zu übersehen, bestand schon in Runde 1.",
-      "grundlage": [
-        "P2-2",
-        "S2-1",
-        "H2-2"
-      ],
+      "satz": "Die Datenfrage ist weiter offen, weil die vereinbarte Absprache auf eine Antwort von außen wartet.",
+      "grundlage": ["P2-2", "V1-1", "H2-1"],
       "vermutung": false
     },
     {
-      "satz": "Was funktioniert, ist vor allem, Code und Fehlermeldungen erklären zu lassen. Das beschreiben drei Personen.",
-      "grundlage": [
-        "F2-1"
-      ],
+      "satz": "Unzuverlässige Ergebnisse wie erfundene Funktionen bleiben ein Hindernis, während Textentwürfe mit eigenen Beispielen weniger Nacharbeit brauchen.",
+      "grundlage": ["P2-1", "F2-4"],
       "vermutung": false
     },
     {
-      "satz": "Zwei Drittel der geteilten Beispiele betreffen Code. Vermutlich fehlen passende Beispiele für andere Arbeit.",
-      "grundlage": [
-        "H2-1",
-        "P2-5"
-      ],
+      "satz": "Wünsche und Sorgen wurden in dieser Runde keine geäußert; vermutlich liegt das auch daran, dass die Quellen dieser Runde nicht danach fragen.",
+      "grundlage": ["H2-3"],
       "vermutung": true
     }
   ],
   "blick_von_aussen": [
     {
-      "titel": "Offene Datenfragen an einer Stelle sammeln",
-      "was": "Ihr könntet die Erlaubnis-Fragen aus dem Kanal, die noch keine Antwort haben, zu den offenen Fragen auf den Entwurf der Teamregel schreiben, soweit sie dort noch fehlen. Kommt eine Antwort, tragt ihr sie dort ein.",
-      "warum": "Im Kanal blieben zwei Erlaubnis-Fragen offen, und drei Datenfragen liegen noch bei der zuständigen Stelle. Der Entwurf der Teamregel klärt schon viele Datenfragen und kann deshalb der Ort sein, an dem alle sehen, was geklärt ist und was noch offen ist.",
-      "grundlage": [
-        "H2-3",
-        "P2-1",
-        "F2-7"
-      ]
+      "titel": "Bei jedem angenommenen Vorschlag den ersten eigenen Schritt festhalten",
+      "was": "Ihr könntet bei jedem Vorschlag, den ihr annehmt, noch in der Retro einen ersten Schritt mit Datum festhalten, der von niemandem außerhalb des Teams abhängt. In der nächsten Retro schaut ihr zuerst auf diese Schritte.",
+      "warum": "Die Datenabsprache aus V1-1 wurde angenommen, dann aber vertagt, weil sie an eine Antwort von außen gekoppelt war, und so blieb auch der Teil liegen, den das Team selbst festlegen kann (H2-1). Ein verabredeter erster Schritt im eigenen Einflussbereich macht solche Kopplungen vermutlich früher sichtbar.",
+      "grundlage": ["V1-1", "H2-1"]
     },
     {
-      "titel": "Eine Reihenfolge für die Vorschläge festlegen",
-      "was": "Ihr könntet bei der Entscheidung über die Vorschläge dieser Runde festhalten, welcher zuerst drankommt und was ihr dafür in den nächsten zwei Wochen weglasst oder verschiebt. So bleibt sichtbar, warum etwas wartet.",
-      "warum": "In Runde 1 habt ihr die Pairing-Stunde zurückgestellt, weil sie neben den anderen Vorhaben zu viel gewesen wäre. In dieser Runde kommt sie in veränderter Form wieder, zusammen mit zwei weiteren Vorschlägen.",
-      "grundlage": [
-        "V1-3",
-        "V2-1"
-      ]
+      "titel": "Eine Stunde zu zweit an einer echten Aufgabe arbeiten",
+      "was": "Ihr könntet verabreden, dass sich in den nächsten zwei Wochen zwei Personen, die das möchten, eine Stunde lang gemeinsam an eine echte Aufgabe setzen und abwechselnd mit AI arbeiten. Anders als beim Vorführen vor allen kann die zuschauende Person direkt nachfragen und selbst ans Werkzeug.",
+      "warum": "Ein solches gemeinsames Arbeiten wurde in Runde 2 als hilfreich beschrieben (F2-3), und das Nachmachen beim Refactoring gelang (F2-1). H2-2 vermutet, dass Zeigen an einer echten Aufgabe die Schwelle stärker senkt als ein geschriebenes Beispiel, und zu zweit lässt sich das ohne gemeinsamen Termin für alle ausprobieren.",
+      "grundlage": ["F2-3", "F2-1", "H2-2"]
     },
     {
-      "titel": "Gelungene Anfragen als Vorlage nutzen",
-      "was": "Ihr könntet euch eine Stunde lang gemeinsam anschauen, wie Anfragen für Ticketbeschreibungen und Zusammenfassungen aussehen, die gut funktionieren, und daraus eine Vorlage für erzeugte Dokumentation ableiten. Die Vorlage nutzt ihr dann zwei Wochen lang.",
-      "warum": "Generische Ergebnisse mit viel Nacharbeit standen schon in Runde 1 unter den Problemen und kommen in dieser Runde wieder, auch bei erzeugter Dokumentation. Ticketbeschreibungen und Zusammenfassungen stehen dagegen unter „Was funktioniert“, deshalb setzt dieser Vorschlag anders als der Blick auf ein misslungenes Ergebnis aus Runde 1 bei dem an, was schon klappt.",
-      "grundlage": [
-        "P1-3",
-        "P2-3",
-        "P2-4",
-        "F2-2"
-      ]
+      "titel": "Eine Faustregel verabreden, wann ihr ohne AI weitermacht",
+      "was": "Ihr könntet für Aufgaben, bei denen AI noch unzuverlässig ist, eine einfache gemeinsame Faustregel verabreden, etwa: nach zwei misslungenen Anläufen ohne AI weiter. Nach zwei Wochen schaut ihr in der Retro, ob die Regel Zeit spart oder zu früh abbricht.",
+      "warum": "Unzuverlässige Ergebnisse waren in Runde 1 ein Problem (P1-2) und stehen in Runde 2 weiter unter den Problemen (P2-1), während die Nutzung im Alltag deutlich gestiegen ist (nutzung). Mit mehr Nutzung trifft man vermutlich öfter auf solche Aufgaben, und eine gemeinsame Regel nimmt der einzelnen Person die Abwägung ab, wie lange sie es noch versucht; das ist eine Annahme.",
+      "grundlage": ["P1-2", "P2-1", "nutzung"]
     }
   ],
   "blick_aufgegriffen": [
-    "Offene Datenfragen an einer Stelle sammeln"
+    "Bei jedem angenommenen Vorschlag den ersten eigenen Schritt festhalten"
   ],
   "ziel": {
-    "text": "Bis Anfang Oktober weiß jede und jeder im Team, was mit welchen Daten erlaubt ist. Und wir sehen voneinander, wer was ausprobiert. Neu: Jede Gruppe hat mindestens einen Ablauf mit AI, der im Alltag funktioniert.",
-    "entschieden_am": "2026-09-22",
+    "text": "Bis Mitte Dezember arbeiten wir nach einer eigenen vorläufigen Datenabsprache, und zweimal hat jemand an einer echten Aufgabe gezeigt, wie er AI nutzt.",
+    "entschieden_am": "2026-11-30",
     "quelle": "/puls-entscheiden",
     "beleg": "input/runde-02/feedback.md",
-    "aus_zielvorschlag": "übernommen",
-    "vorziel": "ergänzt"
+    "aus_zielvorschlag": "angepasst",
+    "vorziel": "ersetzt"
   }
 }

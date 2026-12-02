@@ -1,177 +1,235 @@
 # Auswertung Runde 1 · Bestandsaufnahme
 
-Zeitraum: 2026-08-24 bis 2026-09-04. Erstellt mit `/puls-runde`, Entscheidungen mit `/puls-entscheiden`. Nur für die Teamleitung: enthält Kürzel und Zitate.
+Zeitraum: 2. bis 13. November 2026. Nur für die Teamleitung: enthält Kürzel und wörtliche Zitate.
 
 ## Zusammenfassung
 
-- Die häufigste Unsicherheit ist, was mit Daten erlaubt ist. Sie kommt von sechs der acht Personen. · Grundlage: P1-1, klarheit
-- Wer AI schon nutzt, nutzt sie vor allem für Tests, Texte und Zusammenfassungen. Eigene Abläufe mit Skills oder Claude Code sind selten. · Grundlage: F1-1, F1-2, F1-3, nutzung
-- Der häufigste Wunsch ist, voneinander zu sehen, was funktioniert. Einen Ort dafür gibt es noch nicht, deshalb ist Austausch nicht messbar. · Grundlage: W1-1, austausch
-- Die größte Sorge ist, dass falsche oder erfundene Inhalte unbemerkt bleiben. Sie kommt von vier Personen. · Grundlage: S1-1
-- Vermutlich wird im Team mehr ausprobiert, als sichtbar ist. (Vermutung) · Grundlage: H1-2
+- Am häufigsten genannt ist die Unsicherheit, welche Daten in AI-Werkzeuge dürfen; in einzelnen Fällen wurde AI deswegen nicht genutzt oder Zusammenhang weggelassen. (Grundlage: P1-1, H1-1)
+- Gut funktioniert AI dort, wo sie bei Fehlersuche und Refactoring zuarbeitet oder einen ersten Entwurf liefert, zugleich brauchen Ergebnisse oft viel Nacharbeit. (Grundlage: F1-1, F1-2, F1-3, P1-2)
+- Viele Wünsche richten sich an das Team selbst: gemeinsame Absprachen, Beispiele von anderen und offen darüber reden, was nicht klappt. (Grundlage: W1-2, W1-3, W1-4)
+- Für Fragen gibt es bisher keinen gemeinsamen Ort; ob ein solcher Ort genutzt würde, ist eine Vermutung, die der Kanal in Runde 2 zeigen kann. (Grundlage: P1-4, H1-3; Vermutung)
 
 ## Blick von außen
 
-Vom Agenten `teamentwickler`, unverändert übernommen.
+Drei Ideen des Agenten `teamentwickler`, unverändert übernommen. Er kannte nur, was die Team-Seite zeigt.
 
-**Gemeinsame Prüfschritte für AI-Ergebnisse festlegen** · Ihr könntet in einem Teammeeting zusammentragen, wie ihr Ergebnisse von AI heute prüft, und euch auf zwei oder drei Schritte einigen, die alle in den nächsten zwei Wochen ausprobieren. Danach schaut ihr gemeinsam, welche Schritte ihr behalten wollt.
-Warum: Die größte Sorge ist, dass falsche oder erfundene Inhalte in AI-Ergebnissen stecken, und unter den Wünschen steht eine gemeinsame Art, AI-Code zu prüfen. Unter „Was funktioniert“ steht bisher keine Vereinbarung dazu. · Grundlage: S1-1, W1-7
-
-**Zwei Alltagsaufgaben für AI auswählen** · Ihr könntet gemeinsam zwei oder drei wiederkehrende Aufgaben aus eurem Alltag auswählen, bei denen jede Person AI in den nächsten zwei Wochen bewusst ausprobiert. Was dabei herauskommt, besprecht ihr im nächsten Retro-Slot.
-Warum: Drei Personen nennen als Problem, dass unklar ist, wofür AI genutzt werden soll. Unter „Was funktioniert“ stehen schon Aufgaben wie Tests und Code verstehen, Texte und erste Entwürfe sowie Zusammenfassungen, an die ihr anknüpfen könnt. · Grundlage: P1-2, F1-1, F1-2, F1-3
-
-**Ein misslungenes Ergebnis gemeinsam anschauen** · Ihr könntet in einem Teammeeting ein AI-Ergebnis ohne Kunden- oder Produktionsdaten anschauen, das viel Nacharbeit gebraucht hat, und gemeinsam überlegen, wie die Anfrage anders hätte lauten können. Wer ein solches Ergebnis mitbringt, entscheidet jede Person selbst.
-Warum: Zwei Personen nennen generische Ergebnisse mit viel Nacharbeit als Problem, und zwei wünschen sich Raum zum Ausprobieren, auch wenn etwas nicht klappt. Ein gemeinsamer Blick auf ein misslungenes Ergebnis greift beides auf. · Grundlage: P1-3, W1-3, S1-3
+1. **Gemeinsam festhalten, wofür ihr AI nehmt und wofür nicht**  
+   Was: Ihr könntet in einem Teammeeting zwei Spalten anlegen: Aufgaben, bei denen ihr AI nutzen wollt, und Aufgaben, die ihr bewusst ohne AI erledigt oder bei denen sie noch nicht reicht. Die Liste bleibt offen und darf sich in jeder Retro ändern.  
+   Warum: In zwei Freitexten ist unklar, wie das Team zur Nutzung von AI steht (P1-3), und für einen Teil der Aufgaben reichen die Ergebnisse noch nicht (P1-2). Eine Liste an konkreten Aufgaben macht die Haltung des Teams vermutlich greifbarer als eine allgemeine Grundsatzfrage.  
+   Grundlage: P1-3, P1-2
+2. **Aufschreiben, wie ihr bei dem vorgeht, was schon klappt**  
+   Was: Ihr könntet für Fehlersuche mit Refactoring und für erste Textentwürfe je eine kurze Notiz anlegen, wie ihr AI dabei Zusammenhang und Auftrag gebt. Diese Notizen könntet ihr eine Woche lang verwenden und danach ergänzen.  
+   Warum: Fehlersuche und Refactoring sowie erste Textentwürfe sind die Aufgaben, bei denen AI laut Runde 1 schon hilft (F1-1, F1-2). Wer dort anknüpft, baut auf vorhandener Erfahrung im Team auf, statt bei den Problemen anzufangen.  
+   Grundlage: F1-1, F1-2
+3. **Zwei, drei Prüfschritte für Code verabreden, an dem AI mitgearbeitet hat**  
+   Was: Ihr könntet für Code, an dem AI mitgearbeitet hat, wenige gemeinsame Prüfschritte vor dem Review verabreden, etwa ob die verwendeten Bausteine im Code wirklich existieren. Nach zwei Wochen schaut ihr, ob die Schritte helfen oder stören.  
+   Warum: Misstrauen gegenüber den Ergebnissen hält in einer Nennung von der Nutzung ab (S1-1), und Ergebnisse brauchen viel Nacharbeit (P1-2), bei der Arbeit am Code etwa wegen erfundener Bausteine (H1-2). Eine gemeinsame Prüfroutine könnte das Vertrauen von der einzelnen Person auf ein verabredetes Vorgehen verlagern; das ist eine Annahme.  
+   Grundlage: S1-1, P1-2, H1-2
 
 ## Quellen
 
-- Startumfrage: 8 von 8 Antworten
+- Startumfrage: 6 von 6 Antworten
 - Interview 1: 1 Gespräch
 - Interview 2: 1 Gespräch
-- Nutzungstabelle: 8 Personen, 10 Arbeitstage
-- Feedback des Teams: Notizen aus der Sprint-Planung
+- Nutzungstabelle: 6 Personen, 10 Arbeitstage
+- Der Unterordner `vorbereitung/` wurde nicht ausgewertet. Kein AI-Kanal, kein Retro-Slot, kein Stimmungs-Check in dieser Runde.
 
 ## Kriterien
 
-| Kriterium | Wert | Veränderung | Belege |
+Werte aus `scripts/zaehlen.py`, unverändert.
+
+| Kriterium | Wert | Rechnung | Belege |
 |---|---|---|---|
-| Zuversicht | 2,6 | — | Frage 1, Mittelwert 2,6 aus 8 Antworten |
-| Klarheit | 2,1 | — | Frage 2, Mittelwert 2,1 aus 8 Antworten |
-| Nutzung im Alltag | 2,3 | — | 3 von 8 an mindestens 5 Tagen aktiv; 2 von 8 nutzen eigene Skills oder Claude Code |
-| Austausch | nicht messbar | — | Kein AI-Kanal in dieser Runde |
+| Nutzung | 2,3 | 1 + 2 × Anteil aktiv + 2 × Anteil Skills oder Claude Code | 2 von 6 an mindestens 5 Tagen aktiv; 2 von 6 nutzen eigene Skills oder Claude Code |
+| Austausch | nicht messbar | Kein AI-Kanal in dieser Runde | – |
+| Zuversicht | 2,8 | Mittelwert Startumfrage F1 | Frage 1, Mittelwert 2,8 aus 6 Antworten |
+| Klarheit | 2,8 | Mittelwert Startumfrage F2 | Frage 2, Mittelwert 2,8 aus 6 Antworten |
 
-Freitexte: 1 positiv, 4 negativ, 3 neutral. Der Mittelwert von 2,6 und die überwiegend kritischen Freitexte zu Frage 1 passen zusammen.
+Erstmals gemessen; Austausch wird ab Runde 2 über den AI-Kanal messbar. Ab Runde 2 kommen Zuversicht und Klarheit aus Stimmungs-Check und Handzeichen (Messwechsel).
 
-## Sorgen
+Nutzung nach Gruppe (aus `zahlen.json`): Entwicklung: 4 Personen, im Mittel 4,5 aktive Tage; Weitere: 2 Personen, im Mittel 3,5 aktive Tage. Ja-Nein-Werte (Skills oder Claude Code) nur für das ganze Team: 2 von 6.
 
-**S1-1 · Falsche oder erfundene Inhalte in AI-Ergebnissen** · 4 Nennungen von 4 Personen (Gruppe nicht ausgewiesen)
-- PM1, startumfrage: „bei Analysen traue ich dem Ergebnis noch nicht“
-- DEV1, startumfrage: „Sorgen macht mir, dass niemand prüft, was die AI an Code erzeugt.“
-- DEV2, startumfrage: „manchmal baut es Dinge, die es nicht gibt“
-- PM2, interview-01: „standen da zwei Themen drin, die es in den Tickets gar nicht gab“
+**Stimmung in den Freitexten:** 1 positiv · 3 negativ · 2 neutral. Gezählt sind die sechs Freitexte zu Frage 1 der Startumfrage; sie fallen eher negativ aus, der Mittelwert knapp unter der Mitte, beides zeigt in dieselbe Richtung.
 
-**S1-2 · Die eigene Arbeit könnte durch AI an Wert verlieren** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
-- DS, startumfrage: „Ich habe Sorge, dass Design-Arbeit dadurch weniger wert wird.“
-- DS, interview-02: „die Erwartung ist, dass Design einfach weniger Zeit braucht“
+Gezählt wurden die Freitexte zu Frage 1 der Startumfrage, je Person ein Text; Texte mit positivem und einschränkendem Teil zählen als neutral:
 
-**S1-3 · Sorge, beim Ausprobieren etwas falsch zu machen** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
-- WS, startumfrage: „Ich will nichts falsch machen.“
+- SM: neutral („Für Protokolle gut, aber ich weiß nicht, wie das Team damit umgeht.“)
+- PO: negativ („Die Texte klingen alle gleich, ich schreibe vieles neu.“)
+- DEV1: positiv („Claude Code spart mir beim Refactoring viel Zeit.“)
+- DEV2: negativ („Manchmal erfindet es Funktionen, die es in unserer Bibliothek nicht gibt.“)
+- DEV3: negativ („Ich nutze es kaum, weil ich dem Ergebnis nicht traue.“)
+- QA: neutral („Für Testfälle hilfreich, für Randfälle noch nicht.“)
 
+## Raster
 
-## Probleme
+### Sorgen
 
-**P1-1 · Unklar, was mit Kunden-, Nutzer- und Produktionsdaten erlaubt ist** · 6 Nennungen von 6 Personen (Gruppe nicht ausgewiesen)
-- TL, startumfrage: „Bei Kundendaten bin ich mir nicht sicher, was die Firmenvorgabe genau meint.“
-- PM1, startumfrage: „Ich weiß nicht, ob ich Interviewtranskripte hochladen darf.“
-- DS, startumfrage: „Ich habe keine Ahnung, was für Design erlaubt ist, etwa bei Nutzerfotos.“
-- DEV1, startumfrage: „Für Code klar, für Logs mit Kundendaten nicht.“
-- DEV2, startumfrage: „Ich weiß nicht, ob ich Produktionsdaten zum Debuggen nutzen darf.“
-- PM2, interview-01: „Ich weiß nicht, ob ich die Transkripte hochladen darf.“
-- DS, interview-02: „Bei allem mit Nutzerfotos aus der Forschung.“
+**S1-1 · Misstrauen gegenüber den Ergebnissen hält von der Nutzung ab**  
+1 Nennungen, 1 Personen · Gruppen: nicht ausgewiesen
 
-**P1-2 · Unklar, wofür und mit welchen Werkzeugen AI genutzt werden soll** · 3 Nennungen von 3 Personen (Entwicklung 1, Produkt 1, Weitere 1)
-- PM2, startumfrage: „Unklar, wofür ich es überhaupt nutzen soll, außer für Texte.“
-- DEV3, startumfrage: „Nicht klar, ob das Team will, dass wir es nutzen.“
-- WS, startumfrage: „Ich weiß nicht, ob ich als Werkstudent die gleichen Werkzeuge nutzen darf.“
+- DEV3, startumfrage: „Ich nutze es kaum, weil ich dem Ergebnis nicht traue.“
 
-**P1-3 · Ergebnisse sind generisch und brauchen viel Nacharbeit** · 2 Nennungen von 2 Personen (Gruppe nicht ausgewiesen)
-- PM2, startumfrage: „Die Ergebnisse sind oft generisch. Ich verliere Zeit beim Nacharbeiten.“
-- PM2, interview-01: „Das hat länger gedauert, als wenn ich gleich selbst angefangen hätte.“
-- DS, interview-02: „Das sah alles gleich aus und hatte mit unserem Design-System nichts zu tun.“
+**S1-2 · Eine bestimmte Entscheidung soll bewusst nicht an AI gehen (betrifft eine Person, deshalb nicht genauer beschrieben)**  
+1 Nennungen, 1 Personen · Gruppen: nicht ausgewiesen
 
-**P1-4 · Es gibt keine feste Stelle, an der man Fragen stellen kann** · 2 Nennungen von 2 Personen (Gruppe nicht ausgewiesen)
-- PM2, interview-01: „Aber ich will ihm nicht ständig die Zeit stehlen.“
-- DS, interview-02: „Niemanden eigentlich. Ich suche im Internet.“
+- PO, interview-02: „Das ist meine Entscheidung, das soll keine Maschine machen.“
 
+### Probleme
 
-## Was funktioniert
+**P1-1 · Unklar, welche Daten in AI-Werkzeuge eingegeben werden dürfen**  
+4 Nennungen, 4 Personen · Gruppen: nicht ausgewiesen
 
-**F1-1 · Tests schreiben und Code verstehen** · 3 Nennungen von 3 Personen (Entwicklung 2, Weitere 1)
-- DEV1, startumfrage: „Tests schreiben, Refactoring, Code verstehen.“
-- DEV2, startumfrage: „Tests und Doku.“
-- WS, startumfrage: „Für Recherche und um Code zu verstehen.“
+- SM, startumfrage: „Ob ich Retro-Notizen mit Namen hochladen darf.“
+- PO, startumfrage: „Ich weiß nicht, welche Kundendaten in den Chat dürfen.“ · Ereignis `daten-chat`
+- PO, interview-02: „Und ich weiß nicht, ob ich Kundennamen aus den Tickets reinkopieren darf, deshalb lasse ich sie raus, und dann fehlt der Zusammenhang.“ · Ereignis `daten-chat`
+- DEV2, interview-01: „Da hängen echte Kundendaten dran, und ich wusste nicht, ob ich die Struktur überhaupt zeigen darf.“
+- QA, startumfrage: „Darf ich echte Bestelldaten für Testfälle nehmen?“
 
-**F1-2 · Texte und erste Entwürfe** · 2 Nennungen von 2 Personen (Gruppe nicht ausgewiesen)
-- DS, interview-02: „Das ging gut.“
-- PM1, startumfrage: „Für Texte klappt es gut“
+**P1-2 · Ergebnisse brauchen viel Nacharbeit oder reichen für einen Teil der Aufgaben noch nicht**  
+3 Nennungen, 3 Personen · Gruppen: Entwicklung 2, Weitere 1
 
-**F1-3 · Zusammenfassungen von Gesprächen und Threads** · 2 Nennungen von 2 Personen (Gruppe nicht ausgewiesen)
-- TL, startumfrage: „Zusammenfassungen von langen Threads und Vorbereitung für Termine.“
-- PM1, startumfrage: „Interviews zusammenfassen, erste Entwürfe für Tickets.“
+- DEV2, startumfrage: „Manchmal erfindet es Funktionen, die es in unserer Bibliothek nicht gibt.“ · Ereignis `erfundene-methoden`
+- DEV2, interview-01: „Schlecht ist, wenn es Methoden aus unserer Lagerbibliothek erfindet, die es gar nicht gibt. Das merke ich erst beim Kompilieren, und dann bin ich genervt.“ · Ereignis `erfundene-methoden`
+- PO, startumfrage: „Die Texte klingen alle gleich, ich schreibe vieles neu.“ · Ereignis `nacharbeit-texte`
+- PO, interview-02: „Aber der Ton passte nicht zu uns, ich habe fast alles umgeschrieben.“ · Ereignis `nacharbeit-texte`
+- PO, interview-02: „Nicht gut ist, dass die Texte alle gleich klingen.“ · Ereignis `nacharbeit-texte`
+- QA, startumfrage: „für Randfälle noch nicht“
 
+**P1-3 · Unklar, wie das Team zur Nutzung von AI steht**  
+2 Nennungen, 2 Personen · Gruppen: nicht ausgewiesen
 
-## Wünsche
+- SM, startumfrage: „aber ich weiß nicht, wie das Team damit umgeht.“
+- DEV3, startumfrage: „Eigentlich klar, aber ich weiß nicht, ob das Team es will.“
 
-**W1-1 · Sehen, was andere im Team ausprobieren, mit Beispielen aus dem Alltag** · 3 Nennungen von 3 Personen (Entwicklung 1, Produkt 1, Weitere 1)
-- TL, startumfrage: „Dass wir voneinander sehen, wer was ausprobiert.“
-- PM2, startumfrage: „Beispiele von Kolleginnen und Kollegen, die wirklich im Alltag funktionieren.“
-- DEV2, startumfrage: „Dass wir mehr darüber reden, was funktioniert und was nicht.“
-- PM2, interview-01: „Ich bräuchte Beispiele, die wirklich in unserem Alltag funktionieren.“
+**P1-4 · Für Fragen zur AI gibt es keinen gemeinsamen Ort**  
+2 Nennungen, 2 Personen · Gruppen: nicht ausgewiesen
 
-**W1-2 · Eine klare Regel, welche Daten in welches Werkzeug dürfen** · 2 Nennungen von 2 Personen (Gruppe nicht ausgewiesen)
-- PM1, startumfrage: „Eine klare Regel, welche Daten in welches Werkzeug dürfen.“
-- PM2, interview-01: „eine klare Aussage, was mit Kundendaten geht“
+- DEV2, interview-01: „Meistens niemanden. Ich probiere so lange, bis es geht. Es gibt ja noch keinen Ort, wo man so etwas fragt.“
+- PO, interview-02: „Aber ich will ihn nicht ständig stören.“
 
-**W1-3 · Zeit und Raum zum Ausprobieren, auch wenn etwas nicht klappt** · 2 Nennungen von 2 Personen (Gruppe nicht ausgewiesen)
-- DS, startumfrage: „Zeit, um in Ruhe auszuprobieren, ohne dass es gleich ein Ergebnis braucht.“
-- DS, interview-02: „Ich bräuchte Zeit, um es auszuprobieren“
-- PM2, interview-01: „Dass es okay sein sollte, wenn etwas nicht klappt.“
+**P1-5 · Unklar, ob das Team eigene Skills bauen darf**  
+1 Nennungen, 1 Personen · Gruppen: nicht ausgewiesen
 
-**W1-4 · Beispiele von Menschen mit ähnlicher Arbeit** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
-- DS, interview-02: „es wäre gut zu sehen, wie andere Designer das machen“
+- DEV2, startumfrage: „Unklar, ob wir eigene Skills bauen dürfen.“
 
-**W1-5 · Jemand zeigt einen Ablauf, der für die eigene Arbeit funktioniert** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
-- DEV3, startumfrage: „Jemand zeigt mir einen Ablauf, der für unsere Codebasis funktioniert.“
+### Was funktioniert
 
-**W1-6 · Wissen, wen man fragen kann** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
-- WS, startumfrage: „Wissen, wen ich fragen kann.“
+**F1-1 · Fehler eingrenzen und Refactoring im Code**  
+2 Nennungen, 2 Personen · Gruppen: nicht ausgewiesen
 
-**W1-7 · Eine gemeinsame Art, AI-Code zu prüfen** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
-- DEV1, startumfrage: „Eine gemeinsame Art, AI-Code zu reviewen.“
+- DEV1, startumfrage: „Claude Code spart mir beim Refactoring viel Zeit.“ · Ereignis `code`
+- DEV1, startumfrage: „Refactoring, Tests, Code lesen.“ · Ereignis `code`
+- DEV2, startumfrage: „Fehler suchen und Tests.“ · Ereignis `code`
+- DEV2, interview-01: „Es hat die Stelle in zehn Minuten eingegrenzt. Allein hätte ich eher einen halben Tag gebraucht.“ · Ereignis `code`
+- DEV2, interview-01: „Fehler eingrenzen und Tests schreiben klappt gut.“ · Ereignis `code`
+
+**F1-2 · Erste Entwürfe für Texte als Ausgangspunkt**  
+2 Nennungen, 2 Personen · Gruppen: nicht ausgewiesen
+
+- PO, startumfrage: „Erste Entwürfe für User Stories.“ · Ereignis `entwuerfe`
+- PO, interview-02: „Die Struktur war gut, Akzeptanzkriterien auch.“ · Ereignis `entwuerfe`
+- PO, interview-02: „Gut ist, dass ich nicht vor einem leeren Blatt sitze.“ · Ereignis `entwuerfe`
+- SM, startumfrage: „Für Protokolle gut“ · Ereignis `protokolle`
+- SM, startumfrage: „Protokolle und Agenden.“ · Ereignis `protokolle`
+
+**F1-3 · Eine weitere Aufgabe, bei der AI hilft (betrifft eine Person, deshalb nicht genauer beschrieben)**  
+1 Nennungen, 1 Personen · Gruppen: nicht ausgewiesen
+
+- QA, startumfrage: „Für Testfälle hilfreich“ · Ereignis `testfaelle`
+- QA, startumfrage: „Testfälle aus Akzeptanzkriterien ableiten.“ · Ereignis `testfaelle`
+
+### Wünsche
+
+**W1-1 · Eine verbindliche Regel zum Umgang mit Daten in AI-Werkzeugen**  
+2 Nennungen, 2 Personen · Gruppen: nicht ausgewiesen
+
+- PO, interview-02: „Eine klare Regel, welche Daten in den Chat dürfen.“
+- QA, startumfrage: „Eine klare Regel zu Testdaten.“
+
+**W1-2 · Sehen, wie andere AI im Arbeitsalltag nutzen**  
+2 Nennungen, 2 Personen · Gruppen: nicht ausgewiesen
+
+- PO, startumfrage: „Beispiele, wie andere POs das machen.“ · Ereignis `beispiele`
+- PO, interview-02: „Und Beispiele, wie andere das machen, gerne auch aus anderen Teams.“ · Ereignis `beispiele`
+- DEV3, startumfrage: „Jemand zeigt mir, wie er es im Alltag nutzt.“
+
+**W1-3 · Offen teilen, was mit AI klappt und was nicht**  
+2 Nennungen, 2 Personen · Gruppen: nicht ausgewiesen
+
+- SM, startumfrage: „Dass wir offen darüber reden, was klappt.“
+- DEV2, interview-01: „Dass wir ruhig zeigen dürfen, was nicht geklappt hat. Das hilft mehr als die Erfolgsgeschichten.“
+
+**W1-4 · Wenige gemeinsame Absprachen zum Umgang mit AI**  
+2 Nennungen, 2 Personen · Gruppen: nicht ausgewiesen
+
+- PO, interview-02: „Ich fände gut, wenn wir uns auf zwei, drei Dinge einigen, statt dass jeder für sich herumprobiert.“
+- DEV1, startumfrage: „Eine gemeinsame Regel, wie wir AI-Code reviewen.“
+
+**W1-5 · Zeit und eine klare Ansage, um eigene Skills auszuprobieren**  
+2 Nennungen, 1 Personen · Gruppen: nicht ausgewiesen
+
+- DEV2, startumfrage: „Zeit, um Skills auszuprobieren.“ · Ereignis `zeit-skills`
+- DEV2, interview-01: „Ich hätte gern einen Nachmittag pro Sprint, um Skills auszuprobieren.“ · Ereignis `zeit-skills`
+- DEV2, interview-01: „Und eine Ansage, ob wir eigene Skills für unsere Bibliothek bauen dürfen.“ · Ereignis `ansage-skills`
+
+Hinweis zu P1-4: Im Interview mit dem Product Owner wird ein weiteres Kürzel als Ansprechperson genannt. Der Beleg zitiert nur den Teil ohne dieses Kürzel, weil die Aussage eine dritte Person betrifft, die sie nicht selbst gemacht hat.
+
+Nicht zugeordnet: „Bei Produktionsdaten bin ich vorsichtig.“ (DEV1, Startumfrage F2) – der Wortlaut trägt weder eine Sorge noch eine Unklarheit eindeutig. „Fast gar nicht.“ (DEV3, F3) – Angabe zur Nutzung, keine Aussage für ein Raster.
 
 ## Gelöst
 
-Keine gelösten Themen in dieser Runde.
+Keine Einträge (erste Runde).
 
 ## Hypothesen
 
-**H1-1** · Beobachtung: Die Sorge, dass falsche Inhalte unbemerkt bleiben, kommt auch von denen, die AI an vielen Tagen nutzen (Startumfrage, Frage 1 und 3).
-Hypothese: Wer AI viel nutzt, sieht die Qualitätsrisiken am deutlichsten, weil es noch keine gemeinsame Art gibt, Ergebnisse zu prüfen.
-Prüfung: Im ersten Retro-Slot fragen, wie Ergebnisse von AI heute geprüft werden.
+**H1-1**  
+Beobachtung: Das meistgenannte Problem ist die Unsicherheit, welche Daten in AI-Werkzeuge dürfen (P1-1, vier Personen); zwei Personen wünschen sich dazu eine klare Regel (W1-1). Klarheit liegt bei 2,8. In zwei Belegen wurde AI deswegen bei einer Aufgabe nicht genutzt oder Zusammenhang weggelassen.  
+Hypothese: Die Unsicherheit über erlaubte Daten bremst die Nutzung bei Aufgaben, in denen echte Daten vorkommen, und drückt die Klarheit.  
+Prüfung: Das Team hält in einer kurzen Absprache fest, was nach heutigem Stand geht und welche Fragen offen sind (V1-1). In Runde 2 zeigen Handzeichen und Kanal, ob die Klarheit steigt und ob weniger Erlaubnis-Fragen zu Daten kommen.
 
-**H1-2** · Beobachtung: Drei Personen wünschen sich, voneinander zu sehen, was funktioniert. Austausch ist in dieser Runde nicht messbar, weil es keinen AI-Kanal gibt.
-Hypothese: Im Team wird schon mehr ausprobiert, als sichtbar ist.
-Prüfung: Einen AI-Kanal eröffnen und in Runde 2 zählen, wie viele Beispiele geteilt werden. Im Retro-Slot zusätzlich fragen, was ausprobiert, aber nicht geteilt wurde.
+**H1-2**  
+Beobachtung: In der Nutzungstabelle ist für niemanden im Team die Nutzung eigener Skills eingetragen. Ob das Team eigene Skills bauen darf, ist unklar (P1-5), Zeit zum Ausprobieren wird gewünscht (W1-5). Zugleich erfindet AI bei der Arbeit am Code Bausteine, die es nicht gibt (P1-2).  
+Hypothese: Eigene Skills werden nicht genutzt, weil weder geklärt ist, ob sie erlaubt sind, noch Zeit dafür eingeplant ist; ein Skill mit Wissen über den eigenen Code könnte erfundene Bausteine seltener machen.  
+Prüfung: Im Team klären, ob es für einen Skill im eigenen Repo eine Freigabe braucht. Wenn nicht, einen kleinen Skill ausprobieren und in der Retro berichten, ob weniger erfundene Bausteine auftreten.
 
-**H1-3** · Beobachtung: Unter dem, was funktioniert, ist Code das größte Thema. Mehrere Personen wünschen sich Beispiele für die eigene Arbeit.
-Hypothese: Die bekannten Beispiele passen kaum zur Arbeit außerhalb der Entwicklung.
-Prüfung: Im Retro-Slot fragen, ob unter den geteilten Beispielen eines für die eigene Arbeit passt.
+**H1-3**  
+Beobachtung: Für Fragen gibt es keinen gemeinsamen Ort (P1-4). Drei Wunsch-Themen zielen auf Austausch im Team: Beispiele sehen, offen über Fehlschläge reden, gemeinsame Absprachen (W1-2, W1-3, W1-4). Austausch ist in dieser Runde nicht messbar, weil es noch keinen Kanal gibt.  
+Hypothese: Fragen zur AI werden derzeit allein gelöst oder nicht gestellt; ein gemeinsamer Ort würde genutzt, wenn dort auch Fehlschläge Platz haben.  
+Prüfung: Mit dem Kanal ab Runde 2 zählen, wie viele Fragen, Antworten und Beispiele kommen und ob darunter auch Beispiele sind, die nicht geklappt haben.
 
-## Rückblick auf die Vorschläge der Vorrunde
+**H1-4**  
+Beobachtung: In zwei Freitexten zu Zuversicht und Klarheit geht es nicht darum, was erlaubt ist, sondern darum, wie das Team zur Nutzung von AI steht (P1-3).  
+Hypothese: Ein Teil der niedrigen Klarheit betrifft nicht Regeln, sondern die offene Frage, ob das Team die Nutzung von AI überhaupt will.  
+Prüfung: Im Retro-Slot kurz ansprechen, ob das Team die Nutzung von AI im Sprint will und wofür, und danach die Handzeichen zur Klarheit ansehen.
 
-Erste Runde, kein Rückblick.
+## Rückblick
+
+Entfällt in Runde 1, es gibt keine Vorschläge einer Vorrunde.
 
 ## Vorschläge
 
-**V1-1 · Einen offenen AI-Kanal eröffnen** · Kriterium: Austausch
-Ein Kanal nur für AI im Team. Beispiele, Fragen, auch was nicht geklappt hat. Kein Zwang zu posten.
-Annahme: Wenn Beispiele sichtbar sind, gibt es einen Ort für Fragen, und Austausch wird überhaupt erst messbar. Einflussbereich: Einen Kanal kann jede Person im Team anlegen.
-Entscheidung des Teams: angenommen. Alle dafür, kein Zwang zu posten.
+**V1-1 · Eine Teamabsprache zu Daten in AI-Werkzeugen festhalten** (Kriterium: klarheit)  
+In der nächsten Retro 15 Minuten: Das Team schreibt auf, welche Daten es nach heutigem Stand nicht in AI-Werkzeuge gibt, womit es stattdessen arbeitet (etwa ausgedachte oder unkenntlich gemachte Beispieldaten) und welche Fragen offen sind. Die Absprache liegt an einem Ort, den alle finden.  
+Annahme: Wenn das Team eine gemeinsame, schriftliche Antwort auf die häufigste Unsicherheit hat, wissen mehr Personen, was sie dürfen, und die Klarheit steigt.  
+Einflussbereich: Das Team legt nur fest, wie es selbst mit Daten umgeht, und bleibt dabei innerhalb dessen, was ohnehin gilt. Offene Fragen sammelt es nur; ihre Klärung ist nicht Teil des Vorschlags.  
+Entscheidung: offen, setzt `/puls-entscheiden`.
 
-**V1-2 · Eine Teamregel zu Daten auf einer Seite** · Kriterium: Klarheit
-Zwei Personen übersetzen die bestehende Firmenvorgabe in eine Seite für das Team: welche Daten in welches Werkzeug dürfen. Was die Vorgabe offenlässt, sammeln sie als Fragen an die zuständige Stelle.
-Annahme: Die Unsicherheit über Daten ist das häufigste Problem. Eine Seite beantwortet den größten Teil davon. Einflussbereich: Das Team ändert die Vorgabe nicht, es übersetzt sie für sich. Offene Fragen gehen an die zuständige Stelle.
-Entscheidung des Teams: angenommen. Zwei Personen schreiben bis zur nächsten Retro einen Entwurf, offene Fragen werden gesammelt.
+**V1-2 · Den AI-Kanal mit einem Beispiel pro Person starten, auch mit Fehlschlägen** (Kriterium: austausch)  
+Mit dem Start des AI-Kanals verabredet das Team, dass in den ersten zwei Wochen jede Person, die mag, ein Beispiel teilt: was sie mit AI versucht hat, was geklappt hat und was nicht. Fragen gehören ausdrücklich dazu.  
+Annahme: Wenn ausdrücklich auch Fehlschläge und Fragen willkommen sind, teilen mehr Personen Beispiele und antworten einander, und der Austausch steigt.  
+Einflussbereich: Der Kanal gehört dem Team, die Verabredung trifft das Team selbst. Teilnahme bleibt freiwillig.  
+Entscheidung: offen, setzt `/puls-entscheiden`.
 
-**V1-3 · Eine Pairing-Stunde pro Woche** · Kriterium: Nutzung im Alltag
-Wer AI schon im Alltag nutzt, zeigt einer anderen Person eine Stunde lang den eigenen Ablauf.
-Annahme: Wer einen funktionierenden Ablauf gesehen hat, nutzt AI an mehr Tagen. Einflussbereich: Das Team verteilt seine Zeit selbst.
-Entscheidung des Teams: zurückgestellt. Gute Idee, aber zu viel auf einmal.
+**V1-3 · Zehn Minuten Vorführen einer echten Aufgabe mit AI** (Kriterium: nutzung)  
+Einmal im Sprint, etwa im Anschluss an ein Daily, zeigt eine Person zehn Minuten lang an einer echten Aufgabe aus dem Sprint, wie sie AI dabei einsetzt, mit allen Umwegen. Wer zeigt, wechselt und wird freiwillig vereinbart.  
+Annahme: Wenn Personen sehen, wie andere AI an konkreten Aufgaben einsetzen, probieren sie es öfter selbst, und mehr Personen kommen auf mindestens fünf aktive Tage.  
+Einflussbereich: Das Team gestaltet seine eigenen Termine. Es braucht keine neuen Werkzeuge und keine Freigabe.  
+Entscheidung: offen, setzt `/puls-entscheiden`.
 
-## Ziel
+## Zielvorschlag
 
-Zielvorschlag des Systems: In vier Wochen weiß jede Person, was sie mit AI darf, und hat ein eigenes Beispiel geteilt. (Unklarheit über Daten ist das häufigste Problem, der Wunsch nach sichtbaren Beispielen der häufigste Wunsch.)
+„Wir wissen, was wir mit AI dürfen, und teilen offen, was klappt und was nicht.“
 
-**Ziel des Teams** (entschieden am 2026-09-07, angepasst, Vorziel: erstes Ziel):
+Begründung: Die Unsicherheit über erlaubte Daten ist das meistgenannte Problem, die Klarheit liegt unter der Mitte. Viele Wünsche zielen auf Austausch im Team, und ab Runde 2 lässt sich der Austausch über den Kanal messen.
 
-> Bis Anfang Oktober weiß jede und jeder im Team, was mit welchen Daten erlaubt ist. Und wir sehen voneinander, wer was ausprobiert.
+Das Ziel setzt das Team, festgehalten über `/puls-entscheiden 01`.

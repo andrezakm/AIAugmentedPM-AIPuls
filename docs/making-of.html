@@ -1,3 +1,8 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AI-Puls Making-of</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Space+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
@@ -79,12 +84,14 @@
   }
 </style>
 
+</head>
+<body>
 <div class="wrap">
   <header>
     <div class="eyebrow">Kohorte 04 · Abschluss-Workshop · Making-of</div>
     <h1>Wie der <span>AI-Puls</span> entsteht</h1>
     <p class="lede">Im Abschluss-Workshop am 18. November hat die Gruppe ein Werkzeug beschrieben, das Runde für Runde zeigt, wo das eigene Team mit AI steht, ein Ziel festhält und Anpassungen vorschlägt. Hier ist Schritt für Schritt festgehalten, wie Markus und Claude daraus ein System bauen. Die Seite wächst mit dem Bau.</p>
-    <div class="status"><span>Stand: <b>2. Dezember 2026</b></span><span>Schritt <b>6 von 7</b> in Arbeit</span><span>Repo: Kohorte4-Solution</span></div>
+    <div class="status"><span>Stand: <b>2. Dezember 2026</b></span><span>Schritt <b>7 von 8</b> in Arbeit</span><span>Repo: AIAugmentedPM-AIPuls</span></div>
   </header>
 
   <div class="loop" aria-label="Der Loop, den das System umsetzt">
@@ -169,7 +176,7 @@
       </div>
     </li>
 
-    <li class="step now">
+    <li class="step done">
       <div class="rail"><div class="no">6</div><div class="date">ab 2.12.2026</div></div>
       <div class="body">
         <div class="kind">Prüfen · Markus und Claude</div>
@@ -220,8 +227,25 @@
       </div>
     </li>
 
+    <li class="step now">
+      <div class="rail"><div class="no">7</div><div class="date">2.12.2026</div></div>
+      <div class="body">
+        <div class="kind">Vereinfachen · Markus und Claude</div>
+        <h2>Eine Nebensache, kein Ganztagsjob</h2>
+        <p>Nach den Prüfläufen stimmte fast alles, aber niemand hätte das System nebenbei benutzt. Markus' Bild dagegen: Eine Person im Team sammelt nebenbei Daten und nimmt sich alle ein, zwei oder vier Wochen eine Viertelstunde für eine Mini-Retro über Hürden bei der AI-Nutzung. Das System hatte Zwischenstopps, eine Pflichtentscheidung zu jedem Vorschlag, ein eigenes Zielverfahren, und es hielt an, wenn eine Datei fehlte.</p>
+        <div class="why"><span class="lbl">Entscheidung</span>Die Kernfunktionen bleiben, Darstellung und Bedienung werden einfach. Was fehlt, fehlt: Ohne Daten heißt ein Wert „nicht gemessen“, ohne Entscheidung gibt es eben keine. Das System hält nur noch an, wenn der Datenschutz verletzt wäre. „Das System soll helfen, nicht im Weg stehen.“</div>
+        <div class="why"><span class="lbl">Warum ein Artefakt</span>Report und Teamseite sind Claude-Artefakte, keine eigene Anwendung. Das ist der einfachste Weg, das System zu zeigen: kein Server, keine Anmeldung, kein Deployment. Ein Knopf im Report schickt eine Nachricht an die Claude-Sitzung daneben, und die wertet aus. Ist das System irgendwann gut und stabil, kann man es immer noch aufwendiger bauen, als eigene Anwendung.</div>
+        <div class="why"><span class="lbl">Ein falsches „geht nicht“</span>Claude hatte behauptet, ein Artefakt könne Claude nicht anstoßen, höchstens über Umwege wie einen Dienst, der ständig nachfragt. Markus widersprach: Er nutzt längst Artefakte, die Skills aufrufen. Ein kleiner Durchstich mit einem Testknopf hat es in wenigen Minuten belegt. Die Lehre: Eine Behauptung über das eigene Werkzeug erst ausprobieren, bevor man darum herum plant.</div>
+        <p style="margin-top:14px"><b>Wirrungen in der Oberfläche.</b> Der erste Umbau machte aus der Seite der Teamleitung ein Cockpit mit Rundenwahl und Schrittanzeige. Es zeigte trotz Auswahl immer alle Wochen, und eine doppelt vergebene CSS-Klasse blies den aktiven Schritt auf ein Vielfaches auf. Claudes nächster Vorschlag, nur noch eine Seite für alle zu bauen, ging am Problem vorbei: Die Komplexität lag in Inhalt und Bedienung, nicht in der Zahl der Seiten. Gelöst hat es Markus' Idee, die Aspekte auf Tabs zu verteilen. Beide Seiten haben jetzt dieselben fünf Tabs, die der Teamleitung zusätzlich Belege und drei Knöpfe.</p>
+        <ul class="facts"><li><b>5</b> Tabs</li><li><b>3</b> Knöpfe: Auswerten, Festhalten, Fragen</li><li>etwa <b>5</b> Minuten je Runde</li><li>Skript <b>19 von 19</b> grün</li></ul>
+        <p><b>Probe mit Runde 4.</b> Eine Runde über Weihnachten: Die Retro fiel aus, der Kanal kam ohne Einordnung, es gab nur acht Stimmungsantworten. Das System lief ohne Rückfrage durch und nannte am Ende seine Annahmen. Das Vorhaben des Teams wurde wörtlich übernommen, eine Frage der Teamleitung mit Grundlagen beantwortet. Dabei fiel auf: Ein nicht gemessener Wert sah im Report aus wie ein Anstieg. Das steht jetzt als Hinweis im Fragenprotokoll.</p>
+        <div class="why"><span class="lbl">Lehre</span>Jede Sicherung war einzeln begründet. Zusammen haben sie das System für den gedachten Gebrauch unbrauchbar gemacht. Was ein Skript prüfen kann, prüft es weiter, aber im Hintergrund. Die Person, die das System bedient, sieht nur die Auswertung und drei Knöpfe.</div>
+        <div class="files">docs/vereinfachung.md · scripts/seiten_einfach.py · .claude/skills/puls-einrichten · Anleitung für die Teamleitung</div>
+      </div>
+    </li>
+
     <li class="step">
-      <div class="rail"><div class="no">7</div><div class="date">offen</div></div>
+      <div class="rail"><div class="no">8</div><div class="date">offen</div></div>
       <div class="body">
         <div class="kind">Rückblick</div>
         <h2>Warum die Struktur Sinn ergibt</h2>
@@ -281,3 +305,5 @@
 
   <footer>überproduct academy · AI-Augmented Product Management · Kohorte 04</footer>
 </div>
+</body>
+</html>

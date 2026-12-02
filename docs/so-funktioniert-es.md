@@ -1,6 +1,8 @@
 # So funktioniert der AI-Puls
 
-Diese Seite erklärt, was in einer Runde passiert, wer was tut und warum es so gebaut ist. Wie es entstanden ist, steht im [Making-of](making-of.html). Die Bedienung Schritt für Schritt steht in der [Anleitung für die Teamleitung](anleitung-teamleitung.md).
+> Stand vor der Vereinfachung, mit dem ersten Beispielteam aus acht Personen. Den heutigen Ablauf beschreiben das README und [anleitung-teamleitung.md](anleitung-teamleitung.md).
+
+Diese Seite erklärt, was in einer Runde passiert, wer was tut und warum es so gebaut ist. Wie es entstanden ist, steht im [Making-of](making-of.html). Die Bedienung steht in der [README](../README.md).
 
 ## Die Idee in drei Sätzen
 

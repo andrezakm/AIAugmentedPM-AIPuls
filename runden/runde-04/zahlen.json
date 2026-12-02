@@ -1,0 +1,104 @@
+{
+  "runde": 4,
+  "team_groesse": 6,
+  "gruppen": {
+    "Entwicklung": 4,
+    "Weitere": 2
+  },
+  "quellen": [
+    {
+      "id": "stimmung",
+      "name": "Stimmungs-Check",
+      "umfang": "8 Antworten"
+    },
+    {
+      "id": "nutzung",
+      "name": "Nutzungstabelle",
+      "umfang": "6 Personen, 10 Arbeitstage"
+    },
+    {
+      "id": "kanal",
+      "name": "AI-Kanal",
+      "umfang": "9 Beiträge"
+    }
+  ],
+  "kriterien": {
+    "zuversicht": {
+      "wert": 3.6,
+      "messbar": true,
+      "rechnung": "Mittelwert Stimmungs-Check",
+      "belege": [
+        {
+          "quelle": "stimmung",
+          "text": "Mittelwert 3,6 aus 8 Antworten",
+          "runde": 4
+        }
+      ]
+    },
+    "klarheit": {
+      "wert": null,
+      "messbar": false,
+      "grund": "Weder Retro-Slot noch Startumfrage in dieser Runde",
+      "belege": []
+    },
+    "nutzung": {
+      "wert": 4.0,
+      "messbar": true,
+      "rechnung": "1 + 2 × Anteil aktiv + 2 × Anteil Skills oder Claude Code",
+      "belege": [
+        {
+          "quelle": "nutzung",
+          "text": "5 von 6 an mindestens 5 Tagen aktiv",
+          "runde": 4
+        },
+        {
+          "quelle": "nutzung",
+          "text": "4 von 6 nutzen eigene Skills oder Claude Code",
+          "runde": 4
+        }
+      ]
+    },
+    "austausch": {
+      "wert": 3.0,
+      "messbar": true,
+      "rechnung": "Stufe nach Beispielen und Antworten pro Person",
+      "belege": [
+        {
+          "quelle": "kanal",
+          "text": "3 Beispiele und 4 Antworten, 1,2 pro Person",
+          "runde": 4
+        }
+      ]
+    }
+  },
+  "ruecklauf": {
+    "antworten": 8,
+    "moeglich": 60,
+    "anteil": 0.13,
+    "mit_text": 6
+  },
+  "nutzung_nach_gruppe": {
+    "Entwicklung": {
+      "personen": 4,
+      "aktive_tage_mittel": 6.5,
+      "skills_oder_claude_code": 4
+    },
+    "Weitere": {
+      "personen": 2,
+      "aktive_tage_mittel": 4.5,
+      "skills_oder_claude_code": 0
+    }
+  },
+  "kanal": {
+    "beitraege": 9,
+    "beispiel": 3,
+    "antwort": 4,
+    "frage": 1,
+    "frage-erlaubnis": 1,
+    "sonstiges": 0,
+    "beispiele_nach_gruppe": {
+      "Entwicklung": 3,
+      "Weitere": 0
+    }
+  }
+}

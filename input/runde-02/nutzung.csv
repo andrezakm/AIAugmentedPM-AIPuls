@@ -1,9 +1,7 @@
 kuerzel,aktive_tage,chat,skills,claude_code
-TL,5,1,0,0
-PM1,7,1,1,0
-PM2,4,1,0,0
-DS,2,1,0,0
+SM,5,1,0,0
+PO,5,1,0,0
 DEV1,9,1,0,1
-DEV2,7,1,0,1
-DEV3,4,1,0,0
-WS,4,1,0,0
+DEV2,7,1,1,1
+DEV3,4,1,0,1
+QA,5,1,0,0

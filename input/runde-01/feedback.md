@@ -1,30 +1,30 @@
-# Feedback des Teams zu Runde 1
+# Feedback des Teams zu Runde 01
 
-Datum: 2026-09-07 · Sprint-Planung, 20 Minuten · alle acht anwesend · Notizen: TL
+Datum: 2026-11-16 · Sprint-Planung, 20 Minuten · anwesend: 6 von 6 · Notizen: SM
 
 ## Zu den Vorschlägen
 
-- **Einen offenen AI-Kanal eröffnen:** angenommen. Alle dafür, kein Zwang zu posten.
-  Notiz: DEV1 startet den Kanal heute.
-- **Eine Teamregel zu Daten auf einer Seite:** angenommen. Zwei Personen schreiben bis zur nächsten Retro einen Entwurf, offene Fragen werden gesammelt.
-  Notiz: PM1 und DEV2 schreiben ihn aus der bestehenden Firmenvorgabe.
-- **Eine Pairing-Stunde pro Woche:** zurückgestellt. Gute Idee, aber zu viel auf einmal.
+- **Eine Teamabsprache zu Daten in AI-Werkzeugen festhalten:** angenommen. Wir wollen nicht länger raten, was in den Chat darf.
+  Notiz: PO fragt bis 20.11. beim Datenschutz nach, was erlaubt ist. Absprache in der Retro am 27.11.
+- **Den AI-Kanal mit einem Beispiel pro Person starten, auch mit Fehlschlägen:** angenommen. Ein Beispiel pro Person ist machbar, und Fehlschläge sind ausdrücklich erwünscht.
+  Notiz: SM legt #ai-lager am 17.11. an und schreibt den ersten Beitrag.
+- **Zehn Minuten Vorführen einer echten Aufgabe mit AI:** zurückgestellt. Erst wenn der Kanal läuft, wissen wir, was sich zu zeigen lohnt.
+  Notiz: In Runde 2 wieder ansprechen.
 
 ## Zum Blick von außen
 
-- **Gemeinsame Prüfschritte für AI-Ergebnisse festlegen:** nicht aufgegriffen.
-- **Zwei Alltagsaufgaben für AI auswählen:** nicht aufgegriffen.
-- **Ein misslungenes Ergebnis gemeinsam anschauen:** nicht aufgegriffen.
+- **Gemeinsam festhalten, wofür ihr AI nehmt und wofür nicht:** nicht aufgegriffen.
+- **Aufschreiben, wie ihr bei dem vorgeht, was schon klappt:** aufgegriffen.
+- **Zwei, drei Prüfschritte für Code verabreden, an dem AI mitgearbeitet hat:** nicht aufgegriffen.
 
-Kanal und Teamregel reichen für die nächsten zwei Wochen.
+Eine aufgegriffene Idee wird damit nicht automatisch zum Vorschlag des Systems. `/puls-entscheiden` vermerkt sie, die Seite zeigt es an der Idee, und der Agent sieht es in der nächsten Runde.
 
 ## Zum Ziel
 
-Der Vorschlag des Systems war: „In vier Wochen weiß jede Person, was sie mit AI darf, und hat ein eigenes Beispiel geteilt.“ Das Team findet „jede Person hat ein Beispiel geteilt“ zu viel Druck. Geändert in:
+Der Vorschlag des Systems war: „Wir wissen, was wir mit AI dürfen, und teilen offen, was klappt und was nicht.“. Was das Team daraus macht.
 
-> **Bis Anfang Oktober weiß jede und jeder im Team, was mit welchen Daten erlaubt ist. Und wir sehen voneinander, wer was ausprobiert.**
+> **Bis Ende November wissen wir, welche Daten in AI-Werkzeuge dürfen, und jede Person hat im Kanal mindestens ein Beispiel geteilt.**
 
 ## Zur Auswertung
 
-- Gut, dass die Seite zeigt, dass Design und Produkt wenig nutzen, ohne Namen zu nennen.
-- WS fragt, ob die Nutzungstabelle für Leistungsbewertungen genutzt wird. TL: nein, und sie zeigt keine Einzelpersonen. Soll auf der Team-Seite stehen.
+- Uns fehlt, dass Testen kaum vorkommt, obwohl wir viel mit AI testen.

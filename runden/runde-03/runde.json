@@ -1,15 +1,15 @@
 {
   "runde": 3,
   "zeitraum": {
-    "von": "2026-09-21",
-    "bis": "2026-10-02"
+    "von": "2026-11-30",
+    "bis": "2026-12-11"
   },
   "art": "Regelrunde",
   "quellen": [
     {
       "id": "stimmung",
       "name": "Stimmungs-Check",
-      "umfang": "24 Antworten"
+      "umfang": "14 Antworten"
     },
     {
       "id": "retro-slot",
@@ -19,57 +19,52 @@
     {
       "id": "nutzung",
       "name": "Nutzungstabelle",
-      "umfang": "8 Personen, 10 Arbeitstage"
+      "umfang": "6 Personen, 10 Arbeitstage"
     },
     {
       "id": "kanal",
       "name": "AI-Kanal",
-      "umfang": "27 Beiträge"
-    },
-    {
-      "id": "feedback",
-      "name": "Feedback des Teams",
-      "umfang": "Notizen aus der Sprint-Planung"
+      "umfang": "13 Beiträge"
     }
   ],
   "kriterien": {
     "zuversicht": {
-      "wert": 3.5,
+      "wert": 3.7,
       "messbar": true,
       "rechnung": "Mittelwert Stimmungs-Check",
       "belege": [
         {
           "quelle": "stimmung",
-          "text": "Mittelwert 3,5 aus 24 Antworten",
-          "runde": 3
-        }
-      ],
-      "veraenderung": {
-        "vorher": 3.0,
-        "nachher": 3.5,
-        "richtung": "steigt",
-        "messung_geaendert": false
-      }
-    },
-    "klarheit": {
-      "wert": 3.9,
-      "messbar": true,
-      "rechnung": "Mittelwert Handzeichen",
-      "belege": [
-        {
-          "quelle": "retro-slot",
-          "text": "Handzeichen, Mittelwert 3,9 aus 8 Stimmen",
-          "runde": 3
-        },
-        {
-          "quelle": "kanal",
-          "text": "0 Erlaubnis-Fragen im Kanal",
+          "text": "Mittelwert 3,7 aus 14 Antworten",
           "runde": 3
         }
       ],
       "veraenderung": {
         "vorher": 3.3,
-        "nachher": 3.9,
+        "nachher": 3.7,
+        "richtung": "steigt",
+        "messung_geaendert": false
+      }
+    },
+    "klarheit": {
+      "wert": 4.0,
+      "messbar": true,
+      "rechnung": "Mittelwert Handzeichen",
+      "belege": [
+        {
+          "quelle": "retro-slot",
+          "text": "Handzeichen, Mittelwert 4,0 aus 6 Stimmen",
+          "runde": 3
+        },
+        {
+          "quelle": "kanal",
+          "text": "1 Erlaubnis-Fragen im Kanal",
+          "runde": 3
+        }
+      ],
+      "veraenderung": {
+        "vorher": 3.5,
+        "nachher": 4.0,
         "richtung": "steigt",
         "messung_geaendert": false
       }
@@ -81,145 +76,155 @@
       "belege": [
         {
           "quelle": "nutzung",
-          "text": "7 von 8 an mindestens 5 Tagen aktiv",
+          "text": "6 von 6 an mindestens 5 Tagen aktiv",
           "runde": 3
         },
         {
           "quelle": "nutzung",
-          "text": "5 von 8 nutzen eigene Skills oder Claude Code",
+          "text": "3 von 6 nutzen eigene Skills oder Claude Code",
           "runde": 3
         }
       ],
       "veraenderung": {
-        "vorher": 2.8,
+        "vorher": 3.7,
         "nachher": 4.0,
         "richtung": "steigt",
         "messung_geaendert": false
       }
     },
     "austausch": {
-      "wert": 4.0,
+      "wert": 3.0,
       "messbar": true,
       "rechnung": "Stufe nach Beispielen und Antworten pro Person",
       "belege": [
         {
           "quelle": "kanal",
-          "text": "12 Beispiele und 9 Antworten, 2,6 pro Person",
+          "text": "4 Beispiele und 4 Antworten, 1,3 pro Person",
           "runde": 3
         }
       ],
       "veraenderung": {
         "vorher": 3.0,
-        "nachher": 4.0,
-        "richtung": "steigt",
+        "nachher": 3.0,
+        "richtung": "gleich",
         "messung_geaendert": false
       }
     }
   },
   "ruecklauf": {
-    "antworten": 24,
-    "moeglich": 80,
-    "anteil": 0.3,
+    "antworten": 14,
+    "moeglich": 60,
+    "anteil": 0.23,
     "mit_text": 9
   },
   "nutzung_nach_gruppe": {
     "Entwicklung": {
-      "personen": 3,
-      "aktive_tage_mittel": 7.7,
+      "personen": 4,
+      "aktive_tage_mittel": 7.8,
       "skills_oder_claude_code": 3
     },
-    "Produkt": {
-      "personen": 2,
-      "aktive_tage_mittel": 7.0,
-      "skills_oder_claude_code": 2
-    },
     "Weitere": {
-      "personen": 3,
-      "aktive_tage_mittel": 5.0,
+      "personen": 2,
+      "aktive_tage_mittel": 5.5,
       "skills_oder_claude_code": 0
     }
   },
   "kanal": {
-    "beitraege": 27,
-    "beispiel": 12,
-    "antwort": 9,
-    "frage": 4,
-    "frage-erlaubnis": 0,
-    "sonstiges": 2,
+    "beitraege": 13,
+    "beispiel": 4,
+    "antwort": 4,
+    "frage": 1,
+    "frage-erlaubnis": 1,
+    "sonstiges": 3,
     "beispiele_nach_gruppe": {
-      "Entwicklung": 6,
-      "Produkt": 3,
-      "Weitere": 3
+      "Entwicklung": 3,
+      "Weitere": 1
     }
   },
   "stimmung": {
     "texte": {
       "positiv": 6,
-      "negativ": 2,
-      "neutral": 1
+      "negativ": 3,
+      "neutral": 0
     },
-    "hinweis": "Mittelwert 3,5 und überwiegend positive Texte passen zusammen. Der Rücklauf sinkt von 31 auf 24 Antworten."
+    "hinweis": "Gezählt sind die neun Texte im Stimmungs-Check; sie fallen überwiegend positiv aus, und der Mittelwert liegt über der Mitte, beides zeigt in dieselbe Richtung."
   },
   "raster": {
     "sorgen": [],
     "probleme": [
       {
         "id": "P3-1",
-        "thema": "Für einzelne Aufgaben fehlt noch ein passender Ablauf (betrifft eine Person, deshalb nicht genauer beschrieben)",
+        "thema": "Für eine Art von Texten reichen die Ergebnisse weiterhin nicht (betrifft eine Person, deshalb nicht genauer beschrieben)",
         "nennungen": 1,
         "personen": 1,
         "gruppen": {},
         "belege": [
           {
-            "quelle": "retro-slot",
-            "person": "DS",
-            "zitat": "Für Varianten, die zum Design-System passen, habe ich noch nichts gefunden.",
-            "ereignis": "ablauf",
-            "runde": 3
-          },
-          {
-            "quelle": "stimmung",
-            "person": "DS",
-            "zitat": "Pairing hat geholfen, für Design passt es aber noch nicht ganz.",
-            "ereignis": "ablauf",
-            "runde": 3
-          },
-          {
-            "quelle": "stimmung",
-            "person": "DS",
-            "zitat": "Immer noch viel Nacharbeit bei Design-Texten.",
-            "ereignis": "ablauf",
-            "runde": 3
-          },
-          {
             "quelle": "kanal",
-            "person": "DS",
-            "zitat": "Gibt es Beispiele, wie man AI für Varianten nutzt, die zum Design-System passen?",
-            "ereignis": "ablauf",
-            "runde": 3
+            "runde": 3,
+            "person": "PO",
+            "zitat": "Release-Notizen klappen mit AI immer noch nicht. Zu glatt, zu lang.",
+            "ereignis": "release-notizen"
+          },
+          {
+            "quelle": "retro-slot",
+            "runde": 3,
+            "person": "PO",
+            "zitat": "Release-Notizen immer noch nicht.",
+            "ereignis": "release-notizen"
+          },
+          {
+            "quelle": "retro-slot",
+            "runde": 3,
+            "person": "PO",
+            "zitat": "Release-Notizen. Zu glatt.",
+            "ereignis": "release-notizen"
+          },
+          {
+            "quelle": "stimmung",
+            "runde": 3,
+            "person": "PO",
+            "zitat": "Release-Notizen nerven.",
+            "ereignis": "release-notizen"
           }
         ]
       },
       {
         "id": "P3-2",
-        "thema": "Wenig Zeit zum Ausprobieren",
+        "thema": "Am Sprintende fehlt Zeit, mit AI etwas auszuprobieren",
         "nennungen": 1,
         "personen": 1,
         "gruppen": {},
         "belege": [
           {
-            "quelle": "stimmung",
-            "person": "TL",
-            "zitat": "Zu viel los diese Woche, kaum genutzt.",
-            "ereignis": "zeit",
-            "runde": 3
+            "quelle": "retro-slot",
+            "runde": 3,
+            "person": "DEV3",
+            "zitat": "Ich hätte gern mehr ausprobiert, aber am Sprintende war keine Zeit.",
+            "ereignis": "zeit-ausprobieren"
           },
           {
+            "quelle": "stimmung",
+            "runde": 3,
+            "person": "DEV3",
+            "zitat": "Viel zu tun, kaum Zeit zum Ausprobieren.",
+            "ereignis": "zeit-ausprobieren"
+          }
+        ]
+      },
+      {
+        "id": "P3-3",
+        "thema": "Zum Sprintende wird im AI-Kanal weniger geteilt",
+        "nennungen": 1,
+        "personen": 1,
+        "gruppen": {},
+        "belege": [
+          {
             "quelle": "retro-slot",
-            "person": "TL",
-            "zitat": "Weniger als sonst, zu viel los.",
-            "ereignis": "zeit",
-            "runde": 3
+            "runde": 3,
+            "person": "DEV2",
+            "zitat": "Zum Sprintende hin wird der Kanal ruhig.",
+            "ereignis": "kanal-sprintende"
           }
         ]
       }
@@ -227,277 +232,185 @@
     "funktioniert": [
       {
         "id": "F3-1",
-        "thema": "Pairing-Stunden: Abläufe gemeinsam ausprobiert, einer wird seitdem selbst genutzt",
-        "nennungen": 5,
-        "personen": 4,
+        "thema": "Eigener Kontext wie Konventionen oder frühere Texte als Vorlage macht die Ergebnisse passender",
+        "nennungen": 3,
+        "personen": 3,
         "gruppen": {
-          "Entwicklung": 2,
-          "Produkt": 1,
-          "Weitere": 1
+          "Entwicklung": 3
         },
         "belege": [
           {
-            "quelle": "kanal",
-            "person": "DEV1",
-            "zitat": "Ergebnis gegen 20 Tickets von Hand geprüft, passte.",
-            "runde": 3
+            "quelle": "retro-slot",
+            "runde": 3,
+            "person": "DEV2",
+            "zitat": "Den Skill weiter ausgebaut, er erfindet kaum noch etwas, seit die Konventionen drinstehen.",
+            "ereignis": "konventionen"
           },
           {
             "quelle": "kanal",
-            "person": "PM2",
-            "zitat": "Der Trick war, vorher drei Beispiele zu geben, wie ein Thema aussehen soll.",
-            "ereignis": "pairing",
-            "runde": 3
-          },
-          {
-            "quelle": "kanal",
-            "person": "PM2",
-            "zitat": "Diesmal nichts erfunden, weil ich die Quellen mitgeben lasse.",
-            "ereignis": "eigener-ablauf",
-            "runde": 3
-          },
-          {
-            "quelle": "stimmung",
-            "person": "PM2",
-            "zitat": "Pairing-Stunde war super, endlich mal den Ablauf gesehen.",
-            "ereignis": "pairing",
-            "runde": 3
-          },
-          {
-            "quelle": "stimmung",
-            "person": "PM2",
-            "zitat": "Erster eigener Ablauf für Interviewmuster läuft.",
-            "ereignis": "eigener-ablauf",
-            "runde": 3
+            "runde": 3,
+            "person": "DEV2",
+            "zitat": "Eine CLAUDE.md im Repo mit den Konventionen. Ich teil meine.",
+            "ereignis": "konventionen"
           },
           {
             "quelle": "retro-slot",
-            "person": "PM2",
-            "zitat": "Das erste Mal, dass ich es wirklich nutze.",
-            "ereignis": "eigener-ablauf",
-            "runde": 3
+            "runde": 3,
+            "person": "DEV3",
+            "zitat": "Und eine CLAUDE.md mit unseren Konventionen, das klappt jetzt viel besser.",
+            "ereignis": "claude-md"
           },
           {
             "quelle": "kanal",
-            "person": "DEV3",
-            "zitat": "Code-Erklärung für das Abrechnungsmodul. Hat uns beiden geholfen.",
-            "runde": 3
-          },
-          {
-            "quelle": "stimmung",
-            "person": "DS",
-            "zitat": "Pairing hat geholfen",
-            "runde": 3
+            "runde": 3,
+            "person": "DEV1",
+            "zitat": "Gib ihm die letzten zwei Release-Notizen als Vorlage mit, hat bei mir für Changelogs geholfen.",
+            "ereignis": "vorlage"
           }
         ]
       },
       {
         "id": "F3-2",
-        "thema": "Die Review-Checkliste für erzeugten Code",
-        "nennungen": 4,
-        "personen": 4,
+        "thema": "Das Vorführen einer echten Aufgabe läuft gut",
+        "nennungen": 2,
+        "personen": 2,
         "gruppen": {},
         "belege": [
           {
-            "quelle": "kanal",
+            "quelle": "stimmung",
+            "runde": 3,
             "person": "DEV2",
-            "zitat": "Review-Checkliste für AI-Code steht, neun Punkte.",
-            "ereignis": "checkliste",
-            "runde": 3
+            "zitat": "Vorführung hat Spaß gemacht.",
+            "ereignis": "vorfuehrung"
           },
           {
             "quelle": "stimmung",
-            "person": "DEV2",
-            "zitat": "Checkliste fürs Review hilft.",
-            "ereignis": "checkliste",
-            "runde": 3
-          },
-          {
-            "quelle": "stimmung",
-            "person": "DEV1",
-            "zitat": "Review geht mit der Checkliste schneller.",
-            "ereignis": "schneller",
-            "runde": 3
-          },
-          {
-            "quelle": "retro-slot",
-            "person": "DEV1",
-            "zitat": "Die Checkliste macht mein Review schneller.",
-            "ereignis": "schneller",
-            "runde": 3
-          },
-          {
-            "quelle": "retro-slot",
-            "person": "DEV2",
-            "zitat": "Wir haben in alten Tests Lücken gefunden.",
-            "ereignis": "checkliste",
-            "runde": 3
+            "runde": 3,
+            "person": "QA",
+            "zitat": "Testfälle-Runde lief gut.",
+            "ereignis": "vorfuehrung"
           },
           {
             "quelle": "kanal",
-            "person": "DEV2",
-            "zitat": "Zwei alte Tests mit der Checkliste angeschaut und Lücken gefunden.",
-            "ereignis": "checkliste",
-            "runde": 3
-          },
-          {
-            "quelle": "retro-slot",
-            "person": "DEV3",
-            "zitat": "Mit der Checkliste fühle ich mich sicherer.",
-            "ereignis": "bugfix",
-            "runde": 3
-          },
-          {
-            "quelle": "kanal",
-            "person": "DEV3",
-            "zitat": "Zum ersten Mal Claude Code für einen ganzen Bugfix genutzt, mit der Checkliste reviewt.",
-            "ereignis": "bugfix",
-            "runde": 3
-          },
-          {
-            "quelle": "kanal",
-            "person": "WS",
-            "zitat": "Eigene Tests für meine Aufgabe mit AI geschrieben und mit der Checkliste geprüft.",
-            "runde": 3
+            "runde": 3,
+            "person": "QA",
+            "zitat": "Zwei haben gleich nachgefragt, wie ich die Randfälle prompte.",
+            "ereignis": "vorfuehrung"
           }
         ]
       },
       {
         "id": "F3-3",
-        "thema": "Die Teamregel zu Daten ist fertig und im Onboarding",
-        "nennungen": 2,
-        "personen": 2,
+        "thema": "Ein im Team geteilter Skill wird von jemand anderem übernommen und spart Zeit",
+        "nennungen": 1,
+        "personen": 1,
         "gruppen": {},
         "belege": [
           {
             "quelle": "kanal",
-            "person": "TL",
-            "zitat": "Teamregel als eine Seite ins Onboarding gelegt.",
-            "runde": 3
-          },
-          {
-            "quelle": "kanal",
-            "person": "PM1",
-            "zitat": "Logs ohne IDs ok, Screenshots ohne Gesichter ok.",
-            "ereignis": "regel",
-            "runde": 3
+            "runde": 3,
+            "person": "DEV3",
+            "zitat": "Hab den Log-Skill ausprobiert, hat mir eine halbe Stunde Suche gespart.",
+            "ereignis": "log-skill"
           },
           {
             "quelle": "stimmung",
-            "person": "PM1",
-            "zitat": "Datenschutz hat geantwortet, jetzt ist es klar.",
-            "ereignis": "regel",
-            "runde": 3
+            "runde": 3,
+            "person": "DEV3",
+            "zitat": "Log-Skill ist super.",
+            "ereignis": "log-skill"
           },
           {
             "quelle": "retro-slot",
-            "person": "PM1",
-            "zitat": "Teamregel ist fertig.",
-            "ereignis": "regel",
-            "runde": 3
+            "runde": 3,
+            "person": "DEV3",
+            "zitat": "Den Log-Skill von DEV2.",
+            "ereignis": "log-skill"
           }
         ]
       },
       {
         "id": "F3-4",
-        "thema": "Geteilte Projekte und Anweisungen",
-        "nennungen": 2,
-        "personen": 2,
+        "thema": "Mit der vorläufigen Datenabsprache ist der Umgang mit Daten entspannter",
+        "nennungen": 1,
+        "personen": 1,
         "gruppen": {},
         "belege": [
           {
             "quelle": "kanal",
-            "person": "PM1",
-            "zitat": "Anweisungen liegen jetzt im Team-Ordner.",
-            "ereignis": "anweisungen",
-            "runde": 3
-          },
-          {
-            "quelle": "kanal",
-            "person": "DEV3",
-            "zitat": "Läuft bei mir. Habe noch einen Abschnitt für Akzeptanzkriterien ergänzt.",
-            "runde": 3
+            "runde": 3,
+            "person": "QA",
+            "zitat": "Passt für mich. Dann nehme ich für Testfälle nur noch ausgedachte Bestellungen.",
+            "ereignis": "datenabsprache"
           },
           {
             "quelle": "retro-slot",
-            "person": "PM1",
-            "zitat": "Ticketbeschreibungen laufen",
-            "ereignis": "anweisungen",
-            "runde": 3
+            "runde": 3,
+            "person": "QA",
+            "zitat": "Seit der Absprache nehme ich nur ausgedachte Daten, das ist entspannter.",
+            "ereignis": "datenabsprache"
+          },
+          {
+            "quelle": "stimmung",
+            "runde": 3,
+            "person": "QA",
+            "zitat": "Datenfrage endlich geklärt.",
+            "ereignis": "datenabsprache"
           }
         ]
       },
       {
         "id": "F3-5",
-        "thema": "Updates und Release Notes entwerfen",
-        "nennungen": 2,
-        "personen": 2,
+        "thema": "Beim Umbau von Code schlägt AI zusätzliche Tests für Randfälle vor",
+        "nennungen": 1,
+        "personen": 1,
         "gruppen": {},
         "belege": [
           {
             "quelle": "kanal",
+            "runde": 3,
             "person": "DEV1",
-            "zitat": "Release Notes aus den Commits erzeugen lassen.",
-            "runde": 3
+            "zitat": "Claude Code hat beim Umbau der Lagerplatz-Logik zwei Tests vorgeschlagen, an die ich nicht gedacht hätte.",
+            "ereignis": "tests-umbau"
           },
           {
-            "quelle": "kanal",
-            "person": "PM1",
-            "zitat": "Stakeholder-Update aus dem Sprint-Board entworfen. Zehn Minuten statt einer halben Stunde.",
-            "runde": 3
+            "quelle": "retro-slot",
+            "runde": 3,
+            "person": "DEV1",
+            "zitat": "Beim Umbau Tests vorschlagen lassen. Hat zwei Randfälle gefunden.",
+            "ereignis": "tests-umbau"
           }
         ]
       },
       {
         "id": "F3-6",
-        "thema": "Kurze Texte entwerfen lassen",
+        "thema": "Textentwürfe für eine Art von Aufgaben gelingen gut (betrifft eine Person, deshalb nicht genauer beschrieben)",
         "nennungen": 1,
         "personen": 1,
         "gruppen": {},
         "belege": [
           {
-            "quelle": "kanal",
-            "person": "DS",
-            "zitat": "Texte für leere Zustände in drei Varianten erzeugt. Eine habe ich fast so übernommen.",
-            "ereignis": "texte",
-            "runde": 3
-          },
-          {
             "quelle": "retro-slot",
-            "person": "DS",
-            "zitat": "Texte für leere Zustände gehen gut.",
-            "ereignis": "texte",
-            "runde": 3
+            "runde": 3,
+            "person": "PO",
+            "zitat": "Für Stories klappt es gut.",
+            "ereignis": "stories"
           }
         ]
       },
       {
         "id": "F3-7",
-        "thema": "Fragen im Kanal stellen statt allein suchen",
-        "nennungen": 1,
-        "personen": 1,
-        "gruppen": {},
-        "belege": [
-          {
-            "quelle": "retro-slot",
-            "person": "WS",
-            "zitat": "Ich frage jetzt im Kanal, statt allein zu suchen.",
-            "runde": 3
-          }
-        ]
-      },
-      {
-        "id": "F3-8",
-        "thema": "Weniger Sorge, beim Ausprobieren etwas falsch zu machen",
+        "thema": "Der AI-Kanal wird positiv beschrieben",
         "nennungen": 1,
         "personen": 1,
         "gruppen": {},
         "belege": [
           {
             "quelle": "stimmung",
-            "person": "WS",
-            "zitat": "Weniger Angst, etwas falsch zu machen.",
-            "runde": 3
+            "runde": 3,
+            "person": "SM",
+            "zitat": "Gute Stimmung im Kanal.",
+            "ereignis": "kanal"
           }
         ]
       }
@@ -505,224 +418,205 @@
     "wuensche": [
       {
         "id": "W3-1",
-        "thema": "Passende Beispiele für diese Aufgaben",
+        "thema": "Eigene Skills und Kontextdateien an einer gemeinsamen Stelle sammeln",
         "nennungen": 1,
         "personen": 1,
         "gruppen": {},
         "belege": [
           {
             "quelle": "retro-slot",
-            "person": "DS",
-            "zitat": "Für Design braucht es eigene Beispiele. Vielleicht von außerhalb des Teams.",
-            "runde": 3
+            "runde": 3,
+            "person": "DEV1",
+            "zitat": "Ich wünsche mir, dass wir die Skills und CLAUDE.md-Dateien an einer Stelle sammeln.",
+            "ereignis": "sammelstelle"
           }
         ]
       }
     ]
   },
-  "geloest": [
-    {
-      "thema": "Offene Fragen, was mit Daten erlaubt ist",
-      "aus": "P2-1",
-      "beleg": {
-        "quelle": "kanal",
-        "person": "PM1",
-        "zitat": "Logs ohne IDs ok, Screenshots ohne Gesichter ok.",
-        "runde": 3
-      },
-      "thema_vorrunde": "Offene Fragen, was mit Daten erlaubt ist"
-    }
-  ],
+  "geloest": [],
   "hypothesen": [
     {
       "id": "H3-1",
-      "beobachtung": "Zuversicht steigt von 3,0 auf 3,5. In derselben Runde kamen die Review-Checkliste, drei Pairing-Stunden und die Antworten auf die offenen Datenfragen.",
-      "hypothese": "Welcher dieser Schritte die Zuversicht bewegt hat, lässt sich aus den Daten nicht trennen.",
-      "pruefung": "Im Retro-Slot fragen, was in den letzten vier Wochen am meisten geholfen hat."
+      "beobachtung": "Beide Vorführungen haben stattgefunden (F3-2), und ein gezeigter Skill wurde von jemand anderem übernommen (F3-3). Alle geteilten Skills und Kontextdateien dieser Runde betreffen Arbeit im Code-Repository (F3-1, F3-3, W3-1). Die Zahl der Personen, die eigene Skills oder Claude Code nutzen, bleibt bei 3 von 6, während jetzt 6 von 6 an mindestens fünf Tagen aktiv sind.",
+      "hypothese": "Vorführungen und geteilte Skills verbreiten Arbeitsweisen bisher vor allem bei Aufgaben im Code. Für Aufgaben außerhalb des Codes gibt es noch kein geteiltes Beispiel eines eigenen Skills, deshalb ändert sich die Zahl der Personen mit eigenen Skills oder Claude Code nicht.",
+      "pruefung": "In einer der nächsten Vorführungen einen Skill für eine wiederkehrende Aufgabe außerhalb des Codes gemeinsam anlegen (V3-2) und in Runde 4 sehen, ob jemand ihn nutzt und ob sich die Zahl in der Nutzungstabelle bewegt."
     },
     {
       "id": "H3-2",
-      "beobachtung": "Der Rücklauf des Stimmungs-Checks sinkt von 39 auf 30 Prozent. Eine Person sagt im Retro-Slot, der Check nerve nicht, werde aber vergessen.",
-      "hypothese": "Gestützt auf die Aussage einer Person: Der Check wird eher vergessen als abgelehnt.",
-      "pruefung": "Ohne Erinnerung: Der Stimmungs-Check bekommt ein freiwilliges Feld „Warum seltener?“. Das Team hat entschieden, den Rücklauf nicht im Retro-Slot anzusprechen."
+      "beobachtung": "Im Retro-Slot wird beschrieben, dass der Kanal zum Sprintende ruhiger wird (P3-3), und am Sprintende fehlte Zeit zum Ausprobieren (P3-2). Im Kanal stehen aber 7 der 13 Beiträge in der zweiten Woche der Runde, darunter 4 der 8 Beispiele und Antworten, 3 Beiträge allein am letzten Tag vor dem Retro-Slot.",
+      "hypothese": "Knapp wird am Sprintende eher die Zeit zum Ausprobieren als der Austausch im Kanal. Die Beobachtung, dass der Kanal ruhig wird, bezieht sich vielleicht auf andere Tage oder auf frühere Sprints als die Zahlen dieser Runde.",
+      "pruefung": "Im nächsten Retro-Slot kurz die Beiträge der letzten Sprintwoche ansehen und fragen, was mit ruhig gemeint war. Bestätigt sich nur der Zeitmangel, betrifft er das Ausprobieren und nicht den Kanal."
     },
     {
       "id": "H3-3",
-      "beobachtung": "Für einzelne Aufgaben ist noch kein Ablauf gefunden. Das betrifft eine Person, deshalb nicht genauer beschrieben.",
-      "hypothese": "Für diese Aufgaben fehlt noch ein passender Ablauf.",
-      "pruefung": "Wenn die Beispiele von außen da sind, im Retro-Slot fragen, ob eines passt. Sonst in einer gemeinsamen Stunde einen Ablauf ausprobieren."
-    },
-    {
-      "id": "H3-4",
-      "beobachtung": "Von 4 inhaltlichen Fragen im Kanal wurden 3 beantwortet, von drei verschiedenen Personen. Erlaubnis-Fragen gab es keine.",
-      "hypothese": "Der Kanal wird zur festen Stelle für Fragen.",
-      "pruefung": "Weiter zählen. Wird in Runde 4 fast jede Frage beantwortet, kann das Thema „keine feste Stelle für Fragen“ aus Runde 1 als gelöst gelten."
+      "beobachtung": "Die Klarheit liegt bei 4,0 (Runde 2: 3,5). Die vorläufige Datenabsprache steht seit Anfang der Runde, die Antwort von außen bestätigt sie (V2-1). Im Kanal gab es in dieser Runde eine Erlaubnis-Frage zu Daten; sie wurde noch am selben Tag mit dem Entwurf der Absprache beantwortet und in die Liste der offenen Fragen aufgenommen.",
+      "hypothese": "Mit einer schriftlichen Absprache werden Fragen zu Daten im Team beantwortet, statt offen zu bleiben. Ob die Datenfrage damit erledigt ist, lässt sich erst sagen, wenn auch die Liste der offenen Fragen leer ist und keine neuen Erlaubnis-Fragen kommen.",
+      "pruefung": "Im nächsten Retro-Slot die Liste der offenen Fragen durchgehen: Was ist mit der Antwort von außen beantwortet, was bleibt? In Runde 4 auf Erlaubnis-Fragen zu Daten im Kanal achten."
     }
   ],
   "rueckblick": [
     {
       "vorschlag": "V2-1",
-      "titel": "Pairing-Stunden über Gruppen hinweg",
+      "titel": "Eine vorläufige Datenabsprache treffen, ohne auf die Antwort von außen zu warten",
       "entscheidung_vorrunde": "angenommen",
       "umgesetzt": true,
-      "beleg": "Drei Pairing-Stunden (Retro-Slot, AI-Kanal)",
-      "kriterium": "nutzung",
-      "vorher": 2.8,
+      "beleg": "AI-Kanal Runde 3: Entwurf der Absprache am 1.12. mit der Bitte um Einwände, die offenen Fragen werden dort gesammelt. Retro-Slot Runde 3: Die Absprache steht seit dem 4.12., die Antwort von außen kam am 9.12. und passt dazu, das Team behält sie. Der erste Schritt mit Datum war laut Retro-Slot vor der Retro erledigt.",
+      "kriterium": "klarheit",
+      "vorher": 3.5,
       "nachher": 4.0,
       "bewegt": "ja",
-      "einordnung": "Nutzung ist stark gestiegen. 5 von 8 nutzen jetzt eigene Skills oder Claude Code."
+      "einordnung": "Die Klarheit ist gestiegen, seit die Absprache steht; im selben Zeitraum kam aber auch die Antwort von außen, beides kann zur Bewegung beigetragen haben."
     },
     {
       "vorschlag": "V2-2",
-      "titel": "Eine Review-Checkliste für erzeugten Code",
+      "titel": "Zehn Minuten Vorführen einer echten Aufgabe, mit Themen aus dem Kanal",
       "entscheidung_vorrunde": "angenommen",
       "umgesetzt": true,
-      "beleg": "Checkliste mit neun Punkten im Repo (AI-Kanal)",
-      "kriterium": "zuversicht",
-      "vorher": 3.0,
-      "nachher": 3.5,
+      "beleg": "Retro-Slot Runde 3: Es gab zwei Vorführungen, am 3.12. zum Skill für die Log-Auswertung und am 10.12. zu Testfällen. AI-Kanal Runde 3: Nach der ersten Vorführung wurde der Skill im Repo abgelegt und am Folgetag von einer weiteren Person ausprobiert; nach der zweiten gab es Nachfragen zum Vorgehen.",
+      "kriterium": "nutzung",
+      "vorher": 3.7,
+      "nachher": 4.0,
       "bewegt": "ja",
-      "einordnung": "Zuversicht ist gestiegen. In derselben Runde wurden auch die Datenfragen geklärt, die Ursache ist deshalb nicht belegt."
+      "einordnung": "Der Wert ist gestiegen, weil jetzt alle an mindestens fünf Tagen aktiv sind; die Zahl der Personen mit eigenen Skills oder Claude Code, auf die die Annahme des Vorschlags zielte, ist gleich geblieben (H3-1)."
     },
     {
       "vorschlag": "V2-3",
-      "titel": "Ein festes Format für Beispiele im Kanal",
-      "entscheidung_vorrunde": "abgelehnt",
+      "titel": "Auf geteilte Fehlschläge mit dem eigenen Umgang antworten",
+      "entscheidung_vorrunde": "zurückgestellt",
       "umgesetzt": false,
-      "beleg": "Abgelehnt, kein festes Format im Kanal (Feedback Runde 2)",
+      "beleg": "Eine Verabredung dazu gab es nicht. Im AI-Kanal Runde 3 wurde ein geteilter Fehlschlag einmal mit einem eigenen Vorgehen beantwortet, ohne dass das verabredet war.",
       "kriterium": "austausch",
       "vorher": 3.0,
-      "nachher": 4.0,
-      "bewegt": "ja",
-      "einordnung": "Austausch ist auch ohne festes Format gestiegen. Ob ein Format zusätzlich geholfen hätte, lässt sich nicht sagen."
+      "nachher": 3.0,
+      "bewegt": "nein",
+      "einordnung": "Austausch bleibt auf derselben Stufe; die eine Antwort auf einen Fehlschlag kam ohne Verabredung zustande und sagt nichts darüber, was der Vorschlag bewirkt hätte."
     }
   ],
   "vorschlaege": [
     {
       "id": "V3-1",
-      "titel": "Ein Ablauf-Steckbrief je Gruppe",
-      "beschreibung": "Jede Gruppe schreibt auf einer halben Seite einen Ablauf mit AI auf, der funktioniert: Aufgabe, Schritte, Anweisungen, Prüfung.",
-      "kriterium": "nutzung",
-      "annahme": "Ein aufgeschriebener Ablauf lässt sich übernehmen, ohne dass jemand daneben sitzt.",
-      "einflussbereich": "Das Team dokumentiert seine eigene Arbeit.",
+      "titel": "Skills und Kontextdateien an einer Stelle im Repo sammeln und im Kanal ankündigen",
+      "beschreibung": "Das Team legt im eigenen Repo einen Ort fest, an dem eigene Skills und Dateien mit Konventionen liegen, mit je einer Zeile, wofür sie gut sind. Wer etwas dort ablegt oder verbessert, schreibt im AI-Kanal einen Satz dazu, wofür er oder sie es nutzt.",
+      "kriterium": "austausch",
+      "annahme": "Wenn jede neue oder verbesserte Datei mit einem kurzen Beispiel im Kanal angekündigt wird, kommen mehr geteilte Beispiele und Antworten zusammen, und der Austausch steigt.",
+      "einflussbereich": "Das Repo und der Kanal gehören dem Team. Ein Ordner und eine Verabredung brauchen keine Freigabe. Der Vorschlag greift einen Wunsch aus dieser Runde auf.",
       "entscheidung": "angenommen",
-      "begruendung_team": "Jede Gruppe schreibt auf einer halben Seite ihren Ablauf auf."
+      "begruendung_team": "Das haben wir uns selbst gewünscht, und es kostet kaum Zeit."
     },
     {
       "id": "V3-2",
-      "titel": "Beispiele von außen holen",
-      "beschreibung": "Zwei Beispiele aus einer internen Community der Firma holen und im Kanal teilen. Kommen keine, probiert das Team in einer gemeinsamen Stunde selbst einen Ablauf aus.",
-      "kriterium": "austausch",
-      "annahme": "Wo im Team noch kein Beispiel passt, können Beispiele von außen helfen.",
-      "einflussbereich": "Fragen in einer internen Community braucht keine Freigabe.",
+      "titel": "In einer Vorführung einen Skill für eine Aufgabe außerhalb des Codes gemeinsam anlegen",
+      "beschreibung": "Eine der nächsten Vorführungen nimmt eine wiederkehrende Aufgabe außerhalb des Codes, etwa eine Textart, bei der die Ergebnisse noch nicht reichen. Das Team legt dabei gemeinsam einen kleinen Skill oder eine Vorlage mit eigenen Beispielen an, so wie es bei den Konventionen im Code geholfen hat.",
+      "kriterium": "nutzung",
+      "annahme": "Wenn es ein gezeigtes Beispiel eines eigenen Skills auch außerhalb des Codes gibt, nutzen mehr Personen eigene Skills, und die Nutzung steigt.",
+      "einflussbereich": "Vorführungen sind bereits verabredet, und eigene Skills im Repo baut das Team schon. Es braucht keine neuen Werkzeuge und keine Freigabe. Der Vorschlag prüft H3-1.",
       "entscheidung": "angenommen",
-      "begruendung_team": "Zwei Beispiele aus einer internen Community, geteilt im Kanal."
+      "begruendung_team": "Dann profitieren auch die, die nicht im Code arbeiten."
     },
     {
       "id": "V3-3",
-      "titel": "Den Rücklauf des Stimmungs-Checks im Retro-Slot ansprechen",
-      "beschreibung": "Eine Minute im Retro-Slot: Der Rücklauf sinkt. Wollen wir den Check behalten?",
+      "titel": "Zeit zum Ausprobieren in die erste Sprintwoche legen",
+      "beschreibung": "In der Sprintplanung vereinbart das Team ein kleines Zeitfenster, in dem jede Person, die möchte, etwas mit AI ausprobiert, und legt es in die erste Woche statt ans Sprintende. Was dabei herauskommt, kann im Kanal oder in der nächsten Vorführung landen.",
       "kriterium": "zuversicht",
-      "annahme": "Sinkt der Rücklauf weiter, wird Zuversicht unzuverlässig gemessen.",
-      "einflussbereich": "Das Team entscheidet selbst über seine Quellen.",
+      "annahme": "Wenn das Ausprobieren nicht in die knappe Zeit am Sprintende fällt, kommen weniger Tage, an denen es aus Zeitmangel ausfällt, und die Zuversicht im Stimmungs-Check steigt.",
+      "einflussbereich": "Das Team plant seinen Sprint selbst. Ein kleines Zeitfenster für die eigene Arbeitsweise braucht keine Freigabe von außen.",
       "entscheidung": "abgelehnt",
-      "begruendung_team": "Der Check soll freiwillig bleiben, ohne Erinnerung. Der sinkende Rücklauf soll weiter auf der Seite stehen."
+      "begruendung_team": "Wir wollen keine feste Zeit, ausprobiert wird, wenn es passt."
     }
   ],
   "zielvorschlag": {
-    "text": "Das bisherige Ziel ist weitgehend erreicht. Neu: Bis Mitte November hat jede Gruppe einen aufgeschriebenen Ablauf mit AI, den andere übernehmen können.",
-    "begruendung": "Die Teamregel ist fertig, im Kanal sieht man, wer was ausprobiert, und für die meisten Aufgaben gibt es einen Ablauf. Für einen Teil fehlt er noch."
+    "text": "Wir arbeiten weiter nach unserer Datenabsprache, sammeln unsere Skills und Kontextdateien an einer Stelle, und bis Ende Januar gibt es mindestens einen eigenen Skill für eine Aufgabe außerhalb des Codes.",
+    "begruendung": "Vorschlag: das aktuelle Ziel ersetzen, weil es erreicht ist. Die vorläufige Datenabsprache steht und wird nach der Antwort von außen beibehalten, und zweimal hat jemand an einer echten Aufgabe gezeigt, wie er AI nutzt. Die Absprache bleibt als Grundlage stehen; neu kommen der Wunsch nach einer gemeinsamen Stelle für Skills und der Schritt über Aufgaben im Code hinaus dazu (W3-1, H3-1)."
   },
   "tldr": [
     {
-      "satz": "Unter „Was funktioniert“ stehen jetzt vor allem gemeinsame Hilfsmittel und gezeigte Abläufe, am häufigsten die Pairing-Stunden und die Review-Checkliste. Sorgen werden keine genannt, und die Sorge, beim Ausprobieren etwas falsch zu machen, wird als geringer beschrieben.",
+      "satz": "Die vorläufige Datenabsprache steht, wird genutzt und passt zur Antwort von außen; Fragen zu Daten werden jetzt im Team beantwortet, statt offen zu bleiben.",
       "grundlage": [
-        "F3-1",
-        "F3-2",
-        "F3-8"
-      ],
-      "vermutung": false
-    },
-    {
-      "satz": "Was wirkt, wird geteilt: die Checkliste, Abläufe aus den Pairing-Stunden und Anweisungen im Team-Ordner. Die Nutzung steigt so stark wie in keiner Runde zuvor, und die Datenfragen sind geklärt.",
-      "grundlage": [
-        "F3-1",
-        "F3-2",
-        "F3-4",
-        "F3-3",
         "V2-1",
-        "V2-2",
-        "nutzung",
+        "F3-4",
+        "H3-3",
         "klarheit"
       ],
       "vermutung": false
     },
     {
-      "satz": "Offen bleibt: Für einzelne Aufgaben fehlt noch ein passender Ablauf.",
+      "satz": "Beide verabredeten Vorführungen haben stattgefunden, und ein gezeigter Skill wurde von jemand anderem übernommen; geteilt wird bisher vor allem, was bei Aufgaben im Code hilft.",
+      "grundlage": [
+        "V2-2",
+        "F3-2",
+        "F3-3",
+        "H3-1"
+      ],
+      "vermutung": false
+    },
+    {
+      "satz": "Neu ist die Erfahrung, dass eigener Kontext wie Konventionen oder Vorlagen die Ergebnisse passender macht, und dazu der Wunsch, solche Dateien an einer Stelle zu sammeln.",
+      "grundlage": [
+        "F3-1",
+        "W3-1"
+      ],
+      "vermutung": false
+    },
+    {
+      "satz": "Auch bei Tests hilft AI inzwischen sichtbar: Beim Umbau von Code schlägt sie zusätzliche Tests für Randfälle vor.",
+      "grundlage": [
+        "F3-5"
+      ],
+      "vermutung": false
+    },
+    {
+      "satz": "Es hakt bei einer Art von Texten und an der Zeit am Sprintende; ob dann auch der Kanal ruhiger wird, geben die Beiträge dieser Runde nicht her.",
       "grundlage": [
         "P3-1",
-        "W3-1",
-        "H3-3"
-      ],
-      "vermutung": false
-    },
-    {
-      "satz": "Woran der Anstieg der Zuversicht liegt, lässt sich nicht trennen: Checkliste, Pairing-Stunden und geklärte Datenfragen kamen gleichzeitig.",
-      "grundlage": [
-        "H3-1",
-        "zuversicht"
-      ],
-      "vermutung": false
-    },
-    {
-      "satz": "Der Rücklauf des Stimmungs-Checks sinkt von 39 auf 30 Prozent. Die Zuversicht beruht damit auf weniger Antworten.",
-      "grundlage": [
-        "H3-2",
-        "zuversicht"
+        "P3-2",
+        "P3-3",
+        "H3-2"
       ],
       "vermutung": false
     }
   ],
   "blick_von_aussen": [
     {
-      "titel": "Zeit zum Ausprobieren einplanen",
-      "was": "Ihr könntet in der nächsten Sprint-Planung für jede Person eine Stunde zum Ausprobieren mit AI einplanen, so wie jede andere Aufgabe im Sprint. Was in dieser Stunde entsteht, muss nicht gelingen.",
-      "warum": "In dieser Runde wird wenig Zeit zum Ausprobieren als Problem genannt. Schon in Runde 1 wünschten sich zwei Personen Zeit und Raum zum Ausprobieren, auch wenn etwas nicht klappt.",
+      "titel": "Bei zurückgestellten Vorschlägen festhalten, woran ihr merkt, dass sie wieder dran sind",
+      "was": "Ihr könntet bei jedem Vorschlag, den ihr zurückstellt, in einem Satz festhalten, woran ihr merkt, dass er wieder dran ist, und diese Sätze in jeder Retro kurz ansehen. In Runde 2 kam schon die Idee, bei angenommenen Vorschlägen einen ersten Schritt festzuhalten; das hier ergänzt sie um die zurückgestellten.",
+      "warum": "V1-3 wurde mit einer klaren Bedingung zurückgestellt und als V2-2 umgesetzt, sobald der Kanal lief. Bei V2-3 lautete die Bedingung nur, erst zu schauen, ob der Kanal so weiterläuft, und laut Rückblick gab es dazu in dieser Runde keine Verabredung; eine genauere Bedingung macht vermutlich leichter sichtbar, wann ihr neu entscheiden könnt.",
       "grundlage": [
-        "P3-2",
-        "W1-3"
+        "V1-3",
+        "V2-2",
+        "V2-3"
       ]
     },
     {
-      "titel": "In den Pairing-Stunden die Rollen tauschen",
-      "was": "Ihr könntet die nächsten Pairing-Stunden so planen, dass die Rollen wechseln: Wer bisher zugeschaut hat, zeigt diesmal einen eigenen Ablauf. Das darf auch einer sein, der noch nicht ganz rund läuft.",
-      "warum": "Die Pairing-Stunden stehen unter „Was funktioniert“ an erster Stelle, und einer der dort gezeigten Abläufe wird seitdem selbst genutzt. Bisher zeigt jeweils, wer schon einen funktionierenden Ablauf hat.",
+      "titel": "Die nächste Teamabsprache wieder als Entwurf mit Einwänden im Kanal entstehen lassen",
+      "was": "Ihr könntet die nächste Absprache, die ihr trefft, so entstehen lassen wie die Datenabsprache: ein Entwurf im Kanal, Einwände bis zu einem festen Tag, danach gilt sie bis auf Weiteres. In der Retro danach schaut ihr, ob dieser Weg auch bei einem anderen Thema trägt.",
+      "warum": "Die Datenabsprache entstand aus einem Entwurf im Kanal mit der Bitte um Einwände und stand nach wenigen Tagen (V2-1), und der Umgang mit Daten wird seither in einer Nennung als entspannter beschrieben (F3-4). Eine Erlaubnis-Frage wurde noch am selben Tag mit dem Entwurf beantwortet (H3-3); dass eine schriftliche, vorläufige Fassung Fragen auch bei anderen Themen schneller beantwortbar macht, ist eine Annahme.",
       "grundlage": [
-        "F3-1",
-        "V2-1"
+        "V2-1",
+        "F3-4",
+        "H3-3"
       ]
     },
     {
-      "titel": "Gemeinsame Hilfsmittel an einer Stelle verlinken",
-      "was": "Ihr könntet im Kanal eine angeheftete Nachricht anlegen, die auf die Teamregel zu Daten, die Review-Checkliste und eure geteilten Projekte und Anweisungen verweist. Kommt ein neues Hilfsmittel dazu, ergänzt es, wer es anlegt.",
-      "warum": "Unter „Was funktioniert“ stehen inzwischen mehrere gemeinsame Hilfsmittel: die Teamregel zu Daten, die Review-Checkliste sowie geteilte Projekte und Anweisungen. Sie liegen an verschiedenen Orten, die Teamregel im Onboarding und die Checkliste im Repo.",
+      "titel": "Beim Übernehmen eines geteilten Skills zurückmelden, was gepasst hat",
+      "was": "Ihr könntet verabreden, dass, wer einen geteilten Skill oder eine Kontextdatei übernimmt, im Kanal kurz antwortet, was gepasst hat und was angepasst werden musste. Wer geteilt hat, entscheidet dann, ob die Datei ergänzt wird.",
+      "warum": "Ein geteilter Skill wurde bereits von jemand anderem übernommen und spart Zeit (F3-3), und eigener Kontext macht in drei Nennungen von drei Personen die Ergebnisse passender (F3-1). Der Austausch bleibt auf derselben Stufe (austausch); solche Rückmeldungen wären Antworten, die zugleich die gemeinsamen Dateien verbessern könnten, das ist eine Annahme.",
       "grundlage": [
         "F3-3",
-        "F3-2",
-        "F3-4",
-        "V2-2"
+        "F3-1",
+        "austausch"
       ]
     }
   ],
   "blick_aufgegriffen": [
-    "Gemeinsame Hilfsmittel an einer Stelle verlinken"
+    "Beim Übernehmen eines geteilten Skills zurückmelden, was gepasst hat"
   ],
   "ziel": {
-    "text": "Bis Mitte November hat jede Gruppe einen aufgeschriebenen Ablauf mit AI, den andere übernehmen können. Wir fangen dort an, wo noch keiner läuft.",
-    "entschieden_am": "2026-10-06",
+    "text": "Bis Ende Januar gibt es einen gemeinsamen Ort für unsere Skills und mindestens einen Skill für eine Aufgabe außerhalb des Codes.",
+    "entschieden_am": "2026-12-14",
     "quelle": "/puls-entscheiden",
     "beleg": "input/runde-03/feedback.md",
     "aus_zielvorschlag": "angepasst",
-    "vorziel": "erreicht"
+    "vorziel": "ersetzt"
   }
 }

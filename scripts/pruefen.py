@@ -39,7 +39,23 @@ def einzelrollen():
     zaehler = {}
     for r in rollen:
         zaehler[stamm(r)] = zaehler.get(stamm(r), 0) + 1
-    return [st for st, n in zaehler.items() if n == 1]
+    einzeln = [st for st, n in zaehler.items() if n == 1]
+    frei = freigegebene_arbeitsgebiete(text)
+    # Freigegebenes Arbeitsgebiet: das Gebiet darf genannt werden, die Rolle selbst nie.
+    return [r for r in rollen if stamm(r) in frei and stamm(r) in einzeln] + [st for st in einzeln if st not in frei]
+
+
+def freigegebene_arbeitsgebiete(text):
+    """Arbeitsgebiete, die das Team als gemeinsam freigegeben hat (Abschnitt in team.md)."""
+    if "## Gemeinsame Arbeitsgebiete" not in text:
+        return set()
+    abschnitt = text.split("## Gemeinsame Arbeitsgebiete", 1)[1].split("\n## ", 1)[0]
+    frei = set()
+    for zeile in abschnitt.splitlines():
+        teile = [t.strip() for t in zeile.strip().strip("|").split("|")]
+        if len(teile) >= 3 and teile[0] not in ("Arbeitsgebiet", "") and not set(teile[0]) <= set("-"):
+            frei.add(teile[0])
+    return frei
 
 
 def gruppengroessen():
@@ -88,6 +104,10 @@ def main():
     team_html = (ROOT / "output" / "team.html").read_text(encoding="utf-8")
     tl_html = (ROOT / "output" / "teamleitung.html").read_text(encoding="utf-8")
     text = sichtbarer_text(team_html)
+    # Die einfache Teamseite zeigt zusätzlich frage und vorhaben_rueckblick: Datenschutz gilt für beide Seiten
+    einfach = ROOT / "output" / "team-einfach.html"
+    if einfach.exists():
+        text += " " + sichtbarer_text(einfach.read_text(encoding="utf-8"))
     kuerzel, namen = team()
     nummern, sektionen = abschnitte(team_html)
 
@@ -324,7 +344,7 @@ def main():
         if z is None:
             continue
         beleg = ROOT / z.get("beleg", "")
-        if z.get("quelle") != "/puls-entscheiden" or not beleg.is_file():
+        if z.get("quelle") not in ("/puls-entscheiden", "Report") or not beleg.is_file():
             ok = False
             probleme.append(f"R{r['runde']}: Quelle oder Beleg fehlt")
         elif z["text"] not in beleg.read_text(encoding="utf-8"):
@@ -334,6 +354,8 @@ def main():
             ok = False
             probleme.append(f"R{r['runde']}: Zielvorschlag stillschweigend übernommen")
         for v in r["vorschlaege"]:
+            if z.get("quelle") == "Report" and v.get("entscheidung") is None:
+                continue  # vereinfachter Ablauf: Entscheidung je Vorschlag freiwillig
             if v["entscheidung"] not in ENTSCHEIDUNGEN or not v.get("begruendung_team"):
                 ok = False
                 probleme.append(f"R{r['runde']} {v['id']}: Entscheidung ohne Team-Begründung")
