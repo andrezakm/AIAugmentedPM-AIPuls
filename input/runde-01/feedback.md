@@ -4,9 +4,11 @@ Datum: 2026-09-07 · Sprint-Planung, 20 Minuten · alle acht anwesend · Notizen
 
 ## Zu den Vorschlägen
 
-- **Einen offenen AI-Kanal eröffnen:** Alle dafür. DEV1 startet den Kanal heute. Kein Zwang zu posten.
-- **Eine Teamregel zu Daten auf einer Seite:** Dafür. PM1 und DEV2 schreiben bis zur nächsten Retro einen Entwurf aus der bestehenden Firmenvorgabe. Was dort nicht steht, sammeln sie als offene Fragen.
-- **Eine Pairing-Stunde pro Woche:** Gute Idee, aber zu viel auf einmal. Zurückgestellt bis zur nächsten Runde.
+- **Einen offenen AI-Kanal eröffnen:** angenommen. Alle dafür, kein Zwang zu posten.
+  Notiz: DEV1 startet den Kanal heute.
+- **Eine Teamregel zu Daten auf einer Seite:** angenommen. Zwei Personen schreiben bis zur nächsten Retro einen Entwurf, offene Fragen werden gesammelt.
+  Notiz: PM1 und DEV2 schreiben ihn aus der bestehenden Firmenvorgabe.
+- **Eine Pairing-Stunde pro Woche:** zurückgestellt. Gute Idee, aber zu viel auf einmal.
 
 ## Zum Ziel
 

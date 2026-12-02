@@ -2,7 +2,7 @@
 
 `/puls-runde` legt diese Datei als `input/runde-NN/feedback.md` an und setzt Vorschläge und Zielvorschlag ein. Die Teamleitung ergänzt sie im Gespräch mit dem Team, 15 bis 20 Minuten. `/puls-entscheiden` liest sie.
 
-Vorschläge mit ihrem Titel nennen, so wie sie auf der Team-Seite stehen. Das Ziel als Zitat, wörtlich so, wie das Team es beschlossen hat. Begründungen ohne Namen: Sie erscheinen auf der Team-Seite.
+Vorschläge mit ihrem Titel nennen, so wie sie auf der Team-Seite stehen. Das Ziel als Zitat, wörtlich so, wie das Team es beschlossen hat. Die Begründung direkt hinter der Entscheidung erscheint wörtlich auf der Team-Seite: ohne Namen, ohne Kürzel, ohne Rollen mit nur einer Person. Wer was übernimmt, gehört in eine Zeile „Notiz:“ darunter. Sie erscheint nicht auf der Seite. Korrekturen kommen als Nachtrag mit Datum ans Ende, das Original bleibt stehen.
 
 ```
 # Feedback des Teams zu Runde NN
@@ -11,8 +11,13 @@ Datum: JJJJ-MM-TT · Anlass, Dauer · anwesend: x von y · Notizen: Kürzel
 
 ## Zu den Vorschlägen
 
-- **<Titel des Vorschlags>:** angenommen | abgelehnt | zurückgestellt. Begründung.
+- **<Titel des Vorschlags>:** angenommen | abgelehnt | zurückgestellt. Begründung für die Seite.
+  Notiz: Wer was übernimmt (erscheint nicht auf der Seite).
 - …
+
+## Zum Blick von außen
+
+- Greift das Team einen der drei Vorschläge auf? Wenn ja, welchen, mit Titel. Er wird damit nicht automatisch zum Vorschlag des Systems, kann aber in der nächsten Runde einer werden.
 
 ## Zum Ziel
 

@@ -329,6 +329,21 @@
             "runde": 2
           }
         ]
+      },
+      {
+        "id": "P2-5",
+        "thema": "Die geteilten Beispiele passen nicht zu jeder Arbeit",
+        "nennungen": 1,
+        "personen": 1,
+        "gruppen": {},
+        "belege": [
+          {
+            "quelle": "retro-slot",
+            "person": "DS",
+            "zitat": "Die Beispiele sind fast alle Code. Für mich ist da wenig dabei.",
+            "runde": 2
+          }
+        ]
       }
     ],
     "funktioniert": [
@@ -538,21 +553,6 @@
             "runde": 2
           }
         ]
-      },
-      {
-        "id": "W2-2",
-        "thema": "Beispiele für Arbeit außerhalb von Code",
-        "nennungen": 1,
-        "personen": 1,
-        "gruppen": {},
-        "belege": [
-          {
-            "quelle": "retro-slot",
-            "person": "DS",
-            "zitat": "Die Beispiele sind fast alle Code. Für mich ist da wenig dabei.",
-            "runde": 2
-          }
-        ]
       }
     ]
   },
@@ -560,13 +560,13 @@
   "hypothesen": [
     {
       "id": "H2-1",
-      "beobachtung": "6 von 9 Beispielen im Kanal kommen aus der Entwicklung. Im Retro-Slot fällt der Satz, die Beispiele seien fast alle Code.",
-      "hypothese": "Für Arbeit außerhalb von Code fehlen passende Beispiele. Das könnte erklären, warum von dort wenige Beispiele kommen.",
-      "pruefung": "In den Pairing-Stunden gezielt Abläufe für Arbeit außerhalb von Code zeigen und in Runde 3 zählen, aus welchen Gruppen Beispiele kommen."
+      "beobachtung": "6 von 9 Beispielen im Kanal betreffen Code. Eine Person sagt, für ihre Arbeit sei wenig dabei.",
+      "hypothese": "Für Arbeit ohne Code fehlen passende Beispiele.",
+      "pruefung": "In den Pairing-Stunden auch Abläufe ohne Code zeigen und in Runde 3 zählen, wie viele geteilte Beispiele Code betreffen und wie viele nicht."
     },
     {
       "id": "H2-2",
-      "beobachtung": "Zuversicht steht bei 3,0, gemessen erstmals mit dem Stimmungs-Check. Eine Person nennt das Review von erzeugtem Code dreimal als Problem. Eine andere beschreibt einen vergessenen Rollback, der noch rechtzeitig auffiel.",
+      "beobachtung": "Zuversicht steht bei 3,0, gemessen erstmals mit dem Stimmungs-Check. Eine Person beschreibt in drei Quellen, dass das Review von erzeugtem Code viel Zeit kostet. Eine andere beschreibt einen vergessenen Rollback, der noch rechtzeitig auffiel.",
       "hypothese": "Ein Teil der gewonnenen Zeit geht im Review verloren, weil es keine gemeinsame Art gibt, erzeugten Code zu prüfen.",
       "pruefung": "Eine kurze Review-Checkliste ausprobieren und in Runde 3 zählen, wie oft das Review als Problem genannt wird und von wie vielen Personen."
     },
@@ -648,8 +648,8 @@
     }
   ],
   "zielvorschlag": {
-    "text": "Das Ziel beibehalten und ergänzen: Jede Rolle hat mindestens einen Ablauf mit AI, der im Alltag funktioniert.",
-    "begruendung": "Der Entwurf der Teamregel klärt viele Datenfragen, drei liegen bei der zuständigen Stelle. Im Kanal sieht man, wer was ausprobiert. Offen ist, dass zwei Drittel der geteilten Beispiele aus der Entwicklung kommen."
+    "text": "Das Ziel beibehalten und ergänzen: Jede Gruppe hat mindestens einen Ablauf mit AI, der im Alltag funktioniert.",
+    "begruendung": "Der Entwurf der Teamregel klärt viele Datenfragen, drei liegen bei der zuständigen Stelle. Im Kanal sieht man, wer was ausprobiert. Offen ist, dass zwei Drittel der geteilten Beispiele Code betreffen."
   },
   "tldr": [
     {
@@ -680,16 +680,58 @@
       "vermutung": false
     },
     {
-      "satz": "Zwei Drittel der geteilten Beispiele kommen aus der Entwicklung. Vermutlich fehlen passende Beispiele für andere Arbeit.",
+      "satz": "Was funktioniert, ist vor allem, Code und Fehlermeldungen erklären zu lassen. Das beschreiben drei Personen.",
+      "grundlage": [
+        "F2-1"
+      ],
+      "vermutung": false
+    },
+    {
+      "satz": "Zwei Drittel der geteilten Beispiele betreffen Code. Vermutlich fehlen passende Beispiele für andere Arbeit.",
       "grundlage": [
         "H2-1",
-        "W2-2"
+        "P2-5"
       ],
       "vermutung": true
     }
   ],
+  "blick_von_aussen": [
+    {
+      "titel": "Offene Fragen sichtbar mitführen",
+      "was": "Ihr könntet eine kurze Liste offener Fragen anlegen, in der unbeantwortete Fragen aus dem Kanal und die Fragen an die zuständige Stelle stehen. Im Retro-Slot schaut ihr zwei Minuten darauf, was inzwischen beantwortet ist und wer eine offene Frage übernimmt.",
+      "warum": "Von außen fällt auf, dass gerade die Erlaubnis-Fragen offen geblieben sind, während andere Fragen im Kanal eine Antwort bekamen. Dazu liegen drei Datenfragen noch bei der zuständigen Stelle. Die Annahme ist, dass solche Fragen leicht untergehen, wenn sie an keiner Stelle gemeinsam im Blick sind, und dass ein Teil der verbleibenden Unklarheit an ihnen hängt.",
+      "grundlage": [
+        "H2-3",
+        "F2-7",
+        "P2-1",
+        "P1-4",
+        "klarheit"
+      ]
+    },
+    {
+      "titel": "Im Retro-Slot erzählen, was nicht geklappt hat",
+      "was": "Ihr könntet im Retro-Slot fünf Minuten dafür reservieren, dass erzählt wird, was mit AI nicht funktioniert hat, mündlich, freiwillig und ohne Vorgabe. Was davon hilfreich ist, darf jemand danach im Kanal teilen, muss es aber nicht.",
+      "warum": "Das feste Format für den Kanal hat das Team abgelehnt, damit der Kanal locker bleibt. Anders als dort geht es hier um einen Gesprächsmoment ohne Format und außerhalb des Kanals. Seit Runde 1 gibt es den Wunsch, ausprobieren zu dürfen, auch wenn etwas nicht klappt, und die Sorge, dabei etwas falsch zu machen. Im Kanal sind bisher vor allem gelungene Beispiele zu sehen.",
+      "grundlage": [
+        "W1-3",
+        "S1-3",
+        "V2-3",
+        "H1-2",
+        "austausch"
+      ]
+    },
+    {
+      "titel": "Gemeinsam über den Stimmungs-Check sprechen",
+      "was": "Ihr könntet im Retro-Slot kurz und gemeinsam besprechen, was das Antworten auf den Stimmungs-Check leichter machen würde, etwa Zeitpunkt oder Länge. Niemand wird einzeln angesprochen oder erinnert.",
+      "warum": "Beim Stimmungs-Check sind 31 von 80 möglichen Antworten eingegangen, also weniger als die Hälfte, und davon 12 mit Text. Die Zuversicht dieser Runde stützt sich damit auf einen kleinen Ausschnitt. Ob das an der Form des Checks liegt oder an etwas anderem, lässt sich von außen nicht sagen. Das Team kann es selbst klären.",
+      "grundlage": [
+        "zuversicht",
+        "H2-2"
+      ]
+    }
+  ],
   "ziel": {
-    "text": "Bis Anfang Oktober weiß jede und jeder im Team, was mit welchen Daten erlaubt ist. Und wir sehen voneinander, wer was ausprobiert. Neu: Jede Rolle hat mindestens einen Ablauf mit AI, der im Alltag funktioniert.",
+    "text": "Bis Anfang Oktober weiß jede und jeder im Team, was mit welchen Daten erlaubt ist. Und wir sehen voneinander, wer was ausprobiert. Neu: Jede Gruppe hat mindestens einen Ablauf mit AI, der im Alltag funktioniert.",
     "entschieden_am": "2026-09-21",
     "quelle": "/puls-entscheiden",
     "beleg": "input/runde-02/feedback.md",

@@ -165,7 +165,7 @@
     "probleme": [
       {
         "id": "P3-1",
-        "thema": "Für einen Teil der Aufgaben im Team passen die bekannten Abläufe noch nicht",
+        "thema": "Für einzelne Aufgaben fehlt noch ein passender Ablauf (betrifft eine Person, deshalb nicht genauer beschrieben)",
         "nennungen": 1,
         "personen": 1,
         "gruppen": {},
@@ -228,7 +228,7 @@
       {
         "id": "F3-1",
         "thema": "Die Review-Checkliste für erzeugten Code",
-        "nennungen": 6,
+        "nennungen": 5,
         "personen": 4,
         "gruppen": {},
         "belege": [
@@ -270,12 +270,14 @@
             "quelle": "retro-slot",
             "person": "DEV3",
             "zitat": "Mit der Checkliste fühle ich mich sicherer.",
+            "ereignis": "bugfix",
             "runde": 3
           },
           {
             "quelle": "kanal",
             "person": "DEV3",
             "zitat": "Zum ersten Mal Claude Code für einen ganzen Bugfix genutzt, mit der Checkliste reviewt.",
+            "ereignis": "bugfix",
             "runde": 3
           },
           {
@@ -433,7 +435,7 @@
       },
       {
         "id": "F3-6",
-        "thema": "Kurze Texte in mehreren Varianten entwerfen",
+        "thema": "Kurze Texte entwerfen lassen",
         "nennungen": 1,
         "personen": 1,
         "gruppen": {},
@@ -473,7 +475,7 @@
     "wuensche": [
       {
         "id": "W3-1",
-        "thema": "Passende Beispiele für diese Aufgaben, auch von außerhalb des Teams",
+        "thema": "Passende Beispiele für diese Aufgaben",
         "nennungen": 1,
         "personen": 1,
         "gruppen": {},
@@ -482,21 +484,6 @@
             "quelle": "retro-slot",
             "person": "DS",
             "zitat": "Für Design braucht es eigene Beispiele. Vielleicht von außerhalb des Teams.",
-            "runde": 3
-          }
-        ]
-      },
-      {
-        "id": "W3-2",
-        "thema": "Wiederkehrende Abläufe als eigene Skills",
-        "nennungen": 1,
-        "personen": 1,
-        "gruppen": {},
-        "belege": [
-          {
-            "quelle": "kanal",
-            "person": "DEV2",
-            "zitat": "Lohnt es sich, für die Checkliste einen eigenen Skill zu bauen?",
             "runde": 3
           }
         ]
@@ -527,13 +514,13 @@
       "id": "H3-2",
       "beobachtung": "Der Rücklauf des Stimmungs-Checks sinkt von 39 auf 30 Prozent. Eine Person sagt im Retro-Slot, der Check nerve nicht, werde aber vergessen.",
       "hypothese": "Gestützt auf die Aussage einer Person: Der Check wird eher vergessen als abgelehnt.",
-      "pruefung": "Im Retro-Slot anonym auf Zetteln fragen: Wenn du den Check auslässt, warum? (vergessen · will nicht · anderes). Ohne Erinnerung, ohne Namen."
+      "pruefung": "Nur weiter zählen. Das Team hat entschieden, den Rücklauf nicht im Retro-Slot anzusprechen. Die Hypothese bleibt deshalb offen."
     },
     {
       "id": "H3-3",
-      "beobachtung": "Eine Art kurzer Texte gelingt. Bei anderen Texten und bei Varianten für einen Teil der Aufgaben ist noch viel Nacharbeit nötig, und es wird nach Beispielen gefragt.",
+      "beobachtung": "Kurze Texte gelingen. Für andere Texte ist noch viel Nacharbeit nötig, für einzelne Aufgaben ist noch kein Ablauf gefunden. Das betrifft eine Person.",
       "hypothese": "Für diese Aufgaben fehlt noch ein passender Ablauf.",
-      "pruefung": "Den ersten Ablauf-Steckbrief für diese Aufgaben schreiben und in Runde 4 zählen, ob er genutzt wird."
+      "pruefung": "In der gemeinsamen Stunde aus dem Vorschlag „Beispiele von außen holen“ einen Ablauf ausprobieren und im Retro-Slot fragen, ob er passt."
     },
     {
       "id": "H3-4",
@@ -594,9 +581,9 @@
     {
       "id": "V3-2",
       "titel": "Beispiele von außen holen",
-      "beschreibung": "Zwei Beispiele aus einer internen Community der Firma holen und im Kanal teilen. Kommen keine, probiert das Team in einer gemeinsamen Stunde selbst Varianten aus.",
+      "beschreibung": "Zwei Beispiele aus einer internen Community der Firma holen und im Kanal teilen. Kommen keine, probiert das Team in einer gemeinsamen Stunde selbst einen Ablauf aus.",
       "kriterium": "austausch",
-      "annahme": "Für einen Teil der Arbeit im Team gibt es keine Vergleichsbeispiele. Beispiele von außen können die Lücke füllen.",
+      "annahme": "Wo im Team noch kein Beispiel passt, können Beispiele von außen helfen.",
       "einflussbereich": "Fragen in einer internen Community braucht keine Freigabe.",
       "entscheidung": "angenommen",
       "begruendung_team": "Zwei Beispiele aus einer internen Community, geteilt im Kanal."
@@ -613,12 +600,12 @@
     }
   ],
   "zielvorschlag": {
-    "text": "Das bisherige Ziel ist weitgehend erreicht. Neu: Bis Mitte November hat jede Rolle einen aufgeschriebenen Ablauf mit AI, den andere übernehmen können.",
+    "text": "Das bisherige Ziel ist weitgehend erreicht. Neu: Bis Mitte November hat jede Gruppe einen aufgeschriebenen Ablauf mit AI, den andere übernehmen können.",
     "begruendung": "Die Teamregel ist fertig, im Kanal sieht man, wer was ausprobiert, und für die meisten Aufgaben gibt es einen Ablauf. Für einen Teil fehlt er noch."
   },
   "tldr": [
     {
-      "satz": "Das Gewicht verschiebt sich zu dem, was funktioniert: keine Sorgen, zwei Probleme, sieben Themen unter „Was funktioniert“. Die meisten Nennungen haben die Review-Checkliste und die Pairing-Stunden.",
+      "satz": "In dieser Runde stehen keine Sorgen und zwei Probleme sieben Themen unter „Was funktioniert“ gegenüber. Die meisten Nennungen haben die Review-Checkliste und die Pairing-Stunden.",
       "grundlage": [
         "F3-1",
         "F3-2",
@@ -633,7 +620,7 @@
       "vermutung": false
     },
     {
-      "satz": "Was wirkt, wird geteilt: die Checkliste, Abläufe aus den Pairing-Stunden und Anweisungen im Team-Ordner. Die Datenfragen sind geklärt, die Teamregel ist fertig.",
+      "satz": "Was wirkt, wird geteilt: die Checkliste, Abläufe aus den Pairing-Stunden und Anweisungen im Team-Ordner. Die Nutzung steigt so stark wie in keiner Runde zuvor, und die Datenfragen sind geklärt.",
       "grundlage": [
         "F3-1",
         "F3-2",
@@ -641,12 +628,13 @@
         "F3-3",
         "V2-1",
         "V2-2",
+        "nutzung",
         "klarheit"
       ],
       "vermutung": false
     },
     {
-      "satz": "Offen bleibt ein Teil der Aufgaben im Team, für den die bekannten Abläufe noch nicht passen.",
+      "satz": "Offen bleibt: Für einzelne Aufgaben fehlt noch ein passender Ablauf.",
       "grundlage": [
         "P3-1",
         "W3-1",
@@ -671,8 +659,47 @@
       "vermutung": false
     }
   ],
+  "blick_von_aussen": [
+    {
+      "titel": "Einen Steckbrief ohne Hilfe nachmachen",
+      "was": "Ihr könntet jeden fertigen Ablauf-Steckbrief von jemandem aus einer anderen Gruppe nachmachen lassen, allein und ohne Rückfrage. Danach notiert diese Person in zwei Sätzen, an welcher Stelle sie hängen geblieben ist, und die Gruppe ergänzt den Steckbrief.",
+      "warum": "Der Steckbrief ist angenommen, euer Ziel verlangt aber Abläufe, die andere übernehmen können. Ob das gelingt, zeigt sich erst, wenn jemand ihn ohne Hilfe nutzt. Bisher hat sich Wissen vor allem dort weitergegeben, wo jemand daneben saß. Das legen die Pairing-Stunden nahe, nach denen ein Ablauf selbst weiter genutzt wird. Der Unterschied zum Steckbrief selbst: Er wird hier an jemandem geprüft, der den Ablauf nicht kennt.",
+      "grundlage": [
+        "V3-1",
+        "F3-2",
+        "V2-1",
+        "W2-1"
+      ]
+    },
+    {
+      "titel": "Vor dem nächsten Schritt festhalten, woran ihr Wirkung erkennt",
+      "was": "Ihr könntet bei jedem Vorschlag, den ihr annehmt, in der Sprint-Planung einen Satz aufschreiben: Woran würden wir in zwei Wochen merken, dass er geholfen hat? Im nächsten Retro-Slot lest ihr den Satz vor, bevor ihr auf die Zahlen schaut.",
+      "warum": "Was ihr beschließt, setzt ihr verlässlich um. Weil oft mehreres gleichzeitig kommt, bleibt aber offen, was gewirkt hat. Das war in Runde 2 beim Anstieg der Klarheit so und ist es jetzt bei der Zuversicht. Ein vorher aufgeschriebener Satz ersetzt keine Messung, macht aber sichtbar, ob eure eigene Erwartung eingetroffen ist.",
+      "grundlage": [
+        "H3-1",
+        "V1-2",
+        "V2-1",
+        "V2-2",
+        "V3-1",
+        "V3-2",
+        "zuversicht"
+      ]
+    },
+    {
+      "titel": "Einen gemeinsamen Ausprobier-Block in den Sprint legen",
+      "was": "Ihr könntet einmal im Sprint einen festen Block von etwa einer Stunde in den Kalender legen, in dem alle, die wollen, gleichzeitig etwas Neues mit AI ausprobieren. Ausdrücklich ist dabei auch erlaubt, dass es nicht klappt. Am Ende stehen zehn Minuten, in denen erzählt wird, was passiert ist, auch das Misslungene.",
+      "warum": "Der Wunsch nach Zeit zum Ausprobieren, auch wenn etwas nicht klappt, steht seit Runde 1 im Raum. In dieser Runde ist wenig Zeit wieder als Problem genannt. Die Vorschläge, die ihr angenommen habt, waren freiwillig und leicht, und ein Block ohne Pflicht zum Ergebnis passt zu dieser Linie. Er unterscheidet sich von der gemeinsamen Stunde aus „Beispiele von außen holen“: Er hängt nicht davon ab, ob Beispiele kommen, und hat kein festes Thema.",
+      "grundlage": [
+        "P3-2",
+        "W1-3",
+        "S1-3",
+        "V1-3",
+        "V3-2"
+      ]
+    }
+  ],
   "ziel": {
-    "text": "Bis Mitte November hat jede Rolle einen aufgeschriebenen Ablauf mit AI, den andere übernehmen können. Wir fangen dort an, wo noch keiner läuft.",
+    "text": "Bis Mitte November hat jede Gruppe einen aufgeschriebenen Ablauf mit AI, den andere übernehmen können. Wir fangen dort an, wo noch keiner läuft.",
     "entschieden_am": "2026-10-06",
     "quelle": "/puls-entscheiden",
     "beleg": "input/runde-03/feedback.md",

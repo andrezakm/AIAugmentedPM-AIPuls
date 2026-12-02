@@ -77,10 +77,11 @@ Rollen mit nur einer Person erscheinen auf der Team-Seite nicht einzeln. Sie wer
 | AK-13 | Eine Teamleitung, die das Repo zum ersten Mal öffnet, kommt mit der README in einer Runde bis zur fertigen Seite. | G |
 | AK-14 | Beide Seiten beginnen direkt unter dem Kopf mit dem Monitoring: je Kriterium eine Trendkurve über alle Runden, mit Wert je Runde. Eine Runde ohne Messung erscheint als Lücke, nicht als Null. Die Kurven hängen nicht von der gewählten Runde ab. | S + G |
 | AK-15 | Unter dem Monitoring steht für die gewählte Runde eine Zusammenfassung mit zwei bis fünf Sätzen. Jeder Satz verweist auf Themen, Hypothesen, Vorschläge oder Kriterien derselben Runde, die es gibt. Kein Satz behauptet mehr, als seine Verweise tragen. Vermutungen sind gekennzeichnet. | S + G |
+| AK-16 | Nach Zusammenfassung und Ziel, vor Fortschritt und Stimmung, steht für jede Runde der Blick von außen: genau drei Vorschläge mit Titel, was, warum und gültiger Grundlage. Sie stammen vom Agenten `teamentwickler`, der nur liest, was auf der Team-Seite steht. Kein Vorschlag wiederholt einen Vorschlag des Systems derselben Runde. Jeder liegt im Einflussbereich des Teams und deutet nicht über seine Grundlage hinaus. | S + G |
 
 ## 6 · Änderungen beim Bau
 
-Stand: Iteration 2, 2. Dezember 2026.
+Stand: Iteration 3, 2. Dezember 2026.
 
 | Änderung | Warum |
 |---|---|
@@ -96,5 +97,10 @@ Stand: Iteration 2, 2. Dezember 2026.
 | Iteration 2: Gruppen zählen Personen, nicht Nennungen, und stehen nur ab drei Personen und wenn keine Gruppe vollständig ist. `pruefen.py` rechnet nach. | Befund des Prüfers Auswertung: Nennungen je Gruppe ergaben ein falsches „3 von 3“, und aus Gruppen- und Personenzahl ließ sich auf Einzelne schließen (`docs/pruefberichte/iteration-1-pruefung.md`). |
 | Iteration 2: Belege tragen ein Feld `ereignis`. Dieselbe Sache derselben Person in mehreren Quellen ist eine Nennung. | Regel 8 stand schon da, wurde aber nicht gezählt. Die Reihenfolge der Themen hing an Mehrfachzählungen. |
 | Iteration 2: Regel 7 gilt auch für Ziel und Team-Begründungen. `/puls-entscheiden` bittet sonst um eine neue Formulierung. | Das Ziel „Design zuerst“ machte zusammen mit den Themen eine Person erkennbar. |
-| Iteration 2: Die Gruppentabelle zur Nutzung bleibt auf der Team-Seite. | B-03 verlangt, Unterschiede nach Rollen erkennbar zu machen. Die Werte stehen in fester Reihenfolge, ohne Rangfolge und ohne Wertung (Regel 4). Einzelne bleiben durch die Regel für gleiche Werte geschützt. |
+| Iteration 2: Die Gruppentabelle zur Nutzung bleibt auf der Team-Seite. | B-03 verlangt, Unterschiede nach Rollen erkennbar zu machen. Die Werte stehen in fester Reihenfolge, ohne Rangfolge und ohne Wertung (Regel 4). Beide Prüfer halten das für nicht tragfähig. Offen als Frage an die Kohorte (Making-of). |
 | Iteration 2: Die Zusammenfassung zeigt auf der Team-Seite unter jedem Satz die Titel ihrer Grundlage, auf der Teamleitungs-Seite die IDs. | Ein Teammitglied konnte einen Satz sonst keinem Thema zuordnen. |
+| Iteration 3: Die Spalte „Skills oder Claude Code“ je Gruppe entfällt. Bei Themen stehen auf der Team-Seite keine Gruppen mehr. | Beide Prüfer: Aus „nicht ausgewiesen“ und dem Teamwert ließ sich der Wert jeder Person zurückrechnen, und „Code-Thema, Gruppe Weitere 1“ war eine Person. In einem Team mit acht Personen schützt eine Gruppenzahl zu wenig (`docs/pruefberichte/iteration-2-pruefung.md`). |
+| Iteration 3: Begründungen stehen wörtlich im Feedback, Details zu Personen in einer Zeile „Notiz:“. `pruefen.py` prüft das. | Die Begründungen waren beim Eintragen still umformuliert worden. |
+| Iteration 3: Ziele und Zielvorschläge beziehen sich auf Gruppen, nicht auf Rollen. | Drei Rollen haben nur eine Person. Ein Ziel je Rolle lässt sich nur über Aussagen zu Einzelnen bewerten. |
+| Iteration 3: Ein Thema, das sich nur genauer beschreiben ließe, wenn man eine Person erkennt, sagt das offen. | Immer neue Umschreibungen haben die Spur nicht verwischt, nur das Thema unverständlich gemacht. |
+| F-04: Agent `teamentwickler` mit eigener Sicht über `scripts/ohne_belege.py`. | Im ersten Lauf hat der Agent trotz Verbot Inhalte aus Zitaten übernommen. Was er nicht sehen darf, bekommt er jetzt nicht. |

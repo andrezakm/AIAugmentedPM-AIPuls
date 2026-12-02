@@ -95,3 +95,4 @@ Quelle: Feedback von Markus zum ersten Entwurf, 2. Dezember 2026.
 | F-01 | Ganz oben auf der Seite, vor allem anderen, steht ein Monitoring der Werte über die Zeit: je Kriterium eine Trendkurve über alle Runden. | klar |
 | F-02 | Die Qualitätskriterien, die kein Skript prüfen kann, prüfen Prüf-Agenten. Sie stehen vor dem nächsten Bauschritt bereit, damit jede Iteration gleich geprüft wird. | klar |
 | F-03 | Unter dem Monitoring steht für jede Runde eine kurze Zusammenfassung (TLDR) des Agenten zu den wichtigsten Entwicklungen, vor allem qualitativ. Jeder Satz verweist auf seine Grundlage, Vermutungen sind als solche gekennzeichnet (vereinbar mit D-01, D-02). | klar |
+| F-04 | Vor den Details jeder Runde stehen drei Vorschläge, was das Team tun könnte. Sie kommen von einem eigenen Agenten, der als Teamentwickler von außen auf die Runde schaut. | klar |

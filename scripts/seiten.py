@@ -132,6 +132,14 @@ footer{margin-top:40px;border-top:2px solid var(--ink);padding-top:12px;font-fam
 .kurve text.achse{fill:var(--mute);font-size:10px}
 .kurve .wahl{fill:var(--soft);opacity:0}.kurve .wahl.on{opacity:1}
 .legende{font-family:var(--mono);font-size:10.5px;color:var(--mute);margin-top:8px}
+.blick{margin:0 0 28px}
+.blick .ideen{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:10px}
+.blick .idee{border:1px solid var(--rule);padding:14px 16px;background:var(--paper)}
+.blick .idee h3{margin:0 0 8px;font-family:var(--sans);font-size:17px;font-weight:600;letter-spacing:0;text-transform:none;line-height:1.3}
+.blick .idee .klein{font-family:var(--sans);font-size:13.5px;color:var(--ink)}
+.blick .idee p{margin:0 0 8px}
+.blick .grund-t{font-size:12px;color:var(--mute);margin:0}
+@media (max-width:860px){.blick .ideen{grid-template-columns:1fr}}
 .tldr{border-left:4px solid var(--ink);padding:4px 0 4px 16px;margin:0 0 24px}
 .tldr .eyebrow{margin-bottom:6px}
 .tldr ul{margin:0;padding-left:18px;font-size:16px;line-height:1.5}
@@ -188,8 +196,8 @@ def karte(key, k):
             + f'<div class="bar"><i style="width:{(k["wert"] - 1) / 4 * 100:.0f}%"></i></div><ul>{belege}</ul></div>')
 
 
-LEGENDE = ('<p class="legende">Nennungen · Personen · Personen je Gruppe. Mehrere Nennungen einer Person zum selben Ereignis zählen einmal. '
-           'Gruppen stehen nur dabei, wenn mindestens drei Personen ein Thema nennen und keine Gruppe vollständig vertreten ist.</p>')
+LEGENDE = ('<p class="legende">Nennungen · Personen. Mehrere Nennungen einer Person zum selben Ereignis zählen einmal. '
+           'Gruppen stehen bei den Themen nicht: In einem Team dieser Größe ließe sich aus Gruppe und Thema zu oft auf Einzelne schließen.</p>')
 
 
 def themen(liste, detail):
@@ -198,7 +206,7 @@ def themen(liste, detail):
     out = ['<ul class="themen">']
     for t in liste:
         teile = [f'{t["nennungen"]}×', f'{t["personen"]} ' + ("Person" if t["personen"] == 1 else "Personen")]
-        if t["gruppen"]:
+        if detail and t["gruppen"]:
             teile.append(", ".join(f"{g} {n}" for g, n in t["gruppen"].items()))
         zeile = f'{e(t["thema"])} <span class="c">{e(" · ".join(teile))}</span>'
         if detail:
@@ -214,21 +222,20 @@ def gruppentabelle(r):
     kanal = (r.get("kanal") or {}).get("beispiele_nach_gruppe", {})
     if not ng:
         return ""
-    def tief(v):
-        n, alle = v["skills_oder_claude_code"], v["personen"]
-        return "nicht ausgewiesen*" if n in (0, alle) else f"{n} von {alle}"
     zeilen = "".join(
         f'<tr><td data-label="Gruppe">{e(g)} ({v["personen"]})</td><td data-label="Aktive Tage im Mittel">{zahl(v["aktive_tage_mittel"])} von 10</td>'
-        f'<td data-label="Skills oder Claude Code">{tief(v)}</td><td data-label="Beispiele im Kanal">{kanal.get(g, "–") if kanal else "–"}</td></tr>'
+        f'<td data-label="Beispiele im Kanal">{kanal.get(g, "–") if kanal else "–"}</td></tr>'
         for g, v in ng.items())
     return ('<h3>Nach Gruppen</h3><div class="tbl"><table class="karten-mobil"><thead><tr><th>Gruppe</th><th>Aktive Tage im Mittel</th>'
-            '<th>Skills oder Claude Code</th><th>Beispiele im Kanal</th></tr></thead>'
+            '<th>Beispiele im Kanal</th></tr></thead>'
             f'<tbody>{zeilen}</tbody></table></div>'
             '<p class="klein">Gruppen in fester Reihenfolge, nicht nach Werten geordnet. Einzelne Personen erscheinen nie. '
-            '* Haben alle in einer Gruppe denselben Wert, wäre jeder Einzelwert erkennbar. Dann steht er nicht hier.</p>')
+            'Ob jemand Skills oder Claude Code nutzt, steht nur für das ganze Team: Je Gruppe ließe es sich zusammen mit dem Teamwert auf Einzelne zurückrechnen.</p>')
 
 
 def wirkung(v, naechste):
+    if v["entscheidung"] in ("abgelehnt", "zurückgestellt"):
+        return f'nicht angegangen ({v["entscheidung"]})'
     if naechste is None:
         return "wird in der nächsten Runde geprüft"
     for x in naechste["rueckblick"]:
@@ -254,15 +261,16 @@ def titel_zu(r):
 
 
 def grundlage_lesbar(r, ids, namen):
-    """Titel der Grundlage. Drei oder mehr Themen aus einem Raster werden zu „Raster: n Themen“ zusammengefasst."""
+    """Titel der Grundlage. Mehr als vier Themen aus einem Raster werden zu „Raster: n Themen“ zusammengefasst."""
     je_raster = {key: [t["id"] for t in liste if t["id"] in ids] for key, liste in r["raster"].items()}
     teile, erledigt = [], set()
     for g in ids:
         if g in erledigt:
             continue
         key = next((k for k, v in je_raster.items() if g in v), None)
-        if key and len(je_raster[key]) >= 3:
-            teile.append(f'{RASTER[key]}: {len(je_raster[key])} Themen')
+        if key and len(je_raster[key]) > 4:
+            alle_im_raster = len(je_raster[key]) == len(r["raster"][key])
+            teile.append(f'{RASTER[key]}: {"alle " if alle_im_raster else ""}{len(je_raster[key])} Themen')
             erledigt.update(je_raster[key])
         else:
             teile.append(namen.get(g, g))
@@ -289,6 +297,25 @@ def tldr_html(r, detail):
             f'Zusammenfassung des Agenten. Unter jedem Satz steht, worauf er beruht.</div><ul>{li}</ul></div>')
 
 
+def blick_html(r, alle, detail):
+    """Drei Vorschläge des Agenten teamentwickler, vor den Details der Runde."""
+    bv = r.get("blick_von_aussen") or []
+    if not bv:
+        return '<div class="blick" data-blick="0"><div class="eyebrow">Blick von außen</div><p class="leer">Noch keine Vorschläge.</p></div>'
+    namen = {}
+    for x in alle[: alle.index(r) + 1]:
+        namen.update(titel_zu(x))
+    karten = ""
+    for b in bv:
+        grund = ", ".join(b["grundlage"]) if detail else " · ".join(grundlage_lesbar(r, b["grundlage"], namen))
+        karten += (f'<div class="idee"><h3>{e(b["titel"])}</h3><p>{e(b["was"])}</p>'
+                   f'<p class="klein"><b>Warum</b> {e(b["warum"])}</p><p class="grund-t">Grundlage: {e(grund)}</p></div>')
+    return (f'<div class="blick" data-blick="{len(bv)}"><div class="eyebrow">Blick von außen · drei Ideen, was ihr tun könntet</div>'
+            '<p class="klein">Von einem Agenten, der als Teamentwickler von außen auf diese Runde schaut. Er sieht nur, was auf dieser Seite steht. '
+            'Anders als die Vorschläge unten sind die Ideen kein Teil der Entscheidung. Das Team kann eine aufgreifen.</p>'
+            f'<div class="ideen">{karten}</div></div>')
+
+
 def runde_html(r, alle, detail):
     i = alle.index(r)
     naechste = alle[i + 1] if i + 1 < len(alle) else None
@@ -303,6 +330,8 @@ def runde_html(r, alle, detail):
                      f'<div class="meta">{e(ZIELVORSCHLAG.get(z["aus_zielvorschlag"], z["aus_zielvorschlag"]))} · {e(VORZIEL.get(z["vorziel"], z["vorziel"]))}</div></div>')
     else:
         teile.append('<div class="ziel" data-ziel-quelle="offen"><div class="eyebrow">Ziel</div><div class="t">Noch nicht entschieden. Das Team gibt zuerst Feedback.</div></div>')
+
+    teile.append(blick_html(r, alle, detail))
 
     # Fortschritt
     funkt = r["raster"]["funktioniert"]

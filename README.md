@@ -13,6 +13,7 @@ Erfassen ──► Auswerten ──► Vorschlagen ──► Feedback ──► 
 ```
 
 - **Monitoring zuerst:** Ganz oben je Kriterium eine Trendkurve über alle Runden, darunter eine kurze Zusammenfassung der gewählten Runde.
+- **Blick von außen:** Vor den Details drei Vorschläge, was das Team tun könnte, von einem eigenen Agenten, der als Teamentwickler von außen auf die Runde schaut. Er sieht nur, was auf der Team-Seite steht.
 - **Zwei Ebenen:** Fortschritt (Nutzung, Austausch, was funktioniert, was gelöst ist) und Stimmung (Zuversicht, Klarheit, Sorgen, Probleme, Wünsche).
 - **Zwei Seiten:** `output/team.html` für alle, ohne Namen und Zitate. `output/teamleitung.html` mit Belegen, nur für die Teamleitung.
 - **Das Team entscheidet.** Das System schlägt vor, das Team setzt Ziel und Status.
@@ -43,7 +44,7 @@ Erfassen ──► Auswerten ──► Vorschlagen ──► Feedback ──► 
 | 4 | Claude | `/puls-entscheiden NN` trägt Entscheidungen und Ziel ein und baut die Seiten. |
 | 5 | Teamleitung | `python3 scripts/pruefen.py`, dann `output/team.html` mit dem Team teilen. |
 
-Fragen zwischendurch: `/puls-frage`, zum Beispiel „Warum ist Klarheit gestiegen?“. Jede Frage landet in `fragen.md`. Was jemand nachfragen muss, war auf der Seite nicht klar genug. Claude Code läuft im Repo der Teamleitung, und dort liegen auch die Rohdaten. Fragen aus dem Team stellt deshalb die Teamleitung im Team-Modus von `/puls-frage`. Wer das Repo selbst öffnen soll, bekommt eine Kopie ohne `input/`, ohne `auswertung.md` und ohne `output/teamleitung.html`.
+Fragen zwischendurch: `/puls-frage`, zum Beispiel „Warum ist Klarheit gestiegen?“. Jede Frage landet in `fragen.md`. Was jemand nachfragen muss, war auf der Seite nicht klar genug. Claude Code läuft im Repo der Teamleitung, und dort liegen auch die Rohdaten. Fragen aus dem Team stellt deshalb die Teamleitung im Team-Modus von `/puls-frage`. Eine Kopie des Repos für das Team gibt es nicht: Auch `runden/*/runde.json` enthält Kürzel und Zitate.
 
 ### Von Hand
 
@@ -74,11 +75,11 @@ Beide liefern ein Urteil je Kriterium und Befunde mit Fundstelle. Die Berichte a
 | `input/runde-NN/` | Rohdaten einer Runde |
 | `runden/runde-NN/` | `zahlen.json` (Skript), `runde.json` (Auswertung), `auswertung.md` (lesbar) |
 | `.claude/skills/` | `puls-start`, `puls-runde`, `puls-entscheiden`, `puls-frage` |
-| `.claude/agents/` | `pruefer-auswertung`, `pruefer-nutzung` |
-| `scripts/` | `zaehlen.py`, `seiten.py`, `pruefen.py` |
+| `.claude/agents/` | `teamentwickler` (Blick von außen), `pruefer-auswertung`, `pruefer-nutzung` |
+| `scripts/` | `zaehlen.py`, `seiten.py`, `pruefen.py`, `ohne_belege.py` (Sicht für den Blick von außen) |
 | `output/` | Die beiden Seiten |
 | `docs/` | Anforderungen, Entscheidungen, Spezifikation, Prüfberichte, Making-of |
 
 ## Datenschutz
 
-Die Team-Seite enthält keine Namen, keine Kürzel und keine wörtlichen Zitate. Rollen mit nur einer Person erscheinen nur in Gruppen. Die Nutzung erscheint nur für Gruppen, nie für Personen. Haben alle in einer Gruppe denselben Wert, wird er nicht ausgewiesen, weil sonst jeder Einzelwert bekannt wäre. Bei Themen stehen Gruppen erst ab drei Personen. Rollen mit nur einer Person nennt das System nie, auch nicht im Ziel des Teams. Andere Kanäle, Direktnachrichten und E-Mails fließen nie ein. Für ein echtes Team: `input/`, `runden/` und `output/` nicht in ein öffentliches Repo committen.
+Die Team-Seite enthält keine Namen, keine Kürzel und keine wörtlichen Zitate. Rollen mit nur einer Person erscheinen nur in Gruppen. Die Nutzung erscheint nur für Gruppen, nie für Personen. Haben alle in einer Gruppe denselben Wert, wird er nicht ausgewiesen, weil sonst jeder Einzelwert bekannt wäre. Bei Themen stehen keine Gruppen, und ob jemand Skills nutzt, steht nur für das ganze Team. Rollen mit nur einer Person nennt das System nie, auch nicht im Ziel des Teams. Andere Kanäle, Direktnachrichten und E-Mails fließen nie ein. Für ein echtes Team: `input/`, `runden/` und `output/` nicht in ein öffentliches Repo committen.

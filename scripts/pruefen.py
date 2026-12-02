@@ -149,9 +149,12 @@ def main():
                     probleme.append(f'{t["id"]}: {t["nennungen"]}/{t["personen"]}/{t["gruppen"]} statt {len(ereignisse)}/{len(personen)}/{soll}')
     melde("AK-07", not probleme, "Nennungen zählen Ereignisse, Personen sind verschieden, Gruppen nur ab drei Personen und nie vollständig"
           if not probleme else "; ".join(probleme[:4]))
-    gleich = re.findall(r'data-label="Skills oder Claude Code">(\d+) von (\d+)<', team_html)
-    gleich = [f"{a} von {b}" for a, b in gleich if a == "0" or a == b]
-    melde("AK-02", not gleich, "Kein Gruppenwert, der für alle in der Gruppe gleich ist" if not gleich else f"Gruppenwerte verraten Einzelne: {gleich}")
+    gruppennamen = list(gruppengroessen()["gruppen"])
+    meta = re.findall(r'<span class="c">([^<]*)</span>', team_html)
+    verraeterisch = [m for m in meta if any(g in m for g in gruppennamen)]
+    verraeterisch += ["Skills oder Claude Code je Gruppe"] if 'data-label="Skills oder Claude Code"' in team_html else []
+    melde("AK-02", not verraeterisch, "Keine Gruppen an Themen, keine Ja-Nein-Werte je Gruppe, die sich zurückrechnen lassen"
+          if not verraeterisch else f"Gruppenangaben auf der Team-Seite: {verraeterisch[:3]}")
 
     # AK-14: Monitoring zuerst
     nach_kopf = team_html.split("</header>", 1)[1].lstrip()
@@ -184,6 +187,26 @@ def main():
         if f'data-tldr="{len(tl)}"' not in sek or sek.find('class="tldr"') > sek.find('class="ziel"'):
             probleme.append(f"R{r['runde']}: Zusammenfassung nicht oben in der Runde")
     melde("AK-15", not probleme, "Jede Runde hat 2 bis 5 Sätze, jeder mit gültiger Grundlage, oben in der Runde" if not probleme else "; ".join(probleme))
+
+    # AK-16: Blick von außen
+    probleme, frueher = [], set()
+    for r, sek in zip(runden, sektionen):
+        ids = {t["id"] for liste in r["raster"].values() for t in liste} | {h["id"] for h in r["hypothesen"]} \
+            | {v["id"] for v in r["vorschlaege"]} | {x["vorschlag"] for x in r["rueckblick"]} | set(KRITERIEN)
+        frueher |= ids
+        bv = r.get("blick_von_aussen") or []
+        if len(bv) != 3:
+            probleme.append(f"R{r['runde']}: {len(bv)} statt 3 Vorschläge")
+        titel = {v["titel"].lower() for v in r["vorschlaege"]}
+        for b in bv:
+            if not all(b.get(k) for k in ("titel", "was", "warum", "grundlage")) or any(g not in frueher for g in b["grundlage"]):
+                probleme.append(f"R{r['runde']}: Felder oder Grundlage ungültig bei „{b.get('titel', '')[:30]}“")
+            if b.get("titel", "").lower() in titel:
+                probleme.append(f"R{r['runde']}: wiederholt Vorschlag „{b['titel']}“")
+        z, bl, eb = sek.find('class="ziel"'), sek.find(f'class="blick" data-blick="{len(bv)}"'), sek.find('class="ebenen"')
+        if not (0 <= z < bl < eb):
+            probleme.append(f"R{r['runde']}: Blick von außen nicht zwischen Ziel und Details")
+    melde("AK-16", not probleme, "Jede Runde hat drei Vorschläge von außen mit gültiger Grundlage, vor den Details" if not probleme else "; ".join(probleme))
 
     # AK-03 (Skript-Teil): keine Rangfolge
     rang = [m for p in RANKING for m in re.findall(p, sichtbarer_text(team_html) + sichtbarer_text(tl_html))]
@@ -281,7 +304,10 @@ def main():
             if v["entscheidung"] not in ENTSCHEIDUNGEN or not v.get("begruendung_team"):
                 ok = False
                 probleme.append(f"R{r['runde']} {v['id']}: Entscheidung ohne Team-Begründung")
-    melde("AK-09", ok, "Jedes Ziel steht wörtlich im Team-Feedback, jede Entscheidung hat eine Begründung" if ok else "; ".join(probleme))
+            elif beleg.is_file() and v["begruendung_team"] not in beleg.read_text(encoding="utf-8"):
+                ok = False
+                probleme.append(f"R{r['runde']} {v['id']}: Begründung steht nicht wörtlich im Feedback")
+    melde("AK-09", ok, "Ziel und Begründungen stehen wörtlich im Team-Feedback" if ok else "; ".join(probleme))
 
     return ausgabe()
 
@@ -290,7 +316,7 @@ def ausgabe():
     breite = max(len(t) for _, _, t in ergebnisse)
     for ak, ok, t in ergebnisse:
         print(f"{'grün' if ok else 'ROT '}  {ak}  {t}")
-    print("\nVom Prüf-Agenten zu prüfen: AK-03 (Rest), AK-07 (Inhalt), AK-11, AK-15 (Inhalt) → pruefer-auswertung · AK-10, AK-13, AK-14 (Lesbarkeit) → pruefer-nutzung")
+    print("\nVom Prüf-Agenten zu prüfen: AK-03 (Rest), AK-07 (Inhalt), AK-11, AK-15 und AK-16 (Inhalt) → pruefer-auswertung · AK-10, AK-13, AK-14 (Lesbarkeit) → pruefer-nutzung")
     rot = [ak for ak, ok, _ in ergebnisse if not ok]
     print(f"\n{len(ergebnisse) - len(rot)} von {len(ergebnisse)} Prüfungen grün." + (f" Rot: {', '.join(sorted(set(rot)))}" if rot else ""))
     return 1 if rot else 0

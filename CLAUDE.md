@@ -25,8 +25,10 @@ Diese Regeln gelten für jeden Skill. Sie sind wichtiger als eine flüssige Ausw
    - Rollen mit nur einer Person werden nie genannt, auch nicht als Arbeitsgebiet („Design“, wenn es nur eine Designerin gibt).
    - Das gilt auch für Ziel und Begründungen des Teams, denn sie stehen auf der Team-Seite. Nennt das Team eine solche Rolle, bittet `/puls-entscheiden` um eine andere Formulierung.
    - Haben alle Personen einer Gruppe denselben Wert (0 von 3, 3 von 3), wird er für diese Gruppe nicht ausgewiesen.
-   - Gruppen zählen Personen, nicht Nennungen. Zu einem Thema stehen Gruppen nur, wenn es von mindestens drei Personen kommt und keine Gruppe vollständig vertreten ist. Sonst ließe sich aus Gruppenzahl und Personenzahl auf Einzelne schließen.
-   - Eine Hypothese stellt keine einzelne Gruppe heraus und verknüpft keine Gruppe mit einer Quelle, aus der nur wenige Personen stammen (etwa die Interviews).
+   - Bei Themen nennt die Team-Seite keine Gruppen. In einem kleinen Team führen Gruppe und Thema zusammen zu oft auf Einzelne (Code-Thema in einer Gruppe, in der nur eine Person Code schreibt). Die Teamleitungs-Seite zeigt die Personen je Gruppe.
+   - Ja-Nein-Werte (etwa: nutzt Skills) stehen nur für das ganze Team, nicht je Gruppe. Zusammen mit dem Teamwert ließen sie sich auf Einzelne zurückrechnen, auch wenn einzelne Zellen unterdrückt sind.
+   - Ist ein Thema nur von einer Person und ließe es sich mit genauerer Beschreibung zuordnen, sag das offen („betrifft eine Person, deshalb nicht genauer beschrieben“), statt es zu umschreiben.
+   - Eine Hypothese oder Zusammenfassung stellt keine einzelne Gruppe heraus und vergleicht keine Gruppen. Zählt sie Beispiele, dann nach Art der Aufgabe, nicht nach Gruppe. Sie verknüpft keine Gruppe mit einer Quelle, aus der nur wenige Personen stammen (etwa die Interviews).
 8. **Zählen ehrlich halten.** Mehrere Nennungen derselben Person zum selben Ereignis oder zum selben Anliegen in einer Runde sind eine Nennung (Feld `ereignis` im Beleg). Ein Zitat gehört nur dann in ein Raster, wenn es dort hineinpasst: Eine Frage ist kein Wunsch, eine Annahme („hätte geholfen“) ist keine Nutzung. Jedes Thema nennt, von wie vielen Personen es kommt. „Gelöst“ nur mit einem Beleg, dass das Thema nicht mehr besteht, und ohne Gegenbeleg in derselben Runde. Eine Verbesserung ist kein „gelöst“.
 
 ## Ablauf einer Runde
@@ -41,7 +43,7 @@ Einmalig vorher: `/puls-start`. Fragen zwischendurch: `/puls-frage`.
 |---|---|
 | `context/` | Team, Kriterien. Ändert nur die Teamleitung. |
 | `vorlagen/` | Startumfrage, Interviewleitfaden, Retro-Slot, Stimmungs-Check, Kanal, Nutzung, Feedback. |
-| `input/runde-NN/` | Rohdaten einer Runde. Wird nie verändert, außer beim Verschlagworten des Kanal-Exports. Der Unterordner `vorbereitung/` (Fragebögen, Nachricht ans Team) wird nicht ausgewertet. |
+| `input/runde-NN/` | Rohdaten einer Runde. Wird nie verändert, außer beim Verschlagworten des Kanal-Exports und in `feedback.md`, das die Teamleitung ergänzt (Korrekturen als datierter Nachtrag, das Original bleibt). Der Unterordner `vorbereitung/` (Fragebögen, Nachricht ans Team) wird nicht ausgewertet. |
 | `runden/runde-NN/` | `zahlen.json` (Skript), `runde.json` (Auswertung, einzige Quelle für die Seiten), `auswertung.md` (lesbar). |
 | `output/` | `team.html` für alle, `teamleitung.html` nur für die Teamleitung. |
 | `fragen.md` | Protokoll aller Fragen an `/puls-frage`. |
