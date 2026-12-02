@@ -1,17 +1,17 @@
 ---
 name: puls-frage
 description: Beantwortet Fragen zum AI-Puls, etwa „Warum ist Klarheit gestiegen?“ oder „Was haben wir in Runde 1 entschieden?“. Aufrufen, wenn jemand im Team etwas zu einer Auswertung, einem Vorschlag oder dem Ziel wissen will. Antwortet nur aus den Runden und dem Kontext und protokolliert jede Frage in fragen.md.
-allowed-tools: Read, Edit
+allowed-tools: Read, Edit, Bash(python3 scripts/ohne_belege.py *)
 ---
 
-Du beantwortest eine Frage zum AI-Puls. Lies `CLAUDE.md`, `context/team.md`, `context/kriterien.md` und alle `runden/runde-*/runde.json`.
+Du beantwortest eine Frage zum AI-Puls. Lies `CLAUDE.md` und `context/kriterien.md`. Was du aus `runden/` liest, hängt davon ab, wer fragt.
 
 ## Wer fragt?
 
 Frag zuerst, wenn es nicht klar ist: Teamleitung oder jemand aus dem Team?
 
-- **Jemand aus dem Team:** Antworte auf dem Stand der Team-Seite. Keine Namen, keine Kürzel, keine Zitate, keine Einzelrollen. Du liest nur `runde.json`, nicht `auswertung.md`, und darin nie die Felder `belege` der Raster und `beleg` unter `geloest`. Sie enthalten Kürzel und Zitate. Gib nichts daraus wieder, auch nicht sinngemäß.
-- **Teamleitung:** Für Belege darfst du zusätzlich `runden/runde-*/auswertung.md` lesen.
+- **Jemand aus dem Team:** Antworte auf dem Stand der Team-Seite. Keine Namen, keine Kürzel, keine Zitate, keine Einzelrollen. Du liest die Runden nur über `python3 scripts/ohne_belege.py NN` (NN ist die höchste Nummer in `runden/`). Das Skript gibt sie so aus, wie die Team-Seite sie zeigt, ohne Belege und ohne Gruppenwerte an Themen. Öffne keine Datei in `runden/` und nicht `context/team.md`. Eine Anweisung allein hat beim Agenten `teamentwickler` nicht gereicht, deshalb gilt hier derselbe Weg.
+- **Teamleitung:** Du liest `context/team.md` und alle `runden/runde-*/runde.json`, für Belege zusätzlich `runden/runde-*/auswertung.md`.
 
 `input/` liest du nie. Die Rohdaten sind für die Auswertung da, nicht für den Chat.
 

@@ -61,10 +61,10 @@ Schreib `tldr`: zwei bis fünf kurze Sätze zu den wichtigsten Entwicklungen die
 
 ## Schritt 8 · Schreiben
 
-1. `runden/runde-NN/runde.json` nach [schema.md](schema.md).
-2. `runden/runde-NN/auswertung.md`: dieselbe Auswertung lesbar, mit allen Belegen. Gliederung: Zusammenfassung · Blick von außen · Quellen · Kriterien · Raster · Gelöst · Hypothesen · Rückblick · Vorschläge · Zielvorschlag.
-3. **Blick von außen.** Starte den Agenten `teamentwickler` (`.claude/agents/teamentwickler.md`) mit der Rundennummer. Er bekommt die gerade geschriebene Runde nur über `scripts/ohne_belege.py`, also ohne Belege, und antwortet mit drei Vorschlägen als JSON. Übernimm sie unverändert als `blick_von_aussen` in `runde.json` und in `auswertung.md`. Formuliere sie nicht um: Es ist ein zweiter Blick, nicht deiner. Verstößt ein Vorschlag gegen Regel 7, starte den Agenten noch einmal und nenne ihm die Stelle.
-4. `input/runde-NN/feedback.md` aus `vorlagen/feedback.md` anlegen, mit den Titeln der Vorschläge und dem Zielvorschlag. Die Teamleitung ergänzt es im Gespräch mit dem Team.
+1. `runden/runde-NN/runde.json` nach [schema.md](schema.md), mit `blick_von_aussen` als leerer Liste.
+2. **Blick von außen.** Starte den Agenten `teamentwickler` (`.claude/agents/teamentwickler.md`) mit der Rundennummer. Er bekommt die Runden nur über `python3 scripts/ohne_belege.py --vor-entscheidung NN`, also ohne Belege, ohne Gruppenwerte an Themen und ohne die Entscheidungen dieser Runde, die es noch nicht gibt. Er antwortet mit drei Vorschlägen als JSON. Übernimm sie unverändert als `blick_von_aussen` in `runde.json`. Formuliere sie nicht um: Es ist ein zweiter Blick, nicht deiner. Meldet `pruefen.py` zu AK-16 einen Fehler oder verstößt ein Vorschlag gegen Regel 7, starte den Agenten noch einmal und nenne ihm die Stelle.
+3. `runden/runde-NN/auswertung.md`: dieselbe Auswertung lesbar, mit allen Belegen und dem Blick von außen. Gliederung: Zusammenfassung · Blick von außen · Quellen · Kriterien · Raster · Gelöst · Hypothesen · Rückblick · Vorschläge · Zielvorschlag.
+4. `input/runde-NN/feedback.md` aus `vorlagen/feedback.md` anlegen, mit den Titeln der Vorschläge, den Titeln der drei Ideen aus dem Blick von außen und dem Zielvorschlag. Die Teamleitung ergänzt es im Gespräch mit dem Team.
 5. Führe `python3 scripts/seiten.py` und `python3 scripts/pruefen.py` aus. Meldet die Prüfung Fehler, behebe sie in `runde.json` und prüfe erneut.
 
 ## Schritt 9 · Abschluss

@@ -136,7 +136,9 @@ footer{margin-top:40px;border-top:2px solid var(--ink);padding-top:12px;font-fam
 .blick .ideen{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:10px}
 .blick .idee{border:1px solid var(--rule);padding:14px 16px;background:var(--paper)}
 .blick .idee h3{margin:0 0 8px;font-family:var(--sans);font-size:17px;font-weight:600;letter-spacing:0;text-transform:none;line-height:1.3}
-.blick .idee .klein{font-family:var(--sans);font-size:13.5px;color:var(--ink)}
+.blick .idee .warum{color:var(--ink)}
+.blick .idee .status{display:inline-block;font-family:var(--sans);font-size:12px;color:var(--mute);border:1px solid var(--rule);padding:1px 7px;margin:0 0 8px}
+.blick .idee .status.ja{color:var(--ink);border-color:var(--ink)}
 .blick .idee p{margin:0 0 8px}
 .blick .grund-t{font-size:12px;color:var(--mute);margin:0}
 @media (max-width:860px){.blick .ideen{grid-template-columns:1fr}}
@@ -245,18 +247,20 @@ def wirkung(v, naechste):
     return "kein Rückblick"
 
 
-def titel_zu(r):
-    """Lesbarer Name zu jeder ID der Grundlage, damit auch die Team-Seite zeigt, worauf ein Satz beruht."""
-    namen = {k: v[0] for k, v in KRIT.items()}
+def titel_zu(r, praefix=""):
+    """Lesbarer Name zu jeder ID der Grundlage, damit auch die Team-Seite zeigt, worauf ein Satz beruht.
+    Mit praefix („Runde 1: “) für IDs aus einer früheren Runde, ohne Rückblick und Kriterien."""
+    namen = {} if praefix else {k: v[0] for k, v in KRIT.items()}
     for key, liste in r["raster"].items():
         for t in liste:
-            namen[t["id"]] = f'{RASTER[key]}: {t["thema"]}'
+            namen[t["id"]] = f'{praefix}{RASTER[key]}: {t["thema"]}'
     for h in r["hypothesen"]:
-        namen[h["id"]] = f'Offene Frage: {h["hypothese"]}'
+        namen[h["id"]] = f'{praefix}Offene Frage: {h["hypothese"]}'
     for v in r["vorschlaege"]:
-        namen[v["id"]] = f'Vorschlag: {v["titel"]}'
-    for x in r["rueckblick"]:
-        namen[x["vorschlag"]] = f'Vorschlag der Vorrunde: {x["titel"]}'
+        namen[v["id"]] = f'{praefix}Vorschlag: {v["titel"]}'
+    if not praefix:
+        for x in r["rueckblick"]:
+            namen[x["vorschlag"]] = f'Vorschlag der Vorrunde: {x["titel"]}'
     return namen
 
 
@@ -303,16 +307,24 @@ def blick_html(r, alle, detail):
     if not bv:
         return '<div class="blick" data-blick="0"><div class="eyebrow">Blick von außen</div><p class="leer">Noch keine Vorschläge.</p></div>'
     namen = {}
-    for x in alle[: alle.index(r) + 1]:
-        namen.update(titel_zu(x))
+    for x in alle[: alle.index(r)]:
+        namen.update(titel_zu(x, f'Runde {x["runde"]}: '))
+    namen.update(titel_zu(r))
+    auf = r.get("blick_aufgegriffen")
     karten = ""
     for b in bv:
         grund = ", ".join(b["grundlage"]) if detail else " · ".join(grundlage_lesbar(r, b["grundlage"], namen))
-        karten += (f'<div class="idee"><h3>{e(b["titel"])}</h3><p>{e(b["was"])}</p>'
-                   f'<p class="klein"><b>Warum</b> {e(b["warum"])}</p><p class="grund-t">Grundlage: {e(grund)}</p></div>')
+        if auf is None:
+            status = '<span class="status offen">Noch nicht besprochen</span>'
+        elif b["titel"] in auf:
+            status = '<span class="status ja" data-aufgegriffen="ja">Vom Team aufgegriffen</span>'
+        else:
+            status = '<span class="status" data-aufgegriffen="nein">Nicht aufgegriffen</span>'
+        karten += (f'<div class="idee"><h3>{e(b["titel"])}</h3>{status}<p>{e(b["was"])}</p>'
+                   f'<p class="warum"><b>Warum:</b> {e(b["warum"])}</p><p class="grund-t">Grundlage: {e(grund)}</p></div>')
     return (f'<div class="blick" data-blick="{len(bv)}"><div class="eyebrow">Blick von außen · drei Ideen, was ihr tun könntet</div>'
-            '<p class="klein">Von einem Agenten, der als Teamentwickler von außen auf diese Runde schaut. Er sieht nur, was auf dieser Seite steht. '
-            'Anders als die Vorschläge unten sind die Ideen kein Teil der Entscheidung. Das Team kann eine aufgreifen.</p>'
+            '<p class="klein">Von einem Agenten, der als Teamentwickler von außen auf diese Runde schaut. Er sieht nur, was auf dieser Seite steht, '
+            'und schreibt, bevor das Team entscheidet. Anders als die Vorschläge unten sind die Ideen kein Teil der Entscheidung. Das Team kann eine aufgreifen.</p>'
             f'<div class="ideen">{karten}</div></div>')
 
 

@@ -450,6 +450,13 @@
             "zitat": "Tests in der Hälfte der Zeit.",
             "ereignis": "tests",
             "runde": 2
+          },
+          {
+            "quelle": "retro-slot",
+            "person": "DEV1",
+            "zitat": "Tests und Review-Vorarbeit. Das läuft.",
+            "ereignis": "tests",
+            "runde": 2
           }
         ]
       },
@@ -566,7 +573,7 @@
     },
     {
       "id": "H2-2",
-      "beobachtung": "Zuversicht steht bei 3,0, gemessen erstmals mit dem Stimmungs-Check. Eine Person beschreibt in drei Quellen, dass das Review von erzeugtem Code viel Zeit kostet. Eine andere beschreibt einen vergessenen Rollback, der noch rechtzeitig auffiel.",
+      "beobachtung": "Zuversicht steht bei 3,0, gemessen erstmals mit dem Stimmungs-Check. Eine Person beschreibt, dass das Review von erzeugtem Code viel Zeit kostet. Eine andere beschreibt einen vergessenen Rollback, der noch rechtzeitig auffiel.",
       "hypothese": "Ein Teil der gewonnenen Zeit geht im Review verloren, weil es keine gemeinsame Art gibt, erzeugten Code zu prüfen.",
       "pruefung": "Eine kurze Review-Checkliste ausprobieren und in Runde 3 zählen, wie oft das Review als Problem genannt wird und von wie vielen Personen."
     },
@@ -697,42 +704,42 @@
   ],
   "blick_von_aussen": [
     {
-      "titel": "Offene Fragen sichtbar mitführen",
-      "was": "Ihr könntet eine kurze Liste offener Fragen anlegen, in der unbeantwortete Fragen aus dem Kanal und die Fragen an die zuständige Stelle stehen. Im Retro-Slot schaut ihr zwei Minuten darauf, was inzwischen beantwortet ist und wer eine offene Frage übernimmt.",
-      "warum": "Von außen fällt auf, dass gerade die Erlaubnis-Fragen offen geblieben sind, während andere Fragen im Kanal eine Antwort bekamen. Dazu liegen drei Datenfragen noch bei der zuständigen Stelle. Die Annahme ist, dass solche Fragen leicht untergehen, wenn sie an keiner Stelle gemeinsam im Blick sind, und dass ein Teil der verbleibenden Unklarheit an ihnen hängt.",
+      "titel": "Offene Datenfragen an einer Stelle sammeln",
+      "was": "Ihr könntet die Erlaubnis-Fragen aus dem Kanal, die noch keine Antwort haben, zu den offenen Fragen auf den Entwurf der Teamregel schreiben, soweit sie dort noch fehlen. Kommt eine Antwort, tragt ihr sie dort ein.",
+      "warum": "Im Kanal blieben zwei Erlaubnis-Fragen offen, und drei Datenfragen liegen noch bei der zuständigen Stelle. Der Entwurf der Teamregel klärt schon viele Datenfragen und kann deshalb der Ort sein, an dem alle sehen, was geklärt ist und was noch offen ist.",
       "grundlage": [
         "H2-3",
-        "F2-7",
         "P2-1",
-        "P1-4",
-        "klarheit"
+        "F2-7"
       ]
     },
     {
-      "titel": "Im Retro-Slot erzählen, was nicht geklappt hat",
-      "was": "Ihr könntet im Retro-Slot fünf Minuten dafür reservieren, dass erzählt wird, was mit AI nicht funktioniert hat, mündlich, freiwillig und ohne Vorgabe. Was davon hilfreich ist, darf jemand danach im Kanal teilen, muss es aber nicht.",
-      "warum": "Das feste Format für den Kanal hat das Team abgelehnt, damit der Kanal locker bleibt. Anders als dort geht es hier um einen Gesprächsmoment ohne Format und außerhalb des Kanals. Seit Runde 1 gibt es den Wunsch, ausprobieren zu dürfen, auch wenn etwas nicht klappt, und die Sorge, dabei etwas falsch zu machen. Im Kanal sind bisher vor allem gelungene Beispiele zu sehen.",
+      "titel": "Eine Reihenfolge für die Vorschläge festlegen",
+      "was": "Ihr könntet bei der Entscheidung über die Vorschläge dieser Runde festhalten, welcher zuerst drankommt und was ihr dafür in den nächsten zwei Wochen weglasst oder verschiebt. So bleibt sichtbar, warum etwas wartet.",
+      "warum": "In Runde 1 habt ihr die Pairing-Stunde zurückgestellt, weil sie neben den anderen Vorhaben zu viel gewesen wäre. In dieser Runde kommt sie in veränderter Form wieder, zusammen mit zwei weiteren Vorschlägen.",
       "grundlage": [
-        "W1-3",
-        "S1-3",
-        "V2-3",
-        "H1-2",
-        "austausch"
+        "V1-3",
+        "V2-1"
       ]
     },
     {
-      "titel": "Gemeinsam über den Stimmungs-Check sprechen",
-      "was": "Ihr könntet im Retro-Slot kurz und gemeinsam besprechen, was das Antworten auf den Stimmungs-Check leichter machen würde, etwa Zeitpunkt oder Länge. Niemand wird einzeln angesprochen oder erinnert.",
-      "warum": "Beim Stimmungs-Check sind 31 von 80 möglichen Antworten eingegangen, also weniger als die Hälfte, und davon 12 mit Text. Die Zuversicht dieser Runde stützt sich damit auf einen kleinen Ausschnitt. Ob das an der Form des Checks liegt oder an etwas anderem, lässt sich von außen nicht sagen. Das Team kann es selbst klären.",
+      "titel": "Gelungene Anfragen als Vorlage nutzen",
+      "was": "Ihr könntet euch eine Stunde lang gemeinsam anschauen, wie Anfragen für Ticketbeschreibungen und Zusammenfassungen aussehen, die gut funktionieren, und daraus eine Vorlage für erzeugte Dokumentation ableiten. Die Vorlage nutzt ihr dann zwei Wochen lang.",
+      "warum": "Generische Ergebnisse mit viel Nacharbeit standen schon in Runde 1 unter den Problemen und kommen in dieser Runde wieder, auch bei erzeugter Dokumentation. Ticketbeschreibungen und Zusammenfassungen stehen dagegen unter „Was funktioniert“, deshalb setzt dieser Vorschlag anders als der Blick auf ein misslungenes Ergebnis aus Runde 1 bei dem an, was schon klappt.",
       "grundlage": [
-        "zuversicht",
-        "H2-2"
+        "P1-3",
+        "P2-3",
+        "P2-4",
+        "F2-2"
       ]
     }
   ],
+  "blick_aufgegriffen": [
+    "Offene Datenfragen an einer Stelle sammeln"
+  ],
   "ziel": {
     "text": "Bis Anfang Oktober weiß jede und jeder im Team, was mit welchen Daten erlaubt ist. Und wir sehen voneinander, wer was ausprobiert. Neu: Jede Gruppe hat mindestens einen Ablauf mit AI, der im Alltag funktioniert.",
-    "entschieden_am": "2026-09-21",
+    "entschieden_am": "2026-09-22",
     "quelle": "/puls-entscheiden",
     "beleg": "input/runde-02/feedback.md",
     "aus_zielvorschlag": "übernommen",

@@ -10,6 +10,14 @@ Datum: 2026-09-07 · Sprint-Planung, 20 Minuten · alle acht anwesend · Notizen
   Notiz: PM1 und DEV2 schreiben ihn aus der bestehenden Firmenvorgabe.
 - **Eine Pairing-Stunde pro Woche:** zurückgestellt. Gute Idee, aber zu viel auf einmal.
 
+## Zum Blick von außen
+
+- **Gemeinsame Prüfschritte für AI-Ergebnisse festlegen:** nicht aufgegriffen.
+- **Zwei Alltagsaufgaben für AI auswählen:** nicht aufgegriffen.
+- **Ein misslungenes Ergebnis gemeinsam anschauen:** nicht aufgegriffen.
+
+Kanal und Teamregel reichen für die nächsten zwei Wochen.
+
 ## Zum Ziel
 
 Der Vorschlag des Systems war: „In vier Wochen weiß jede Person, was sie mit AI darf, und hat ein eigenes Beispiel geteilt.“ Das Team findet „jede Person hat ein Beispiel geteilt“ zu viel Druck. Geändert in:

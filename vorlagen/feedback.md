@@ -17,7 +17,11 @@ Datum: JJJJ-MM-TT · Anlass, Dauer · anwesend: x von y · Notizen: Kürzel
 
 ## Zum Blick von außen
 
-- Greift das Team einen der drei Vorschläge auf? Wenn ja, welchen, mit Titel. Er wird damit nicht automatisch zum Vorschlag des Systems, kann aber in der nächsten Runde einer werden.
+- **<Titel der Idee 1>:** aufgegriffen oder nicht aufgegriffen.
+- **<Titel der Idee 2>:** …
+- **<Titel der Idee 3>:** …
+
+Eine aufgegriffene Idee wird damit nicht automatisch zum Vorschlag des Systems. `/puls-entscheiden` vermerkt sie, die Seite zeigt es an der Idee, und der Agent sieht es in der nächsten Runde.
 
 ## Zum Ziel
 

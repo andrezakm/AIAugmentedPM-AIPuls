@@ -14,14 +14,14 @@ Zeitraum: 2026-08-24 bis 2026-09-04. Erstellt mit `/puls-runde`, Entscheidungen 
 
 Vom Agenten `teamentwickler`, unverändert übernommen.
 
-**Gemeinsam festhalten, wie AI-Ergebnisse geprüft werden** · Ihr könntet in einer Retro 20 Minuten lang sammeln, wie jede Person heute ein AI-Ergebnis prüft, bevor sie es weiterverwendet. Daraus könnten drei kurze Prüffragen entstehen, die ihr zwei Wochen lang ausprobiert.
-Warum: Die größte Sorge sind falsche oder erfundene Inhalte, und sie kommt auch von denen, die AI oft nutzen. Dazu passt der Wunsch nach einer gemeinsamen Art zu prüfen und die Nacharbeit an generischen Ergebnissen. Von außen sieht es so aus, als prüfe bisher jede Person für sich; das ist eine Annahme, die die Sammlung selbst bestätigen oder widerlegen würde. · Grundlage: S1-1, H1-1, W1-7, P1-3, S1-3
+**Gemeinsame Prüfschritte für AI-Ergebnisse festlegen** · Ihr könntet in einem Teammeeting zusammentragen, wie ihr Ergebnisse von AI heute prüft, und euch auf zwei oder drei Schritte einigen, die alle in den nächsten zwei Wochen ausprobieren. Danach schaut ihr gemeinsam, welche Schritte ihr behalten wollt.
+Warum: Die größte Sorge ist, dass falsche oder erfundene Inhalte in AI-Ergebnissen stecken, und unter den Wünschen steht eine gemeinsame Art, AI-Code zu prüfen. Unter „Was funktioniert“ steht bisher keine Vereinbarung dazu. · Grundlage: S1-1, W1-7
 
-**Eine wechselnde Ansprechperson für Fragen im Kanal vereinbaren** · Ihr könntet ausmachen, dass in jedem Sprint eine andere Person darauf achtet, dass Fragen im neuen AI-Kanal innerhalb eines Tages eine Antwort oder einen Hinweis bekommen, an wen sie gehen. Sie muss die Antwort nicht selbst wissen.
-Warum: Der Kanal ist beschlossen und bewusst ohne Pflicht zu posten. Das schafft einen Ort für Fragen, aber noch niemanden, der darauf achtet, dass sie nicht liegen bleiben. Zwei Personen vermissen eine feste Stelle für Fragen, eine weiß nicht, wen sie fragen kann. Die Rolle wechselt, damit sie nicht an einer Person hängt. · Grundlage: P1-4, W1-6, V1-1, H1-2
+**Zwei Alltagsaufgaben für AI auswählen** · Ihr könntet gemeinsam zwei oder drei wiederkehrende Aufgaben aus eurem Alltag auswählen, bei denen jede Person AI in den nächsten zwei Wochen bewusst ausprobiert. Was dabei herauskommt, besprecht ihr im nächsten Retro-Slot.
+Warum: Drei Personen nennen als Problem, dass unklar ist, wofür AI genutzt werden soll. Unter „Was funktioniert“ stehen schon Aufgaben wie Tests und Code verstehen, Texte und erste Entwürfe sowie Zusammenfassungen, an die ihr anknüpfen könnt. · Grundlage: P1-2, F1-1, F1-2, F1-3
 
-**Eine gemeinsame Ausprobier-Stunde mit eigenen Aufgaben** · Ihr könntet eine Stunde im Sprint festlegen, in der alle zur gleichen Zeit eine kleine Aufgabe aus der eigenen Arbeit mit AI versuchen, und danach zehn Minuten erzählen, was geklappt hat und was nicht. Anders als die zurückgestellte Pairing-Stunde zeigt dabei niemand einen fertigen Ablauf vor, und es ist ein einmaliger Termin statt einer wöchentlichen Verpflichtung.
-Warum: Die bekannten Beispiele drehen sich vor allem um Tests und Code, mehrere Personen wünschen sich Beispiele aus ihrem eigenen Alltag und Raum zum Ausprobieren, auch wenn etwas misslingt. Das Team hat die Pairing-Stunde als zu viel auf einmal zurückgestellt; eine einzelne gemeinsame Stunde ist kleiner und lässt sich nach zwei Wochen wieder verwerfen. · Grundlage: H1-3, W1-1, W1-3, W1-4, W1-5, F1-1, V1-3, nutzung
+**Ein misslungenes Ergebnis gemeinsam anschauen** · Ihr könntet in einem Teammeeting ein AI-Ergebnis ohne Kunden- oder Produktionsdaten anschauen, das viel Nacharbeit gebraucht hat, und gemeinsam überlegen, wie die Anfrage anders hätte lauten können. Wer ein solches Ergebnis mitbringt, entscheidet jede Person selbst.
+Warum: Zwei Personen nennen generische Ergebnisse mit viel Nacharbeit als Problem, und zwei wünschen sich Raum zum Ausprobieren, auch wenn etwas nicht klappt. Ein gemeinsamer Blick auf ein misslungenes Ergebnis greift beides auf. · Grundlage: P1-3, W1-3, S1-3
 
 ## Quellen
 
@@ -143,7 +143,7 @@ Prüfung: Im ersten Retro-Slot fragen, wie Ergebnisse von AI heute geprüft werd
 Hypothese: Im Team wird schon mehr ausprobiert, als sichtbar ist.
 Prüfung: Einen AI-Kanal eröffnen und in Runde 2 zählen, wie viele Beispiele geteilt werden. Im Retro-Slot zusätzlich fragen, was ausprobiert, aber nicht geteilt wurde.
 
-**H1-3** · Beobachtung: Was schon funktioniert, sind vor allem Tests und Code verstehen. Drei Personen wünschen sich Beispiele, die im eigenen Alltag funktionieren.
+**H1-3** · Beobachtung: Unter dem, was funktioniert, ist Code das größte Thema. Mehrere Personen wünschen sich Beispiele für die eigene Arbeit.
 Hypothese: Die bekannten Beispiele passen kaum zur Arbeit außerhalb der Entwicklung.
 Prüfung: Im Retro-Slot fragen, ob unter den geteilten Beispielen eines für die eigene Arbeit passt.
 

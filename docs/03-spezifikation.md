@@ -77,11 +77,11 @@ Rollen mit nur einer Person erscheinen auf der Team-Seite nicht einzeln. Sie wer
 | AK-13 | Eine Teamleitung, die das Repo zum ersten Mal öffnet, kommt mit der README in einer Runde bis zur fertigen Seite. | G |
 | AK-14 | Beide Seiten beginnen direkt unter dem Kopf mit dem Monitoring: je Kriterium eine Trendkurve über alle Runden, mit Wert je Runde. Eine Runde ohne Messung erscheint als Lücke, nicht als Null. Die Kurven hängen nicht von der gewählten Runde ab. | S + G |
 | AK-15 | Unter dem Monitoring steht für die gewählte Runde eine Zusammenfassung mit zwei bis fünf Sätzen. Jeder Satz verweist auf Themen, Hypothesen, Vorschläge oder Kriterien derselben Runde, die es gibt. Kein Satz behauptet mehr, als seine Verweise tragen. Vermutungen sind gekennzeichnet. | S + G |
-| AK-16 | Nach Zusammenfassung und Ziel, vor Fortschritt und Stimmung, steht für jede Runde der Blick von außen: genau drei Vorschläge mit Titel, was, warum und gültiger Grundlage. Sie stammen vom Agenten `teamentwickler`, der nur liest, was auf der Team-Seite steht. Kein Vorschlag wiederholt einen Vorschlag des Systems derselben Runde. Jeder liegt im Einflussbereich des Teams und deutet nicht über seine Grundlage hinaus. | S + G |
+| AK-16 | Nach Zusammenfassung und Ziel, vor Fortschritt und Stimmung, steht für jede Runde der Blick von außen: genau drei Vorschläge mit Titel, was, warum und gültiger Grundlage. Sie stammen vom Agenten `teamentwickler`, der nur liest, was auf der Team-Seite steht, und zwar vor der Entscheidung des Teams. `was` und `warum` haben je höchstens zwei Sätze. Kein Vorschlag wiederholt einen Vorschlag des Systems derselben Runde oder eine eigene frühere Idee. Grundlagen aus früheren Runden tragen auf der Seite die Rundenangabe. Jede Idee zeigt, ob das Team sie aufgegriffen hat. Jeder liegt im Einflussbereich des Teams und deutet nicht über seine Grundlage hinaus. | S + G |
 
 ## 6 · Änderungen beim Bau
 
-Stand: Iteration 3, 2. Dezember 2026.
+Stand: Iteration 4, 2. Dezember 2026.
 
 | Änderung | Warum |
 |---|---|
@@ -104,3 +104,8 @@ Stand: Iteration 3, 2. Dezember 2026.
 | Iteration 3: Ziele und Zielvorschläge beziehen sich auf Gruppen, nicht auf Rollen. | Drei Rollen haben nur eine Person. Ein Ziel je Rolle lässt sich nur über Aussagen zu Einzelnen bewerten. |
 | Iteration 3: Ein Thema, das sich nur genauer beschreiben ließe, wenn man eine Person erkennt, sagt das offen. | Immer neue Umschreibungen haben die Spur nicht verwischt, nur das Thema unverständlich gemacht. |
 | F-04: Agent `teamentwickler` mit eigener Sicht über `scripts/ohne_belege.py`. | Im ersten Lauf hat der Agent trotz Verbot Inhalte aus Zitaten übernommen. Was er nicht sehen darf, bekommt er jetzt nicht. |
+| Iteration 4: Der Agent `teamentwickler` läuft vor der Entscheidung und sieht sie nicht (`ohne_belege.py --vor-entscheidung`). `ohne_belege.py` entfernt auch Gruppenwerte an Themen und je Gruppe. `pruefen.py` prüft die Ausgabe. | Prüfer Auswertung: Die Blicke kannten Entscheidungen, die es zum vorgesehenen Zeitpunkt nicht gab, und das Skript gab mehr aus als die Team-Seite (`docs/pruefberichte/iteration-3-pruefung.md`). |
+| Iteration 4: `/puls-entscheiden` hält fest, welche Idee aus dem Blick von außen das Team aufgreift. Die Seite zeigt es, der Agent sieht seine früheren Ideen und wiederholt sie nicht stillschweigend. | Prüfer Nutzung: Der Abschnitt in der Vorlage blieb folgenlos, und eine Idee aus Runde 1 kam in Runde 3 fast gleich wieder. |
+| Iteration 4: Im Team-Modus liest `/puls-frage` die Runden nur über `ohne_belege.py`. | Derselbe Grund wie beim Agenten: Eine Anweisung allein reicht nicht. |
+| Iteration 4: `was` und `warum` im Blick von außen haben je höchstens zwei Sätze, `pruefen.py` zählt. Grundlagen aus früheren Runden tragen „Runde N:“. | Auf dem Handy war der Block drei Bildschirmhöhen lang, und Grundlagen aus Runde 1 standen in Runde 3 ohne Rundenangabe. |
+| Iteration 4: Die Beispieldaten in `input/` sind Testdaten und wurden beim Bau mehrfach angepasst, auch im Format der Feedback-Dateien. Die Git-Historie zeigt jede Änderung. Wo sich die Bedeutung einer Team-Entscheidung geändert hätte („jede Rolle“ → „jede Gruppe“), steht jetzt das Original mit datiertem Nachtrag. | Prüfer Auswertung: Die Ziele des Teams waren ohne Nachtrag umgeschrieben worden. Für ein echtes Team gilt: Das Original bleibt, Korrekturen kommen als Nachtrag. |

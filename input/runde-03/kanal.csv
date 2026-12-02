@@ -5,7 +5,7 @@ datum,kuerzel,typ,text
 2026-09-22,DEV3,antwort,"Läuft bei mir. Habe noch einen Abschnitt für Akzeptanzkriterien ergänzt."
 2026-09-23,DEV2,beispiel,"Review-Checkliste für AI-Code steht, neun Punkte. Liegt im Repo unter docs/."
 2026-09-23,DEV1,antwort,"Punkt 4, Rollback prüfen, hätte uns letzte Runde geholfen."
-2026-09-23,WS,antwort,"Kann ich die auch für meine Pull Requests nutzen?"
+2026-09-23,WS,frage,"Kann ich die auch für meine Pull Requests nutzen?"
 2026-09-23,DEV2,antwort,"Ja, genau dafür."
 2026-09-24,DS,beispiel,"Pairing mit DEV1: Texte für leere Zustände in drei Varianten erzeugt. Eine habe ich fast so übernommen."
 2026-09-24,PM1,antwort,"Die mittlere Variante ist super."

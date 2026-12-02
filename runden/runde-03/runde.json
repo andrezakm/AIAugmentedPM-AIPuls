@@ -104,7 +104,7 @@
       "belege": [
         {
           "quelle": "kanal",
-          "text": "12 Beispiele und 10 Antworten, 2,8 pro Person",
+          "text": "12 Beispiele und 9 Antworten, 2,6 pro Person",
           "runde": 3
         }
       ],
@@ -142,8 +142,8 @@
   "kanal": {
     "beitraege": 27,
     "beispiel": 12,
-    "antwort": 10,
-    "frage": 3,
+    "antwort": 9,
+    "frage": 4,
     "frage-erlaubnis": 0,
     "sonstiges": 2,
     "beispiele_nach_gruppe": {
@@ -227,75 +227,13 @@
     "funktioniert": [
       {
         "id": "F3-1",
-        "thema": "Die Review-Checkliste für erzeugten Code",
+        "thema": "Pairing-Stunden: Abläufe gemeinsam ausprobiert, einer wird seitdem selbst genutzt",
         "nennungen": 5,
         "personen": 4,
-        "gruppen": {},
-        "belege": [
-          {
-            "quelle": "kanal",
-            "person": "DEV2",
-            "zitat": "Review-Checkliste für AI-Code steht, neun Punkte.",
-            "ereignis": "checkliste",
-            "runde": 3
-          },
-          {
-            "quelle": "stimmung",
-            "person": "DEV2",
-            "zitat": "Checkliste fürs Review hilft.",
-            "ereignis": "checkliste",
-            "runde": 3
-          },
-          {
-            "quelle": "stimmung",
-            "person": "DEV1",
-            "zitat": "Review geht mit der Checkliste schneller.",
-            "ereignis": "schneller",
-            "runde": 3
-          },
-          {
-            "quelle": "retro-slot",
-            "person": "DEV1",
-            "zitat": "Die Checkliste macht mein Review schneller.",
-            "ereignis": "schneller",
-            "runde": 3
-          },
-          {
-            "quelle": "retro-slot",
-            "person": "DEV2",
-            "zitat": "Wir haben in alten Tests Lücken gefunden.",
-            "runde": 3
-          },
-          {
-            "quelle": "retro-slot",
-            "person": "DEV3",
-            "zitat": "Mit der Checkliste fühle ich mich sicherer.",
-            "ereignis": "bugfix",
-            "runde": 3
-          },
-          {
-            "quelle": "kanal",
-            "person": "DEV3",
-            "zitat": "Zum ersten Mal Claude Code für einen ganzen Bugfix genutzt, mit der Checkliste reviewt.",
-            "ereignis": "bugfix",
-            "runde": 3
-          },
-          {
-            "quelle": "kanal",
-            "person": "WS",
-            "zitat": "Eigene Tests für meine Aufgabe mit AI geschrieben und mit der Checkliste geprüft.",
-            "runde": 3
-          }
-        ]
-      },
-      {
-        "id": "F3-2",
-        "thema": "Pairing-Stunden: Abläufe gemeinsam ausprobiert, einer wird seitdem selbst genutzt",
-        "nennungen": 4,
-        "personen": 3,
         "gruppen": {
           "Entwicklung": 2,
-          "Produkt": 1
+          "Produkt": 1,
+          "Weitere": 1
         },
         "belege": [
           {
@@ -343,6 +281,83 @@
             "quelle": "kanal",
             "person": "DEV3",
             "zitat": "Code-Erklärung für das Abrechnungsmodul. Hat uns beiden geholfen.",
+            "runde": 3
+          },
+          {
+            "quelle": "stimmung",
+            "person": "DS",
+            "zitat": "Pairing hat geholfen",
+            "runde": 3
+          }
+        ]
+      },
+      {
+        "id": "F3-2",
+        "thema": "Die Review-Checkliste für erzeugten Code",
+        "nennungen": 4,
+        "personen": 4,
+        "gruppen": {},
+        "belege": [
+          {
+            "quelle": "kanal",
+            "person": "DEV2",
+            "zitat": "Review-Checkliste für AI-Code steht, neun Punkte.",
+            "ereignis": "checkliste",
+            "runde": 3
+          },
+          {
+            "quelle": "stimmung",
+            "person": "DEV2",
+            "zitat": "Checkliste fürs Review hilft.",
+            "ereignis": "checkliste",
+            "runde": 3
+          },
+          {
+            "quelle": "stimmung",
+            "person": "DEV1",
+            "zitat": "Review geht mit der Checkliste schneller.",
+            "ereignis": "schneller",
+            "runde": 3
+          },
+          {
+            "quelle": "retro-slot",
+            "person": "DEV1",
+            "zitat": "Die Checkliste macht mein Review schneller.",
+            "ereignis": "schneller",
+            "runde": 3
+          },
+          {
+            "quelle": "retro-slot",
+            "person": "DEV2",
+            "zitat": "Wir haben in alten Tests Lücken gefunden.",
+            "ereignis": "checkliste",
+            "runde": 3
+          },
+          {
+            "quelle": "kanal",
+            "person": "DEV2",
+            "zitat": "Zwei alte Tests mit der Checkliste angeschaut und Lücken gefunden.",
+            "ereignis": "checkliste",
+            "runde": 3
+          },
+          {
+            "quelle": "retro-slot",
+            "person": "DEV3",
+            "zitat": "Mit der Checkliste fühle ich mich sicherer.",
+            "ereignis": "bugfix",
+            "runde": 3
+          },
+          {
+            "quelle": "kanal",
+            "person": "DEV3",
+            "zitat": "Zum ersten Mal Claude Code für einen ganzen Bugfix genutzt, mit der Checkliste reviewt.",
+            "ereignis": "bugfix",
+            "runde": 3
+          },
+          {
+            "quelle": "kanal",
+            "person": "WS",
+            "zitat": "Eigene Tests für meine Aufgabe mit AI geschrieben und mit der Checkliste geprüft.",
             "runde": 3
           }
         ]
@@ -470,6 +485,21 @@
             "runde": 3
           }
         ]
+      },
+      {
+        "id": "F3-8",
+        "thema": "Weniger Sorge, beim Ausprobieren etwas falsch zu machen",
+        "nennungen": 1,
+        "personen": 1,
+        "gruppen": {},
+        "belege": [
+          {
+            "quelle": "stimmung",
+            "person": "WS",
+            "zitat": "Weniger Angst, etwas falsch zu machen.",
+            "runde": 3
+          }
+        ]
       }
     ],
     "wuensche": [
@@ -514,17 +544,17 @@
       "id": "H3-2",
       "beobachtung": "Der Rücklauf des Stimmungs-Checks sinkt von 39 auf 30 Prozent. Eine Person sagt im Retro-Slot, der Check nerve nicht, werde aber vergessen.",
       "hypothese": "Gestützt auf die Aussage einer Person: Der Check wird eher vergessen als abgelehnt.",
-      "pruefung": "Nur weiter zählen. Das Team hat entschieden, den Rücklauf nicht im Retro-Slot anzusprechen. Die Hypothese bleibt deshalb offen."
+      "pruefung": "Ohne Erinnerung: Der Stimmungs-Check bekommt ein freiwilliges Feld „Warum seltener?“. Das Team hat entschieden, den Rücklauf nicht im Retro-Slot anzusprechen."
     },
     {
       "id": "H3-3",
-      "beobachtung": "Kurze Texte gelingen. Für andere Texte ist noch viel Nacharbeit nötig, für einzelne Aufgaben ist noch kein Ablauf gefunden. Das betrifft eine Person.",
+      "beobachtung": "Für einzelne Aufgaben ist noch kein Ablauf gefunden. Das betrifft eine Person, deshalb nicht genauer beschrieben.",
       "hypothese": "Für diese Aufgaben fehlt noch ein passender Ablauf.",
-      "pruefung": "In der gemeinsamen Stunde aus dem Vorschlag „Beispiele von außen holen“ einen Ablauf ausprobieren und im Retro-Slot fragen, ob er passt."
+      "pruefung": "Wenn die Beispiele von außen da sind, im Retro-Slot fragen, ob eines passt. Sonst in einer gemeinsamen Stunde einen Ablauf ausprobieren."
     },
     {
       "id": "H3-4",
-      "beobachtung": "Von 3 inhaltlichen Fragen im Kanal wurden 2 beantwortet, von zwei verschiedenen Personen. Erlaubnis-Fragen gab es keine.",
+      "beobachtung": "Von 4 inhaltlichen Fragen im Kanal wurden 3 beantwortet, von drei verschiedenen Personen. Erlaubnis-Fragen gab es keine.",
       "hypothese": "Der Kanal wird zur festen Stelle für Fragen.",
       "pruefung": "Weiter zählen. Wird in Runde 4 fast jede Frage beantwortet, kann das Thema „keine feste Stelle für Fragen“ aus Runde 1 als gelöst gelten."
     }
@@ -605,17 +635,11 @@
   },
   "tldr": [
     {
-      "satz": "In dieser Runde stehen keine Sorgen und zwei Probleme sieben Themen unter „Was funktioniert“ gegenüber. Die meisten Nennungen haben die Review-Checkliste und die Pairing-Stunden.",
+      "satz": "Unter „Was funktioniert“ stehen jetzt vor allem gemeinsame Hilfsmittel und gezeigte Abläufe, am häufigsten die Pairing-Stunden und die Review-Checkliste. Sorgen werden keine genannt, und die Sorge, beim Ausprobieren etwas falsch zu machen, wird als geringer beschrieben.",
       "grundlage": [
         "F3-1",
         "F3-2",
-        "F3-3",
-        "F3-4",
-        "F3-5",
-        "F3-6",
-        "F3-7",
-        "P3-1",
-        "P3-2"
+        "F3-8"
       ],
       "vermutung": false
     },
@@ -661,42 +685,37 @@
   ],
   "blick_von_aussen": [
     {
-      "titel": "Einen Steckbrief ohne Hilfe nachmachen",
-      "was": "Ihr könntet jeden fertigen Ablauf-Steckbrief von jemandem aus einer anderen Gruppe nachmachen lassen, allein und ohne Rückfrage. Danach notiert diese Person in zwei Sätzen, an welcher Stelle sie hängen geblieben ist, und die Gruppe ergänzt den Steckbrief.",
-      "warum": "Der Steckbrief ist angenommen, euer Ziel verlangt aber Abläufe, die andere übernehmen können. Ob das gelingt, zeigt sich erst, wenn jemand ihn ohne Hilfe nutzt. Bisher hat sich Wissen vor allem dort weitergegeben, wo jemand daneben saß. Das legen die Pairing-Stunden nahe, nach denen ein Ablauf selbst weiter genutzt wird. Der Unterschied zum Steckbrief selbst: Er wird hier an jemandem geprüft, der den Ablauf nicht kennt.",
-      "grundlage": [
-        "V3-1",
-        "F3-2",
-        "V2-1",
-        "W2-1"
-      ]
-    },
-    {
-      "titel": "Vor dem nächsten Schritt festhalten, woran ihr Wirkung erkennt",
-      "was": "Ihr könntet bei jedem Vorschlag, den ihr annehmt, in der Sprint-Planung einen Satz aufschreiben: Woran würden wir in zwei Wochen merken, dass er geholfen hat? Im nächsten Retro-Slot lest ihr den Satz vor, bevor ihr auf die Zahlen schaut.",
-      "warum": "Was ihr beschließt, setzt ihr verlässlich um. Weil oft mehreres gleichzeitig kommt, bleibt aber offen, was gewirkt hat. Das war in Runde 2 beim Anstieg der Klarheit so und ist es jetzt bei der Zuversicht. Ein vorher aufgeschriebener Satz ersetzt keine Messung, macht aber sichtbar, ob eure eigene Erwartung eingetroffen ist.",
-      "grundlage": [
-        "H3-1",
-        "V1-2",
-        "V2-1",
-        "V2-2",
-        "V3-1",
-        "V3-2",
-        "zuversicht"
-      ]
-    },
-    {
-      "titel": "Einen gemeinsamen Ausprobier-Block in den Sprint legen",
-      "was": "Ihr könntet einmal im Sprint einen festen Block von etwa einer Stunde in den Kalender legen, in dem alle, die wollen, gleichzeitig etwas Neues mit AI ausprobieren. Ausdrücklich ist dabei auch erlaubt, dass es nicht klappt. Am Ende stehen zehn Minuten, in denen erzählt wird, was passiert ist, auch das Misslungene.",
-      "warum": "Der Wunsch nach Zeit zum Ausprobieren, auch wenn etwas nicht klappt, steht seit Runde 1 im Raum. In dieser Runde ist wenig Zeit wieder als Problem genannt. Die Vorschläge, die ihr angenommen habt, waren freiwillig und leicht, und ein Block ohne Pflicht zum Ergebnis passt zu dieser Linie. Er unterscheidet sich von der gemeinsamen Stunde aus „Beispiele von außen holen“: Er hängt nicht davon ab, ob Beispiele kommen, und hat kein festes Thema.",
+      "titel": "Zeit zum Ausprobieren einplanen",
+      "was": "Ihr könntet in der nächsten Sprint-Planung für jede Person eine Stunde zum Ausprobieren mit AI einplanen, so wie jede andere Aufgabe im Sprint. Was in dieser Stunde entsteht, muss nicht gelingen.",
+      "warum": "In dieser Runde wird wenig Zeit zum Ausprobieren als Problem genannt. Schon in Runde 1 wünschten sich zwei Personen Zeit und Raum zum Ausprobieren, auch wenn etwas nicht klappt.",
       "grundlage": [
         "P3-2",
-        "W1-3",
-        "S1-3",
-        "V1-3",
-        "V3-2"
+        "W1-3"
+      ]
+    },
+    {
+      "titel": "In den Pairing-Stunden die Rollen tauschen",
+      "was": "Ihr könntet die nächsten Pairing-Stunden so planen, dass die Rollen wechseln: Wer bisher zugeschaut hat, zeigt diesmal einen eigenen Ablauf. Das darf auch einer sein, der noch nicht ganz rund läuft.",
+      "warum": "Die Pairing-Stunden stehen unter „Was funktioniert“ an erster Stelle, und einer der dort gezeigten Abläufe wird seitdem selbst genutzt. Bisher zeigt jeweils, wer schon einen funktionierenden Ablauf hat.",
+      "grundlage": [
+        "F3-1",
+        "V2-1"
+      ]
+    },
+    {
+      "titel": "Gemeinsame Hilfsmittel an einer Stelle verlinken",
+      "was": "Ihr könntet im Kanal eine angeheftete Nachricht anlegen, die auf die Teamregel zu Daten, die Review-Checkliste und eure geteilten Projekte und Anweisungen verweist. Kommt ein neues Hilfsmittel dazu, ergänzt es, wer es anlegt.",
+      "warum": "Unter „Was funktioniert“ stehen inzwischen mehrere gemeinsame Hilfsmittel: die Teamregel zu Daten, die Review-Checkliste sowie geteilte Projekte und Anweisungen. Sie liegen an verschiedenen Orten, die Teamregel im Onboarding und die Checkliste im Repo.",
+      "grundlage": [
+        "F3-3",
+        "F3-2",
+        "F3-4",
+        "V2-2"
       ]
     }
+  ],
+  "blick_aufgegriffen": [
+    "Gemeinsame Hilfsmittel an einer Stelle verlinken"
   ],
   "ziel": {
     "text": "Bis Mitte November hat jede Gruppe einen aufgeschriebenen Ablauf mit AI, den andere übernehmen können. Wir fangen dort an, wo noch keiner läuft.",

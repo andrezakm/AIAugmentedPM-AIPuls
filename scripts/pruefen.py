@@ -132,6 +132,24 @@ def main():
     rollen = [st for st in einzelrollen() if re.search(rf"(?<![\w-]){re.escape(st)}\w*(?!-)", text)]
     melde("AK-02", not rollen, "Keine Rolle mit nur einer Person auf der Team-Seite" if not rollen else f"Einzelrolle genannt: {rollen}")
 
+    # AK-02: Was Agent und Team-Chat über ohne_belege.py bekommen, geht nicht über die Team-Seite hinaus
+    probleme = []
+    letzte = runden[-1]["runde"]
+    for args in ([f"{letzte:02d}"], ["--vor-entscheidung", f"{letzte:02d}"]):
+        aus = subprocess.run([sys.executable, str(ROOT / "scripts" / "ohne_belege.py"), *args], capture_output=True, text=True)
+        if aus.returncode != 0:
+            probleme.append(f"ohne_belege.py {' '.join(args)} bricht ab")
+            continue
+        daten = json.loads(aus.stdout)
+        roh = aus.stdout
+        probleme += [f"{' '.join(args)}: Kürzel {k}" for k in kuerzel if re.search(rf'(?<![\w-]){re.escape(k)}(?![\w-])', roh)]
+        probleme += [f"{' '.join(args)}: Feld {f}" for f in ('"zitat"', '"person"', '"gruppen"', '"skills_oder_claude_code"') if f in roh]
+        if args[0] == "--vor-entscheidung":
+            r = daten[-1]
+            if "ziel" in r or "blick_von_aussen" in r or any("entscheidung" in v for v in r["vorschlaege"]):
+                probleme.append("--vor-entscheidung zeigt Entscheidungen der Runde")
+    melde("AK-02", not probleme, "ohne_belege.py gibt nur aus, was die Team-Seite zeigt, vor der Entscheidung ohne Entscheidungen" if not probleme else "; ".join(probleme))
+
     # AK-02 und AK-07: Gruppen zählen Personen, Nennungen zählen Ereignisse
     groesse = gruppengroessen()
     probleme = []
@@ -189,7 +207,8 @@ def main():
     melde("AK-15", not probleme, "Jede Runde hat 2 bis 5 Sätze, jeder mit gültiger Grundlage, oben in der Runde" if not probleme else "; ".join(probleme))
 
     # AK-16: Blick von außen
-    probleme, frueher = [], set()
+    probleme, frueher, fruehere_ideen = [], set(), set()
+    saetze = lambda t: len([x for x in re.split(r"(?<=[.!?])\s+(?=[A-ZÄÖÜ„])", t.strip()) if x])
     for r, sek in zip(runden, sektionen):
         ids = {t["id"] for liste in r["raster"].values() for t in liste} | {h["id"] for h in r["hypothesen"]} \
             | {v["id"] for v in r["vorschlaege"]} | {x["vorschlag"] for x in r["rueckblick"]} | set(KRITERIEN)
@@ -203,6 +222,20 @@ def main():
                 probleme.append(f"R{r['runde']}: Felder oder Grundlage ungültig bei „{b.get('titel', '')[:30]}“")
             if b.get("titel", "").lower() in titel:
                 probleme.append(f"R{r['runde']}: wiederholt Vorschlag „{b['titel']}“")
+            if b.get("titel", "").lower() in fruehere_ideen:
+                probleme.append(f"R{r['runde']}: wiederholt eigene frühere Idee „{b['titel']}“")
+            for feld in ("was", "warum"):
+                if saetze(b.get(feld, "")) > 2:
+                    probleme.append(f"R{r['runde']}: „{b.get('titel', '')[:30]}“, {feld} hat {saetze(b[feld])} statt höchstens 2 Sätze")
+            for g in b.get("grundlage", []):
+                m = re.match(r"[SPFWHV](\d+)-\d+$", g)
+                if m and int(m.group(1)) != r["runde"] and not (g.startswith("V") and int(m.group(1)) == r["runde"] - 1) \
+                        and f"Runde {m.group(1)}: " not in sek.split('class="blick"', 1)[1].split('class="ebenen"', 1)[0]:
+                    probleme.append(f"R{r['runde']}: Grundlage {g} ohne Rundenangabe auf der Seite")
+        fruehere_ideen |= {b.get("titel", "").lower() for b in bv}
+        auf = r.get("blick_aufgegriffen")
+        if r.get("ziel") and not (isinstance(auf, list) and all(t in {b["titel"] for b in bv} for t in auf)):
+            probleme.append(f"R{r['runde']}: blick_aufgegriffen fehlt oder nennt einen unbekannten Titel")
         z, bl, eb = sek.find('class="ziel"'), sek.find(f'class="blick" data-blick="{len(bv)}"'), sek.find('class="ebenen"')
         if not (0 <= z < bl < eb):
             probleme.append(f"R{r['runde']}: Blick von außen nicht zwischen Ziel und Details")

@@ -564,7 +564,7 @@
     },
     {
       "id": "H1-3",
-      "beobachtung": "Was schon funktioniert, sind vor allem Tests und Code verstehen. Drei Personen wünschen sich Beispiele, die im eigenen Alltag funktionieren.",
+      "beobachtung": "Unter dem, was funktioniert, ist Code das größte Thema. Mehrere Personen wünschen sich Beispiele für die eigene Arbeit.",
       "hypothese": "Die bekannten Beispiele passen kaum zur Arbeit außerhalb der Entwicklung.",
       "pruefung": "Im Retro-Slot fragen, ob unter den geteilten Beispielen eines für die eigene Arbeit passt."
     }
@@ -650,44 +650,37 @@
   ],
   "blick_von_aussen": [
     {
-      "titel": "Gemeinsam festhalten, wie AI-Ergebnisse geprüft werden",
-      "was": "Ihr könntet in einer Retro 20 Minuten lang sammeln, wie jede Person heute ein AI-Ergebnis prüft, bevor sie es weiterverwendet. Daraus könnten drei kurze Prüffragen entstehen, die ihr zwei Wochen lang ausprobiert.",
-      "warum": "Die größte Sorge sind falsche oder erfundene Inhalte, und sie kommt auch von denen, die AI oft nutzen. Dazu passt der Wunsch nach einer gemeinsamen Art zu prüfen und die Nacharbeit an generischen Ergebnissen. Von außen sieht es so aus, als prüfe bisher jede Person für sich; das ist eine Annahme, die die Sammlung selbst bestätigen oder widerlegen würde.",
+      "titel": "Gemeinsame Prüfschritte für AI-Ergebnisse festlegen",
+      "was": "Ihr könntet in einem Teammeeting zusammentragen, wie ihr Ergebnisse von AI heute prüft, und euch auf zwei oder drei Schritte einigen, die alle in den nächsten zwei Wochen ausprobieren. Danach schaut ihr gemeinsam, welche Schritte ihr behalten wollt.",
+      "warum": "Die größte Sorge ist, dass falsche oder erfundene Inhalte in AI-Ergebnissen stecken, und unter den Wünschen steht eine gemeinsame Art, AI-Code zu prüfen. Unter „Was funktioniert“ steht bisher keine Vereinbarung dazu.",
       "grundlage": [
         "S1-1",
-        "H1-1",
-        "W1-7",
-        "P1-3",
-        "S1-3"
+        "W1-7"
       ]
     },
     {
-      "titel": "Eine wechselnde Ansprechperson für Fragen im Kanal vereinbaren",
-      "was": "Ihr könntet ausmachen, dass in jedem Sprint eine andere Person darauf achtet, dass Fragen im neuen AI-Kanal innerhalb eines Tages eine Antwort oder einen Hinweis bekommen, an wen sie gehen. Sie muss die Antwort nicht selbst wissen.",
-      "warum": "Der Kanal ist beschlossen und bewusst ohne Pflicht zu posten. Das schafft einen Ort für Fragen, aber noch niemanden, der darauf achtet, dass sie nicht liegen bleiben. Zwei Personen vermissen eine feste Stelle für Fragen, eine weiß nicht, wen sie fragen kann. Die Rolle wechselt, damit sie nicht an einer Person hängt.",
+      "titel": "Zwei Alltagsaufgaben für AI auswählen",
+      "was": "Ihr könntet gemeinsam zwei oder drei wiederkehrende Aufgaben aus eurem Alltag auswählen, bei denen jede Person AI in den nächsten zwei Wochen bewusst ausprobiert. Was dabei herauskommt, besprecht ihr im nächsten Retro-Slot.",
+      "warum": "Drei Personen nennen als Problem, dass unklar ist, wofür AI genutzt werden soll. Unter „Was funktioniert“ stehen schon Aufgaben wie Tests und Code verstehen, Texte und erste Entwürfe sowie Zusammenfassungen, an die ihr anknüpfen könnt.",
       "grundlage": [
-        "P1-4",
-        "W1-6",
-        "V1-1",
-        "H1-2"
-      ]
-    },
-    {
-      "titel": "Eine gemeinsame Ausprobier-Stunde mit eigenen Aufgaben",
-      "was": "Ihr könntet eine Stunde im Sprint festlegen, in der alle zur gleichen Zeit eine kleine Aufgabe aus der eigenen Arbeit mit AI versuchen, und danach zehn Minuten erzählen, was geklappt hat und was nicht. Anders als die zurückgestellte Pairing-Stunde zeigt dabei niemand einen fertigen Ablauf vor, und es ist ein einmaliger Termin statt einer wöchentlichen Verpflichtung.",
-      "warum": "Die bekannten Beispiele drehen sich vor allem um Tests und Code, mehrere Personen wünschen sich Beispiele aus ihrem eigenen Alltag und Raum zum Ausprobieren, auch wenn etwas misslingt. Das Team hat die Pairing-Stunde als zu viel auf einmal zurückgestellt; eine einzelne gemeinsame Stunde ist kleiner und lässt sich nach zwei Wochen wieder verwerfen.",
-      "grundlage": [
-        "H1-3",
-        "W1-1",
-        "W1-3",
-        "W1-4",
-        "W1-5",
+        "P1-2",
         "F1-1",
-        "V1-3",
-        "nutzung"
+        "F1-2",
+        "F1-3"
+      ]
+    },
+    {
+      "titel": "Ein misslungenes Ergebnis gemeinsam anschauen",
+      "was": "Ihr könntet in einem Teammeeting ein AI-Ergebnis ohne Kunden- oder Produktionsdaten anschauen, das viel Nacharbeit gebraucht hat, und gemeinsam überlegen, wie die Anfrage anders hätte lauten können. Wer ein solches Ergebnis mitbringt, entscheidet jede Person selbst.",
+      "warum": "Zwei Personen nennen generische Ergebnisse mit viel Nacharbeit als Problem, und zwei wünschen sich Raum zum Ausprobieren, auch wenn etwas nicht klappt. Ein gemeinsamer Blick auf ein misslungenes Ergebnis greift beides auf.",
+      "grundlage": [
+        "P1-3",
+        "W1-3",
+        "S1-3"
       ]
     }
   ],
+  "blick_aufgegriffen": [],
   "ziel": {
     "text": "Bis Anfang Oktober weiß jede und jeder im Team, was mit welchen Daten erlaubt ist. Und wir sehen voneinander, wer was ausprobiert.",
     "entschieden_am": "2026-09-07",

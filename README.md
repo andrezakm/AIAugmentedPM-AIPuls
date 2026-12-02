@@ -13,7 +13,7 @@ Erfassen ──► Auswerten ──► Vorschlagen ──► Feedback ──► 
 ```
 
 - **Monitoring zuerst:** Ganz oben je Kriterium eine Trendkurve über alle Runden, darunter eine kurze Zusammenfassung der gewählten Runde.
-- **Blick von außen:** Vor den Details drei Vorschläge, was das Team tun könnte, von einem eigenen Agenten, der als Teamentwickler von außen auf die Runde schaut. Er sieht nur, was auf der Team-Seite steht.
+- **Blick von außen:** Vor den Details drei Vorschläge, was das Team tun könnte, von einem eigenen Agenten, der als Teamentwickler von außen auf die Runde schaut. Er sieht nur, was auf der Team-Seite steht, und schreibt, bevor das Team entscheidet. Die Seite zeigt, welche Idee das Team aufgegriffen hat.
 - **Zwei Ebenen:** Fortschritt (Nutzung, Austausch, was funktioniert, was gelöst ist) und Stimmung (Zuversicht, Klarheit, Sorgen, Probleme, Wünsche).
 - **Zwei Seiten:** `output/team.html` für alle, ohne Namen und Zitate. `output/teamleitung.html` mit Belegen, nur für die Teamleitung.
 - **Das Team entscheidet.** Das System schlägt vor, das Team setzt Ziel und Status.
@@ -39,12 +39,12 @@ Erfassen ──► Auswerten ──► Vorschlagen ──► Feedback ──► 
 | Schritt | Wer | Was |
 |---|---|---|
 | 1 | Teamleitung | Eingänge nach `input/runde-NN/` legen. Formate stehen in `vorlagen/`. Runde 1: Startumfrage, Interviews, Nutzung. Danach: Retro-Slot, AI-Kanal, Stimmungs-Check, Nutzung. |
-| 2 | Claude | `/puls-runde NN` wertet aus, schreibt die Zusammenfassung, macht Vorschläge und einen Zielvorschlag und legt `input/runde-NN/feedback.md` vorausgefüllt an. Hat der Kanal-Export keine Spalte `typ`, zeigt Claude zuerst eine Verschlagwortung zur Freigabe. Danach die Prüf-Agenten laufen lassen (siehe unten), bevor das Team die Seite sieht. |
-| 3 | Team | Bespricht `output/team.html` in 15 bis 20 Minuten. Die Teamleitung ergänzt `input/runde-NN/feedback.md` (Format: `vorlagen/feedback.md`): Welche Vorschläge gehen wir an, mit Titel wie auf der Seite, welches Ziel gilt, wörtlich? |
-| 4 | Claude | `/puls-entscheiden NN` trägt Entscheidungen und Ziel ein und baut die Seiten. |
+| 2 | Claude | `/puls-runde NN` wertet aus, schreibt die Zusammenfassung, macht Vorschläge und einen Zielvorschlag, holt den Blick von außen beim Agenten `teamentwickler` ein und legt `input/runde-NN/feedback.md` vorausgefüllt an. Hat der Kanal-Export keine Spalte `typ`, zeigt Claude zuerst eine Verschlagwortung zur Freigabe. Danach die Prüf-Agenten laufen lassen (siehe unten), bevor das Team die Seite sieht. |
+| 3 | Team | Bespricht `output/team.html` in 15 bis 20 Minuten. Die Teamleitung ergänzt `input/runde-NN/feedback.md` (Format: `vorlagen/feedback.md`): Welche Vorschläge gehen wir an, mit Titel wie auf der Seite? Greifen wir eine Idee aus dem Blick von außen auf? Welches Ziel gilt, wörtlich? |
+| 4 | Claude | `/puls-entscheiden NN` trägt Entscheidungen, Ziel und aufgegriffene Ideen ein und baut die Seiten. |
 | 5 | Teamleitung | `python3 scripts/pruefen.py`, dann `output/team.html` mit dem Team teilen. |
 
-Fragen zwischendurch: `/puls-frage`, zum Beispiel „Warum ist Klarheit gestiegen?“. Jede Frage landet in `fragen.md`. Was jemand nachfragen muss, war auf der Seite nicht klar genug. Claude Code läuft im Repo der Teamleitung, und dort liegen auch die Rohdaten. Fragen aus dem Team stellt deshalb die Teamleitung im Team-Modus von `/puls-frage`. Eine Kopie des Repos für das Team gibt es nicht: Auch `runden/*/runde.json` enthält Kürzel und Zitate.
+Fragen zwischendurch: `/puls-frage`, zum Beispiel „Warum ist Klarheit gestiegen?“. Jede Frage landet in `fragen.md`. Was jemand nachfragen muss, war auf der Seite nicht klar genug. Claude Code läuft im Repo der Teamleitung, und dort liegen auch die Rohdaten. Fragen aus dem Team stellt deshalb die Teamleitung im Team-Modus von `/puls-frage`. In diesem Modus liest Claude die Runden nur über `scripts/ohne_belege.py`, also ohne Kürzel und Zitate. Eine Kopie des Repos für das Team gibt es nicht: Auch `runden/*/runde.json` enthält Kürzel und Zitate.
 
 ### Von Hand
 
@@ -76,7 +76,7 @@ Beide liefern ein Urteil je Kriterium und Befunde mit Fundstelle. Die Berichte a
 | `runden/runde-NN/` | `zahlen.json` (Skript), `runde.json` (Auswertung), `auswertung.md` (lesbar) |
 | `.claude/skills/` | `puls-start`, `puls-runde`, `puls-entscheiden`, `puls-frage` |
 | `.claude/agents/` | `teamentwickler` (Blick von außen), `pruefer-auswertung`, `pruefer-nutzung` |
-| `scripts/` | `zaehlen.py`, `seiten.py`, `pruefen.py`, `ohne_belege.py` (Sicht für den Blick von außen) |
+| `scripts/` | `zaehlen.py`, `seiten.py`, `pruefen.py`, `ohne_belege.py` (Sicht der Team-Seite für den Blick von außen und den Team-Modus von `/puls-frage`) |
 | `output/` | Die beiden Seiten |
 | `docs/` | Anforderungen, Entscheidungen, Spezifikation, Prüfberichte, Making-of |
 

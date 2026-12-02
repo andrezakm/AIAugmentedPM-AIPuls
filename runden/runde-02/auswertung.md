@@ -14,14 +14,14 @@ Zeitraum: 2026-09-07 bis 2026-09-18. Erstellt mit `/puls-runde`, Entscheidungen 
 
 Vom Agenten `teamentwickler`, unverändert übernommen.
 
-**Offene Fragen sichtbar mitführen** · Ihr könntet eine kurze Liste offener Fragen anlegen, in der unbeantwortete Fragen aus dem Kanal und die Fragen an die zuständige Stelle stehen. Im Retro-Slot schaut ihr zwei Minuten darauf, was inzwischen beantwortet ist und wer eine offene Frage übernimmt.
-Warum: Von außen fällt auf, dass gerade die Erlaubnis-Fragen offen geblieben sind, während andere Fragen im Kanal eine Antwort bekamen. Dazu liegen drei Datenfragen noch bei der zuständigen Stelle. Die Annahme ist, dass solche Fragen leicht untergehen, wenn sie an keiner Stelle gemeinsam im Blick sind, und dass ein Teil der verbleibenden Unklarheit an ihnen hängt. · Grundlage: H2-3, F2-7, P2-1, P1-4, klarheit
+**Offene Datenfragen an einer Stelle sammeln** · Ihr könntet die Erlaubnis-Fragen aus dem Kanal, die noch keine Antwort haben, zu den offenen Fragen auf den Entwurf der Teamregel schreiben, soweit sie dort noch fehlen. Kommt eine Antwort, tragt ihr sie dort ein.
+Warum: Im Kanal blieben zwei Erlaubnis-Fragen offen, und drei Datenfragen liegen noch bei der zuständigen Stelle. Der Entwurf der Teamregel klärt schon viele Datenfragen und kann deshalb der Ort sein, an dem alle sehen, was geklärt ist und was noch offen ist. · Grundlage: H2-3, P2-1, F2-7
 
-**Im Retro-Slot erzählen, was nicht geklappt hat** · Ihr könntet im Retro-Slot fünf Minuten dafür reservieren, dass erzählt wird, was mit AI nicht funktioniert hat, mündlich, freiwillig und ohne Vorgabe. Was davon hilfreich ist, darf jemand danach im Kanal teilen, muss es aber nicht.
-Warum: Das feste Format für den Kanal hat das Team abgelehnt, damit der Kanal locker bleibt. Anders als dort geht es hier um einen Gesprächsmoment ohne Format und außerhalb des Kanals. Seit Runde 1 gibt es den Wunsch, ausprobieren zu dürfen, auch wenn etwas nicht klappt, und die Sorge, dabei etwas falsch zu machen. Im Kanal sind bisher vor allem gelungene Beispiele zu sehen. · Grundlage: W1-3, S1-3, V2-3, H1-2, austausch
+**Eine Reihenfolge für die Vorschläge festlegen** · Ihr könntet bei der Entscheidung über die Vorschläge dieser Runde festhalten, welcher zuerst drankommt und was ihr dafür in den nächsten zwei Wochen weglasst oder verschiebt. So bleibt sichtbar, warum etwas wartet.
+Warum: In Runde 1 habt ihr die Pairing-Stunde zurückgestellt, weil sie neben den anderen Vorhaben zu viel gewesen wäre. In dieser Runde kommt sie in veränderter Form wieder, zusammen mit zwei weiteren Vorschlägen. · Grundlage: V1-3, V2-1
 
-**Gemeinsam über den Stimmungs-Check sprechen** · Ihr könntet im Retro-Slot kurz und gemeinsam besprechen, was das Antworten auf den Stimmungs-Check leichter machen würde, etwa Zeitpunkt oder Länge. Niemand wird einzeln angesprochen oder erinnert.
-Warum: Beim Stimmungs-Check sind 31 von 80 möglichen Antworten eingegangen, also weniger als die Hälfte, und davon 12 mit Text. Die Zuversicht dieser Runde stützt sich damit auf einen kleinen Ausschnitt. Ob das an der Form des Checks liegt oder an etwas anderem, lässt sich von außen nicht sagen. Das Team kann es selbst klären. · Grundlage: zuversicht, H2-2
+**Gelungene Anfragen als Vorlage nutzen** · Ihr könntet euch eine Stunde lang gemeinsam anschauen, wie Anfragen für Ticketbeschreibungen und Zusammenfassungen aussehen, die gut funktionieren, und daraus eine Vorlage für erzeugte Dokumentation ableiten. Die Vorlage nutzt ihr dann zwei Wochen lang.
+Warum: Generische Ergebnisse mit viel Nacharbeit standen schon in Runde 1 unter den Problemen und kommen in dieser Runde wieder, auch bei erzeugter Dokumentation. Ticketbeschreibungen und Zusammenfassungen stehen dagegen unter „Was funktioniert“, deshalb setzt dieser Vorschlag anders als der Blick auf ein misslungenes Ergebnis aus Runde 1 bei dem an, was schon klappt. · Grundlage: P1-3, P2-3, P2-4, F2-2
 
 ## Quellen
 
@@ -97,6 +97,7 @@ Rücklauf Stimmungs-Check: 31 von 80 möglichen Antworten (39 %).
 **F2-3 · Tests mit AI schreiben** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
 - DEV1, kanal: „Tests für den Export-Service mit Claude Code geschrieben. 40 Minuten statt geschätzt zwei Stunden.“
 - DEV1, stimmung: „Tests in der Hälfte der Zeit.“
+- DEV1, retro-slot: „Tests und Review-Vorarbeit. Das läuft.“
 
 **F2-4 · Validierungslogik erzeugen lassen** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
 - DEV3, kanal: „Hat beim ersten Mal gestimmt, Tests dazu auch.“
@@ -129,7 +130,7 @@ Keine gelösten Themen in dieser Runde.
 Hypothese: Für Arbeit ohne Code fehlen passende Beispiele.
 Prüfung: In den Pairing-Stunden auch Abläufe ohne Code zeigen und in Runde 3 zählen, wie viele geteilte Beispiele Code betreffen und wie viele nicht.
 
-**H2-2** · Beobachtung: Zuversicht steht bei 3,0, gemessen erstmals mit dem Stimmungs-Check. Eine Person beschreibt in drei Quellen, dass das Review von erzeugtem Code viel Zeit kostet. Eine andere beschreibt einen vergessenen Rollback, der noch rechtzeitig auffiel.
+**H2-2** · Beobachtung: Zuversicht steht bei 3,0, gemessen erstmals mit dem Stimmungs-Check. Eine Person beschreibt, dass das Review von erzeugtem Code viel Zeit kostet. Eine andere beschreibt einen vergessenen Rollback, der noch rechtzeitig auffiel.
 Hypothese: Ein Teil der gewonnenen Zeit geht im Review verloren, weil es keine gemeinsame Art gibt, erzeugten Code zu prüfen.
 Prüfung: Eine kurze Review-Checkliste ausprobieren und in Runde 3 zählen, wie oft das Review als Problem genannt wird und von wie vielen Personen.
 
@@ -164,6 +165,6 @@ Entscheidung des Teams: abgelehnt. Der Kanal soll locker bleiben, sonst postet n
 
 Zielvorschlag des Systems: Das Ziel beibehalten und ergänzen: Jede Gruppe hat mindestens einen Ablauf mit AI, der im Alltag funktioniert. (Der Entwurf der Teamregel klärt viele Datenfragen, drei liegen bei der zuständigen Stelle. Im Kanal sieht man, wer was ausprobiert. Offen ist, dass zwei Drittel der geteilten Beispiele Code betreffen.)
 
-**Ziel des Teams** (entschieden am 2026-09-21, übernommen, Vorziel: ergänzt):
+**Ziel des Teams** (entschieden am 2026-09-22, übernommen, Vorziel: ergänzt):
 
 > Bis Anfang Oktober weiß jede und jeder im Team, was mit welchen Daten erlaubt ist. Und wir sehen voneinander, wer was ausprobiert. Neu: Jede Gruppe hat mindestens einen Ablauf mit AI, der im Alltag funktioniert.

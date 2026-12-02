@@ -4,7 +4,7 @@ Zeitraum: 2026-09-21 bis 2026-10-02. Erstellt mit `/puls-runde`, Entscheidungen 
 
 ## Zusammenfassung
 
-- In dieser Runde stehen keine Sorgen und zwei Probleme sieben Themen unter „Was funktioniert“ gegenüber. Die meisten Nennungen haben die Review-Checkliste und die Pairing-Stunden. · Grundlage: F3-1, F3-2, F3-3, F3-4, F3-5, F3-6, F3-7, P3-1, P3-2
+- Unter „Was funktioniert“ stehen jetzt vor allem gemeinsame Hilfsmittel und gezeigte Abläufe, am häufigsten die Pairing-Stunden und die Review-Checkliste. Sorgen werden keine genannt, und die Sorge, beim Ausprobieren etwas falsch zu machen, wird als geringer beschrieben. · Grundlage: F3-1, F3-2, F3-8
 - Was wirkt, wird geteilt: die Checkliste, Abläufe aus den Pairing-Stunden und Anweisungen im Team-Ordner. Die Nutzung steigt so stark wie in keiner Runde zuvor, und die Datenfragen sind geklärt. · Grundlage: F3-1, F3-2, F3-4, F3-3, V2-1, V2-2, nutzung, klarheit
 - Offen bleibt: Für einzelne Aufgaben fehlt noch ein passender Ablauf. · Grundlage: P3-1, W3-1, H3-3
 - Woran der Anstieg der Zuversicht liegt, lässt sich nicht trennen: Checkliste, Pairing-Stunden und geklärte Datenfragen kamen gleichzeitig. · Grundlage: H3-1, zuversicht
@@ -14,14 +14,14 @@ Zeitraum: 2026-09-21 bis 2026-10-02. Erstellt mit `/puls-runde`, Entscheidungen 
 
 Vom Agenten `teamentwickler`, unverändert übernommen.
 
-**Einen Steckbrief ohne Hilfe nachmachen** · Ihr könntet jeden fertigen Ablauf-Steckbrief von jemandem aus einer anderen Gruppe nachmachen lassen, allein und ohne Rückfrage. Danach notiert diese Person in zwei Sätzen, an welcher Stelle sie hängen geblieben ist, und die Gruppe ergänzt den Steckbrief.
-Warum: Der Steckbrief ist angenommen, euer Ziel verlangt aber Abläufe, die andere übernehmen können. Ob das gelingt, zeigt sich erst, wenn jemand ihn ohne Hilfe nutzt. Bisher hat sich Wissen vor allem dort weitergegeben, wo jemand daneben saß. Das legen die Pairing-Stunden nahe, nach denen ein Ablauf selbst weiter genutzt wird. Der Unterschied zum Steckbrief selbst: Er wird hier an jemandem geprüft, der den Ablauf nicht kennt. · Grundlage: V3-1, F3-2, V2-1, W2-1
+**Zeit zum Ausprobieren einplanen** · Ihr könntet in der nächsten Sprint-Planung für jede Person eine Stunde zum Ausprobieren mit AI einplanen, so wie jede andere Aufgabe im Sprint. Was in dieser Stunde entsteht, muss nicht gelingen.
+Warum: In dieser Runde wird wenig Zeit zum Ausprobieren als Problem genannt. Schon in Runde 1 wünschten sich zwei Personen Zeit und Raum zum Ausprobieren, auch wenn etwas nicht klappt. · Grundlage: P3-2, W1-3
 
-**Vor dem nächsten Schritt festhalten, woran ihr Wirkung erkennt** · Ihr könntet bei jedem Vorschlag, den ihr annehmt, in der Sprint-Planung einen Satz aufschreiben: Woran würden wir in zwei Wochen merken, dass er geholfen hat? Im nächsten Retro-Slot lest ihr den Satz vor, bevor ihr auf die Zahlen schaut.
-Warum: Was ihr beschließt, setzt ihr verlässlich um. Weil oft mehreres gleichzeitig kommt, bleibt aber offen, was gewirkt hat. Das war in Runde 2 beim Anstieg der Klarheit so und ist es jetzt bei der Zuversicht. Ein vorher aufgeschriebener Satz ersetzt keine Messung, macht aber sichtbar, ob eure eigene Erwartung eingetroffen ist. · Grundlage: H3-1, V1-2, V2-1, V2-2, V3-1, V3-2, zuversicht
+**In den Pairing-Stunden die Rollen tauschen** · Ihr könntet die nächsten Pairing-Stunden so planen, dass die Rollen wechseln: Wer bisher zugeschaut hat, zeigt diesmal einen eigenen Ablauf. Das darf auch einer sein, der noch nicht ganz rund läuft.
+Warum: Die Pairing-Stunden stehen unter „Was funktioniert“ an erster Stelle, und einer der dort gezeigten Abläufe wird seitdem selbst genutzt. Bisher zeigt jeweils, wer schon einen funktionierenden Ablauf hat. · Grundlage: F3-1, V2-1
 
-**Einen gemeinsamen Ausprobier-Block in den Sprint legen** · Ihr könntet einmal im Sprint einen festen Block von etwa einer Stunde in den Kalender legen, in dem alle, die wollen, gleichzeitig etwas Neues mit AI ausprobieren. Ausdrücklich ist dabei auch erlaubt, dass es nicht klappt. Am Ende stehen zehn Minuten, in denen erzählt wird, was passiert ist, auch das Misslungene.
-Warum: Der Wunsch nach Zeit zum Ausprobieren, auch wenn etwas nicht klappt, steht seit Runde 1 im Raum. In dieser Runde ist wenig Zeit wieder als Problem genannt. Die Vorschläge, die ihr angenommen habt, waren freiwillig und leicht, und ein Block ohne Pflicht zum Ergebnis passt zu dieser Linie. Er unterscheidet sich von der gemeinsamen Stunde aus „Beispiele von außen holen“: Er hängt nicht davon ab, ob Beispiele kommen, und hat kein festes Thema. · Grundlage: P3-2, W1-3, S1-3, V1-3, V3-2
+**Gemeinsame Hilfsmittel an einer Stelle verlinken** · Ihr könntet im Kanal eine angeheftete Nachricht anlegen, die auf die Teamregel zu Daten, die Review-Checkliste und eure geteilten Projekte und Anweisungen verweist. Kommt ein neues Hilfsmittel dazu, ergänzt es, wer es anlegt.
+Warum: Unter „Was funktioniert“ stehen inzwischen mehrere gemeinsame Hilfsmittel: die Teamregel zu Daten, die Review-Checkliste sowie geteilte Projekte und Anweisungen. Sie liegen an verschiedenen Orten, die Teamregel im Onboarding und die Checkliste im Repo. · Grundlage: F3-3, F3-2, F3-4, V2-2
 
 ## Quellen
 
@@ -38,7 +38,7 @@ Warum: Der Wunsch nach Zeit zum Ausprobieren, auch wenn etwas nicht klappt, steh
 | Zuversicht | 3,5 | 3,0 → 3,5 (steigt) | Mittelwert 3,5 aus 24 Antworten |
 | Klarheit | 3,9 | 3,3 → 3,9 (steigt) | Handzeichen, Mittelwert 3,9 aus 8 Stimmen; 0 Erlaubnis-Fragen im Kanal |
 | Nutzung im Alltag | 4,0 | 2,8 → 4,0 (steigt) | 7 von 8 an mindestens 5 Tagen aktiv; 5 von 8 nutzen eigene Skills oder Claude Code |
-| Austausch | 4,0 | 3,0 → 4,0 (steigt) | 12 Beispiele und 10 Antworten, 2,8 pro Person |
+| Austausch | 4,0 | 3,0 → 4,0 (steigt) | 12 Beispiele und 9 Antworten, 2,6 pro Person |
 
 Freitexte: 6 positiv, 2 negativ, 1 neutral. Mittelwert 3,5 und überwiegend positive Texte passen zusammen. Der Rücklauf sinkt von 31 auf 24 Antworten.
 Rücklauf Stimmungs-Check: 24 von 80 möglichen Antworten (30 %).
@@ -62,17 +62,7 @@ Keine Nennungen in dieser Runde.
 
 ## Was funktioniert
 
-**F3-1 · Die Review-Checkliste für erzeugten Code** · 5 Nennungen von 4 Personen (Gruppe nicht ausgewiesen)
-- DEV2, kanal: „Review-Checkliste für AI-Code steht, neun Punkte.“
-- DEV2, stimmung: „Checkliste fürs Review hilft.“
-- DEV1, stimmung: „Review geht mit der Checkliste schneller.“
-- DEV1, retro-slot: „Die Checkliste macht mein Review schneller.“
-- DEV2, retro-slot: „Wir haben in alten Tests Lücken gefunden.“
-- DEV3, retro-slot: „Mit der Checkliste fühle ich mich sicherer.“
-- DEV3, kanal: „Zum ersten Mal Claude Code für einen ganzen Bugfix genutzt, mit der Checkliste reviewt.“
-- WS, kanal: „Eigene Tests für meine Aufgabe mit AI geschrieben und mit der Checkliste geprüft.“
-
-**F3-2 · Pairing-Stunden: Abläufe gemeinsam ausprobiert, einer wird seitdem selbst genutzt** · 4 Nennungen von 3 Personen (Entwicklung 2, Produkt 1)
+**F3-1 · Pairing-Stunden: Abläufe gemeinsam ausprobiert, einer wird seitdem selbst genutzt** · 5 Nennungen von 4 Personen (Entwicklung 2, Produkt 1, Weitere 1)
 - DEV1, kanal: „Ergebnis gegen 20 Tickets von Hand geprüft, passte.“
 - PM2, kanal: „Der Trick war, vorher drei Beispiele zu geben, wie ein Thema aussehen soll.“
 - PM2, kanal: „Diesmal nichts erfunden, weil ich die Quellen mitgeben lasse.“
@@ -80,6 +70,18 @@ Keine Nennungen in dieser Runde.
 - PM2, stimmung: „Erster eigener Ablauf für Interviewmuster läuft.“
 - PM2, retro-slot: „Das erste Mal, dass ich es wirklich nutze.“
 - DEV3, kanal: „Code-Erklärung für das Abrechnungsmodul. Hat uns beiden geholfen.“
+- DS, stimmung: „Pairing hat geholfen“
+
+**F3-2 · Die Review-Checkliste für erzeugten Code** · 4 Nennungen von 4 Personen (Gruppe nicht ausgewiesen)
+- DEV2, kanal: „Review-Checkliste für AI-Code steht, neun Punkte.“
+- DEV2, stimmung: „Checkliste fürs Review hilft.“
+- DEV1, stimmung: „Review geht mit der Checkliste schneller.“
+- DEV1, retro-slot: „Die Checkliste macht mein Review schneller.“
+- DEV2, retro-slot: „Wir haben in alten Tests Lücken gefunden.“
+- DEV2, kanal: „Zwei alte Tests mit der Checkliste angeschaut und Lücken gefunden.“
+- DEV3, retro-slot: „Mit der Checkliste fühle ich mich sicherer.“
+- DEV3, kanal: „Zum ersten Mal Claude Code für einen ganzen Bugfix genutzt, mit der Checkliste reviewt.“
+- WS, kanal: „Eigene Tests für meine Aufgabe mit AI geschrieben und mit der Checkliste geprüft.“
 
 **F3-3 · Die Teamregel zu Daten ist fertig und im Onboarding** · 2 Nennungen von 2 Personen (Gruppe nicht ausgewiesen)
 - TL, kanal: „Teamregel als eine Seite ins Onboarding gelegt.“
@@ -103,6 +105,9 @@ Keine Nennungen in dieser Runde.
 **F3-7 · Fragen im Kanal stellen statt allein suchen** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
 - WS, retro-slot: „Ich frage jetzt im Kanal, statt allein zu suchen.“
 
+**F3-8 · Weniger Sorge, beim Ausprobieren etwas falsch zu machen** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
+- WS, stimmung: „Weniger Angst, etwas falsch zu machen.“
+
 
 ## Wünsche
 
@@ -121,13 +126,13 @@ Prüfung: Im Retro-Slot fragen, was in den letzten vier Wochen am meisten geholf
 
 **H3-2** · Beobachtung: Der Rücklauf des Stimmungs-Checks sinkt von 39 auf 30 Prozent. Eine Person sagt im Retro-Slot, der Check nerve nicht, werde aber vergessen.
 Hypothese: Gestützt auf die Aussage einer Person: Der Check wird eher vergessen als abgelehnt.
-Prüfung: Nur weiter zählen. Das Team hat entschieden, den Rücklauf nicht im Retro-Slot anzusprechen. Die Hypothese bleibt deshalb offen.
+Prüfung: Ohne Erinnerung: Der Stimmungs-Check bekommt ein freiwilliges Feld „Warum seltener?“. Das Team hat entschieden, den Rücklauf nicht im Retro-Slot anzusprechen.
 
-**H3-3** · Beobachtung: Kurze Texte gelingen. Für andere Texte ist noch viel Nacharbeit nötig, für einzelne Aufgaben ist noch kein Ablauf gefunden. Das betrifft eine Person.
+**H3-3** · Beobachtung: Für einzelne Aufgaben ist noch kein Ablauf gefunden. Das betrifft eine Person, deshalb nicht genauer beschrieben.
 Hypothese: Für diese Aufgaben fehlt noch ein passender Ablauf.
-Prüfung: In der gemeinsamen Stunde aus dem Vorschlag „Beispiele von außen holen“ einen Ablauf ausprobieren und im Retro-Slot fragen, ob er passt.
+Prüfung: Wenn die Beispiele von außen da sind, im Retro-Slot fragen, ob eines passt. Sonst in einer gemeinsamen Stunde einen Ablauf ausprobieren.
 
-**H3-4** · Beobachtung: Von 3 inhaltlichen Fragen im Kanal wurden 2 beantwortet, von zwei verschiedenen Personen. Erlaubnis-Fragen gab es keine.
+**H3-4** · Beobachtung: Von 4 inhaltlichen Fragen im Kanal wurden 3 beantwortet, von drei verschiedenen Personen. Erlaubnis-Fragen gab es keine.
 Hypothese: Der Kanal wird zur festen Stelle für Fragen.
 Prüfung: Weiter zählen. Wird in Runde 4 fast jede Frage beantwortet, kann das Thema „keine feste Stelle für Fragen“ aus Runde 1 als gelöst gelten.
 

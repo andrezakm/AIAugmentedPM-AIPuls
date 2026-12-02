@@ -87,7 +87,7 @@
       "belege": [
         {
           "quelle": "kanal",
-          "text": "12 Beispiele und 10 Antworten, 2,8 pro Person",
+          "text": "12 Beispiele und 9 Antworten, 2,6 pro Person",
           "runde": 3
         }
       ]
@@ -119,8 +119,8 @@
   "kanal": {
     "beitraege": 27,
     "beispiel": 12,
-    "antwort": 10,
-    "frage": 3,
+    "antwort": 9,
+    "frage": 4,
     "frage-erlaubnis": 0,
     "sonstiges": 2,
     "beispiele_nach_gruppe": {
