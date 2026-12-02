@@ -16,6 +16,10 @@ Neues Ziel, aus dem Vorschlag des Systems übernommen und gekürzt:
 
 > **Bis Mitte November hat jede Rolle einen aufgeschriebenen Ablauf mit AI, den andere übernehmen können. Design zuerst.**
 
+Nachtrag 2026-10-06 (TL): `/puls-entscheiden` hat darauf hingewiesen, dass „Design“ im Team nur eine Person betrifft und das Ziel auf der Team-Seite steht. Das Team hat im Kanal umformuliert:
+
+> **Bis Mitte November hat jede Rolle einen aufgeschriebenen Ablauf mit AI, den andere übernehmen können. Wir fangen dort an, wo noch keiner läuft.**
+
 ## Zur Auswertung
 
 - TL: Gut, dass die Seite sagt, dass der Anstieg bei Zuversicht nicht sicher an der Checkliste liegt.

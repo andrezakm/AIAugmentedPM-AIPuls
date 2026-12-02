@@ -165,8 +165,8 @@
     "probleme": [
       {
         "id": "P3-1",
-        "thema": "Für einen Teil der Arbeit außerhalb von Code und Produkt passen die bekannten Abläufe noch nicht",
-        "nennungen": 4,
+        "thema": "Für einen Teil der Aufgaben im Team passen die bekannten Abläufe noch nicht",
+        "nennungen": 1,
         "personen": 1,
         "gruppen": {},
         "belege": [
@@ -174,24 +174,28 @@
             "quelle": "retro-slot",
             "person": "DS",
             "zitat": "Für Varianten, die zum Design-System passen, habe ich noch nichts gefunden.",
+            "ereignis": "ablauf",
             "runde": 3
           },
           {
             "quelle": "stimmung",
             "person": "DS",
             "zitat": "Pairing hat geholfen, für Design passt es aber noch nicht ganz.",
+            "ereignis": "ablauf",
             "runde": 3
           },
           {
             "quelle": "stimmung",
             "person": "DS",
             "zitat": "Immer noch viel Nacharbeit bei Design-Texten.",
+            "ereignis": "ablauf",
             "runde": 3
           },
           {
             "quelle": "kanal",
             "person": "DS",
             "zitat": "Gibt es Beispiele, wie man AI für Varianten nutzt, die zum Design-System passen?",
+            "ereignis": "ablauf",
             "runde": 3
           }
         ]
@@ -199,7 +203,7 @@
       {
         "id": "P3-2",
         "thema": "Wenig Zeit zum Ausprobieren",
-        "nennungen": 2,
+        "nennungen": 1,
         "personen": 1,
         "gruppen": {},
         "belege": [
@@ -207,27 +211,14 @@
             "quelle": "stimmung",
             "person": "TL",
             "zitat": "Zu viel los diese Woche, kaum genutzt.",
+            "ereignis": "zeit",
             "runde": 3
           },
           {
             "quelle": "retro-slot",
             "person": "TL",
             "zitat": "Weniger als sonst, zu viel los.",
-            "runde": 3
-          }
-        ]
-      },
-      {
-        "id": "P3-3",
-        "thema": "Der Stimmungs-Check wird vergessen",
-        "nennungen": 1,
-        "personen": 1,
-        "gruppen": {},
-        "belege": [
-          {
-            "quelle": "retro-slot",
-            "person": "PM2",
-            "zitat": "Der Stimmungs-Check nervt mich nicht, aber ich vergesse ihn.",
+            "ereignis": "zeit",
             "runde": 3
           }
         ]
@@ -237,41 +228,36 @@
       {
         "id": "F3-1",
         "thema": "Die Review-Checkliste für erzeugten Code",
-        "nennungen": 9,
+        "nennungen": 6,
         "personen": 4,
-        "gruppen": {
-          "Entwicklung": 8,
-          "Weitere": 1
-        },
+        "gruppen": {},
         "belege": [
           {
             "quelle": "kanal",
             "person": "DEV2",
             "zitat": "Review-Checkliste für AI-Code steht, neun Punkte.",
-            "runde": 3
-          },
-          {
-            "quelle": "kanal",
-            "person": "DEV1",
-            "zitat": "Punkt 4, Rollback prüfen, hätte uns letzte Runde geholfen.",
+            "ereignis": "checkliste",
             "runde": 3
           },
           {
             "quelle": "stimmung",
             "person": "DEV2",
             "zitat": "Checkliste fürs Review hilft.",
+            "ereignis": "checkliste",
             "runde": 3
           },
           {
             "quelle": "stimmung",
             "person": "DEV1",
             "zitat": "Review geht mit der Checkliste schneller.",
+            "ereignis": "schneller",
             "runde": 3
           },
           {
             "quelle": "retro-slot",
             "person": "DEV1",
             "zitat": "Die Checkliste macht mein Review schneller.",
+            "ereignis": "schneller",
             "runde": 3
           },
           {
@@ -302,12 +288,12 @@
       },
       {
         "id": "F3-2",
-        "thema": "Abläufe aus der Pairing-Stunde übernommen",
-        "nennungen": 7,
+        "thema": "Pairing-Stunden: Abläufe gemeinsam ausprobiert, einer wird seitdem selbst genutzt",
+        "nennungen": 4,
         "personen": 3,
         "gruppen": {
           "Entwicklung": 2,
-          "Produkt": 5
+          "Produkt": 1
         },
         "belege": [
           {
@@ -320,30 +306,35 @@
             "quelle": "kanal",
             "person": "PM2",
             "zitat": "Der Trick war, vorher drei Beispiele zu geben, wie ein Thema aussehen soll.",
+            "ereignis": "pairing",
             "runde": 3
           },
           {
             "quelle": "kanal",
             "person": "PM2",
             "zitat": "Diesmal nichts erfunden, weil ich die Quellen mitgeben lasse.",
+            "ereignis": "eigener-ablauf",
             "runde": 3
           },
           {
             "quelle": "stimmung",
             "person": "PM2",
             "zitat": "Pairing-Stunde war super, endlich mal den Ablauf gesehen.",
+            "ereignis": "pairing",
             "runde": 3
           },
           {
             "quelle": "stimmung",
             "person": "PM2",
             "zitat": "Erster eigener Ablauf für Interviewmuster läuft.",
+            "ereignis": "eigener-ablauf",
             "runde": 3
           },
           {
             "quelle": "retro-slot",
             "person": "PM2",
             "zitat": "Das erste Mal, dass ich es wirklich nutze.",
+            "ereignis": "eigener-ablauf",
             "runde": 3
           },
           {
@@ -357,12 +348,9 @@
       {
         "id": "F3-3",
         "thema": "Die Teamregel zu Daten ist fertig und im Onboarding",
-        "nennungen": 4,
+        "nennungen": 2,
         "personen": 2,
-        "gruppen": {
-          "Produkt": 3,
-          "Weitere": 1
-        },
+        "gruppen": {},
         "belege": [
           {
             "quelle": "kanal",
@@ -374,18 +362,21 @@
             "quelle": "kanal",
             "person": "PM1",
             "zitat": "Logs ohne IDs ok, Screenshots ohne Gesichter ok.",
+            "ereignis": "regel",
             "runde": 3
           },
           {
             "quelle": "stimmung",
             "person": "PM1",
             "zitat": "Datenschutz hat geantwortet, jetzt ist es klar.",
+            "ereignis": "regel",
             "runde": 3
           },
           {
             "quelle": "retro-slot",
             "person": "PM1",
             "zitat": "Teamregel ist fertig.",
+            "ereignis": "regel",
             "runde": 3
           }
         ]
@@ -393,17 +384,15 @@
       {
         "id": "F3-4",
         "thema": "Geteilte Projekte und Anweisungen",
-        "nennungen": 3,
+        "nennungen": 2,
         "personen": 2,
-        "gruppen": {
-          "Entwicklung": 1,
-          "Produkt": 2
-        },
+        "gruppen": {},
         "belege": [
           {
             "quelle": "kanal",
             "person": "PM1",
             "zitat": "Anweisungen liegen jetzt im Team-Ordner.",
+            "ereignis": "anweisungen",
             "runde": 3
           },
           {
@@ -416,6 +405,7 @@
             "quelle": "retro-slot",
             "person": "PM1",
             "zitat": "Ticketbeschreibungen laufen",
+            "ereignis": "anweisungen",
             "runde": 3
           }
         ]
@@ -425,10 +415,7 @@
         "thema": "Updates und Release Notes entwerfen",
         "nennungen": 2,
         "personen": 2,
-        "gruppen": {
-          "Entwicklung": 1,
-          "Produkt": 1
-        },
+        "gruppen": {},
         "belege": [
           {
             "quelle": "kanal",
@@ -446,8 +433,8 @@
       },
       {
         "id": "F3-6",
-        "thema": "Kurze Texte für Oberflächen",
-        "nennungen": 2,
+        "thema": "Kurze Texte in mehreren Varianten entwerfen",
+        "nennungen": 1,
         "personen": 1,
         "gruppen": {},
         "belege": [
@@ -455,12 +442,14 @@
             "quelle": "kanal",
             "person": "DS",
             "zitat": "Texte für leere Zustände in drei Varianten erzeugt. Eine habe ich fast so übernommen.",
+            "ereignis": "texte",
             "runde": 3
           },
           {
             "quelle": "retro-slot",
             "person": "DS",
             "zitat": "Texte für leere Zustände gehen gut.",
+            "ereignis": "texte",
             "runde": 3
           }
         ]
@@ -484,8 +473,8 @@
     "wuensche": [
       {
         "id": "W3-1",
-        "thema": "Beispiele für Arbeit außerhalb von Code und Produkt, auch von außerhalb des Teams",
-        "nennungen": 2,
+        "thema": "Passende Beispiele für diese Aufgaben, auch von außerhalb des Teams",
+        "nennungen": 1,
         "personen": 1,
         "gruppen": {},
         "belege": [
@@ -493,12 +482,6 @@
             "quelle": "retro-slot",
             "person": "DS",
             "zitat": "Für Design braucht es eigene Beispiele. Vielleicht von außerhalb des Teams.",
-            "runde": 3
-          },
-          {
-            "quelle": "kanal",
-            "person": "DS",
-            "zitat": "Hat jemand Erfahrung mit AI für Nutzertest-Auswertung?",
             "runde": 3
           }
         ]
@@ -543,14 +526,14 @@
     {
       "id": "H3-2",
       "beobachtung": "Der Rücklauf des Stimmungs-Checks sinkt von 39 auf 30 Prozent. Eine Person sagt im Retro-Slot, der Check nerve nicht, werde aber vergessen.",
-      "hypothese": "Der Check wird eher vergessen als abgelehnt.",
-      "pruefung": "Im nächsten Check eine freiwillige Zusatzfrage mit einem Klick: Wenn du nicht antwortest, warum? (vergessen · will nicht · anderes)."
+      "hypothese": "Gestützt auf die Aussage einer Person: Der Check wird eher vergessen als abgelehnt.",
+      "pruefung": "Im Retro-Slot anonym auf Zetteln fragen: Wenn du den Check auslässt, warum? (vergessen · will nicht · anderes). Ohne Erinnerung, ohne Namen."
     },
     {
       "id": "H3-3",
-      "beobachtung": "Kurze Texte für Oberflächen funktionieren, längere Texte und Varianten für einen Teil der Arbeit außerhalb von Code und Produkt brauchen noch viel Nacharbeit. Für diese Arbeit wird nach Beispielen von außen gefragt.",
-      "hypothese": "Für diese Arbeit fehlt ein passender Ablauf, nicht die Bereitschaft.",
-      "pruefung": "Den ersten Ablauf-Steckbrief für diese Arbeit schreiben und in Runde 4 zählen, ob er genutzt wird."
+      "beobachtung": "Eine Art kurzer Texte gelingt. Bei anderen Texten und bei Varianten für einen Teil der Aufgaben ist noch viel Nacharbeit nötig, und es wird nach Beispielen gefragt.",
+      "hypothese": "Für diese Aufgaben fehlt noch ein passender Ablauf.",
+      "pruefung": "Den ersten Ablauf-Steckbrief für diese Aufgaben schreiben und in Runde 4 zählen, ob er genutzt wird."
     },
     {
       "id": "H3-4",
@@ -630,40 +613,40 @@
     }
   ],
   "zielvorschlag": {
-    "text": "Das bisherige Ziel ist weitgehend erreicht, offen ist ein Ablauf für eine Rolle. Neu: Bis Mitte November hat jede Rolle einen aufgeschriebenen Ablauf mit AI, den andere übernehmen können.",
-    "begruendung": "Die Teamregel ist fertig, im Kanal sieht man, wer was ausprobiert, und für die meisten Rollen gibt es einen Ablauf. Für eine Rolle fehlt er noch."
+    "text": "Das bisherige Ziel ist weitgehend erreicht. Neu: Bis Mitte November hat jede Rolle einen aufgeschriebenen Ablauf mit AI, den andere übernehmen können.",
+    "begruendung": "Die Teamregel ist fertig, im Kanal sieht man, wer was ausprobiert, und für die meisten Aufgaben gibt es einen Ablauf. Für einen Teil fehlt er noch."
   },
   "tldr": [
     {
-      "satz": "Das Gewicht verschiebt sich deutlich zu dem, was funktioniert: keine Sorgen in dieser Runde, drei Probleme, sieben funktionierende Abläufe.",
+      "satz": "Das Gewicht verschiebt sich zu dem, was funktioniert: keine Sorgen, zwei Probleme, sieben Themen unter „Was funktioniert“. Die meisten Nennungen haben die Review-Checkliste und die Pairing-Stunden.",
       "grundlage": [
         "F3-1",
         "F3-2",
-        "P3-1"
+        "F3-3",
+        "F3-4",
+        "F3-5",
+        "F3-6",
+        "F3-7",
+        "P3-1",
+        "P3-2"
       ],
       "vermutung": false
     },
     {
-      "satz": "Was wirkt, wird geteilt: eine gemeinsame Review-Checkliste, Abläufe aus den Pairing-Stunden und Anweisungen im Team-Ordner.",
+      "satz": "Was wirkt, wird geteilt: die Checkliste, Abläufe aus den Pairing-Stunden und Anweisungen im Team-Ordner. Die Datenfragen sind geklärt, die Teamregel ist fertig.",
       "grundlage": [
         "F3-1",
         "F3-2",
         "F3-4",
-        "V2-1",
-        "V2-2"
-      ],
-      "vermutung": false
-    },
-    {
-      "satz": "Die Datenfragen sind geklärt, die Teamregel ist fertig.",
-      "grundlage": [
         "F3-3",
+        "V2-1",
+        "V2-2",
         "klarheit"
       ],
       "vermutung": false
     },
     {
-      "satz": "Offen bleibt ein Teil der Arbeit außerhalb von Code und Produkt, für den die bekannten Abläufe noch nicht passen.",
+      "satz": "Offen bleibt ein Teil der Aufgaben im Team, für den die bekannten Abläufe noch nicht passen.",
       "grundlage": [
         "P3-1",
         "W3-1",
@@ -678,11 +661,19 @@
         "zuversicht"
       ],
       "vermutung": false
+    },
+    {
+      "satz": "Der Rücklauf des Stimmungs-Checks sinkt von 39 auf 30 Prozent. Die Zuversicht beruht damit auf weniger Antworten.",
+      "grundlage": [
+        "H3-2",
+        "zuversicht"
+      ],
+      "vermutung": false
     }
   ],
   "ziel": {
-    "text": "Bis Mitte November hat jede Rolle einen aufgeschriebenen Ablauf mit AI, den andere übernehmen können. Design zuerst.",
-    "entschieden_am": "2026-10-05",
+    "text": "Bis Mitte November hat jede Rolle einen aufgeschriebenen Ablauf mit AI, den andere übernehmen können. Wir fangen dort an, wo noch keiner läuft.",
+    "entschieden_am": "2026-10-06",
     "quelle": "/puls-entscheiden",
     "beleg": "input/runde-03/feedback.md",
     "aus_zielvorschlag": "angepasst",

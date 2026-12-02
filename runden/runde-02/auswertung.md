@@ -4,10 +4,10 @@ Zeitraum: 2026-09-07 bis 2026-09-18. Erstellt mit `/puls-runde`, Entscheidungen 
 
 ## Zusammenfassung
 
-- Der neue Kanal funktioniert: Austausch ist zum ersten Mal messbar, und die meisten Fragen bekommen eine Antwort. · Grundlage: V1-1, austausch, H2-3
+- Der neue Kanal wird genutzt: Austausch ist zum ersten Mal messbar, 3 von 5 Fragen bekamen eine Antwort. · Grundlage: V1-1, austausch, H2-3
 - Aus der allgemeinen Unsicherheit über Daten sind drei konkrete Fragen geworden, die bei der zuständigen Stelle liegen. · Grundlage: P2-1, F2-7, V1-2
-- Neu als Problem genannt wird der Aufwand, erzeugten Code zu prüfen. · Grundlage: P2-2, S2-1, H2-2
-- Die geteilten Beispiele kommen fast nur aus der Entwicklung. Vermutlich fehlen passende Beispiele für andere Arbeit. (Vermutung) · Grundlage: H2-1, W2-2
+- Neu ist der Zeitaufwand beim Prüfen von erzeugtem Code. Die Sorge, Fehler darin zu übersehen, bestand schon in Runde 1. · Grundlage: P2-2, S2-1, H2-2
+- Zwei Drittel der geteilten Beispiele kommen aus der Entwicklung. Vermutlich fehlen passende Beispiele für andere Arbeit. (Vermutung) · Grundlage: H2-1, W2-2
 
 ## Quellen
 
@@ -31,7 +31,7 @@ Rücklauf Stimmungs-Check: 31 von 80 möglichen Antworten (39 %).
 
 ## Sorgen
 
-**S2-1 · Fehler in erzeugtem Code könnten übersehen werden** · 3 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
+**S2-1 · Fehler in erzeugtem Code könnten übersehen werden** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
 - DEV3, retro-slot: „das hätte in Produktion gehen können“
 - DEV3, kanal: „Ging, aber den Rollback hat es vergessen.“
 - DEV3, stimmung: „Migration ohne Rollback erzeugt, zum Glück gesehen.“
@@ -39,24 +39,24 @@ Rücklauf Stimmungs-Check: 31 von 80 möglichen Antworten (39 %).
 
 ## Probleme
 
-**P2-1 · Offene Fragen, was mit Daten erlaubt ist** · 5 Nennungen von 3 Personen (Entwicklung 1, Produkt 1, Weitere 3)
+**P2-1 · Offene Fragen, was mit Daten erlaubt ist** · 3 Nennungen von 3 Personen (Entwicklung 1, Produkt 1, Weitere 1)
 - PM2, kanal: „Darf ich Support-Tickets mit Kundennamen in den Chat geben?“
 - DEV2, kanal: „Dürfen wir Produktionslogs zum Debuggen verwenden, wenn wir die IDs entfernen?“
 - DS, kanal: „Darf ich Screenshots aus Nutzertests verwenden, wenn keine Gesichter drauf sind?“
 - DS, stimmung: „Unsicher, was ich mit Nutzertests darf.“
 - DS, retro-slot: „Ich warte auf die Teamregel, vorher fasse ich Nutzertests nicht an.“
 
-**P2-2 · Das Review von erzeugtem Code kostet viel Zeit** · 3 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
+**P2-2 · Das Review von erzeugtem Code kostet viel Zeit** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
 - DEV1, retro-slot: „Das Review von AI-Code dauert länger als bei Code von Menschen“
 - DEV1, stimmung: „Review von AI-Code dauert ewig.“
 - DEV1, stimmung: „Review kostet mehr Zeit, als die AI spart.“
 
-**P2-3 · Ergebnisse sind generisch** · 3 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
+**P2-3 · Ergebnisse sind generisch** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
 - PM2, retro-slot: „Die Ergebnisse klingen wie aus einem Ratgeber.“
 - PM2, stimmung: „Wieder generische Ergebnisse.“
 - PM2, kanal: „Hat jemand eine Idee, wie man Ergebnisse weniger generisch bekommt?“
 
-**P2-4 · Erzeugte Dokumentation braucht viel Nacharbeit** · 3 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
+**P2-4 · Erzeugte Dokumentation braucht viel Nacharbeit** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
 - DEV2, kanal: „Musste viel nacharbeiten, aber das Gerüst war da.“
 - DEV2, retro-slot: „Die Doku war mehr Arbeit als gedacht.“
 - DEV2, stimmung: „Viel Nacharbeit bei der Doku.“
@@ -64,32 +64,32 @@ Rücklauf Stimmungs-Check: 31 von 80 möglichen Antworten (39 %).
 
 ## Was funktioniert
 
-**F2-1 · Code und Fehlermeldungen erklären lassen** · 5 Nennungen von 3 Personen (Entwicklung 3, Weitere 2)
+**F2-1 · Code und Fehlermeldungen erklären lassen** · 3 Nennungen von 3 Personen (Entwicklung 2, Weitere 1)
 - DEV2, kanal: „Fehlermeldung aus dem Log erklären lassen. Hat mir die richtige Stelle im Code gezeigt.“
 - DEV2, stimmung: „Erklärung vom Log hat mich direkt zur Stelle geführt.“
 - DEV1, kanal: „Die zweite Hälfte macht den Unterschied.“
 - WS, stimmung: „Code erklären mit dem Tipp aus dem Kanal klappt.“
 - WS, retro-slot: „Code erklären lassen, mit dem Tipp aus dem Kanal. Das hat geholfen.“
 
-**F2-2 · Ticketbeschreibungen und Zusammenfassungen** · 4 Nennungen von 2 Personen (Produkt 2, Weitere 2)
+**F2-2 · Ticketbeschreibungen und Zusammenfassungen** · 2 Nennungen von 2 Personen (Gruppe nicht ausgewiesen)
 - PM1, kanal: „Ticketbeschreibung aus einer Slack-Diskussion zusammenfassen lassen. Spart mir jeden Morgen eine Viertelstunde.“
 - PM1, retro-slot: „Das spart mir jeden Tag Zeit.“
 - TL, kanal: „alte Notizen zusammenfassen lassen. Hat gut funktioniert.“
 - TL, retro-slot: „Zusammenfassungen.“
 
-**F2-3 · Tests mit AI schreiben** · 2 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
+**F2-3 · Tests mit AI schreiben** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
 - DEV1, kanal: „Tests für den Export-Service mit Claude Code geschrieben. 40 Minuten statt geschätzt zwei Stunden.“
 - DEV1, stimmung: „Tests in der Hälfte der Zeit.“
 
-**F2-4 · Validierungslogik erzeugen lassen** · 2 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
+**F2-4 · Validierungslogik erzeugen lassen** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
 - DEV3, kanal: „Hat beim ersten Mal gestimmt, Tests dazu auch.“
 - DEV3, stimmung: „IBAN-Regex hat beim ersten Mal gestimmt.“
 
-**F2-5 · Muster in Interviewnotizen finden** · 2 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
+**F2-5 · Muster in Interviewnotizen finden** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
 - PM1, kanal: „Interviewnotizen ohne Namen in den Chat gegeben und nach Mustern gefragt.“
 - PM1, stimmung: „Interviewmuster gefunden, eins war erfunden. Trotzdem hilfreich.“
 
-**F2-6 · Der Kanal macht sichtbar, wer was ausprobiert** · 2 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
+**F2-6 · Der Kanal macht sichtbar, wer was ausprobiert** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
 - TL, stimmung: „Kanal ist gestartet, gute Idee.“
 - TL, retro-slot: „Ich sehe jetzt, wer was macht.“
 
@@ -99,9 +99,8 @@ Rücklauf Stimmungs-Check: 31 von 80 möglichen Antworten (39 %).
 
 ## Wünsche
 
-**W2-1 · Abläufe Schritt für Schritt sehen, nicht nur Ergebnisse** · 2 Nennungen von 2 Personen (Entwicklung 1, Produkt 1)
+**W2-1 · Abläufe Schritt für Schritt sehen, nicht nur Ergebnisse** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
 - PM2, retro-slot: „Ich würde gern mal sehen, wie jemand das Schritt für Schritt macht“
-- DEV3, kanal: „Das will ich auch. Machst du das mit einem festen Prompt?“
 
 **W2-2 · Beispiele für Arbeit außerhalb von Code** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
 - DS, retro-slot: „Die Beispiele sind fast alle Code. Für mich ist da wenig dabei.“
@@ -127,7 +126,7 @@ Prüfung: In Runde 3 zählen, wie viele Fragen beantwortet werden und von wie vi
 ## Rückblick auf die Vorschläge der Vorrunde
 
 - **V1-1 Einen offenen AI-Kanal eröffnen** (angenommen, umgesetzt): Austausch nicht messbar → 3,0, bewegt: nicht bewertbar. Austausch ist zum ersten Mal messbar. Ob er sich bewegt, zeigt erst Runde 3. Beleg: Kanal seit 7. September, 22 Beiträge (AI-Kanal).
-- **V1-2 Eine Teamregel zu Daten auf einer Seite** (angenommen, umgesetzt): Klarheit 2,1 → 3,3, bewegt: ja. Klarheit ist deutlich gestiegen. Die Messung hat gewechselt, und drei Fragen sind noch offen. Beleg: Entwurf auf einer Seite, drei Fragen an die Datenschutzbeauftragte (Retro-Slot).
+- **V1-2 Eine Teamregel zu Daten auf einer Seite** (angenommen, umgesetzt): Klarheit 2,1 → 3,3, bewegt: ja. Klarheit ist deutlich gestiegen, drei Fragen sind noch offen. Ob die Teamregel den Anstieg bewirkt hat, lässt sich wegen des Messwechsels nicht trennen. Beleg: Entwurf auf einer Seite, drei Fragen an die Datenschutzbeauftragte (Retro-Slot).
 - **V1-3 Eine Pairing-Stunde pro Woche** (zurückgestellt, nicht umgesetzt): Nutzung im Alltag 2,3 → 2,8, bewegt: ja. Nutzung ist auch ohne Pairing gestiegen. Der Wunsch, Abläufe Schritt für Schritt zu sehen, kommt wieder. Beleg: Zurückgestellt, keine Pairing-Stunde in dieser Runde (Retro-Slot).
 
 ## Vorschläge
@@ -149,7 +148,7 @@ Entscheidung des Teams: abgelehnt. Der Kanal soll locker bleiben, sonst postet n
 
 ## Ziel
 
-Zielvorschlag des Systems: Das Ziel beibehalten und ergänzen: Jede Rolle hat mindestens einen Ablauf mit AI, der im Alltag funktioniert. (Der Entwurf der Teamregel klärt viele Datenfragen, drei liegen bei der zuständigen Stelle. Im Kanal sieht man, wer was ausprobiert. Offen ist, dass die Beispiele fast nur aus der Entwicklung kommen.)
+Zielvorschlag des Systems: Das Ziel beibehalten und ergänzen: Jede Rolle hat mindestens einen Ablauf mit AI, der im Alltag funktioniert. (Der Entwurf der Teamregel klärt viele Datenfragen, drei liegen bei der zuständigen Stelle. Im Kanal sieht man, wer was ausprobiert. Offen ist, dass zwei Drittel der geteilten Beispiele aus der Entwicklung kommen.)
 
 **Ziel des Teams** (entschieden am 2026-09-21, übernommen, Vorziel: ergänzt):
 

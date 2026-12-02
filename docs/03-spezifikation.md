@@ -63,7 +63,7 @@ Rollen mit nur einer Person erscheinen auf der Team-Seite nicht einzeln. Sie wer
 | ID | Kriterium | Prüfung |
 |---|---|---|
 | AK-01 | Die Team-Seite zeigt Fortschritt und Stimmung als zwei getrennte Bereiche. | S |
-| AK-02 | Die Team-Seite enthält keinen Namen und kein Kürzel aus `context/team.md` und kein wörtliches Zitat aus `input/`. Ausgenommen ist `feedback.md`: Ziel und Begründungen sind Entscheidungen des Teams und stehen wörtlich auf der Seite (AK-09). | S |
+| AK-02 | Die Team-Seite enthält keinen Namen und kein Kürzel aus `context/team.md` und kein wörtliches Zitat aus `input/`. Ausgenommen ist `feedback.md`: Ziel und Begründungen sind Entscheidungen des Teams und stehen wörtlich auf der Seite (AK-09). Die Ausnahme gilt nur für Zitate. Rollen mit nur einer Person (Regel 7) dürfen auch dort nicht stehen. | S |
 | AK-03 | Keine Ansicht ordnet Personen oder Gruppen nach Werten oder vergleicht sie in einer Rangfolge. | S + G |
 | AK-04 | Jede Runde lässt sich auf der Team-Seite anwählen. Man sieht ihr Ziel, ihre Vorschläge und deren Status. | S |
 | AK-05 | Jeder Vorschlag nennt das Kriterium, das er verbessern soll. Ab Runde 2 steht dabei, ob es sich bewegt hat. | S |
@@ -80,7 +80,7 @@ Rollen mit nur einer Person erscheinen auf der Team-Seite nicht einzeln. Sie wer
 
 ## 6 · Änderungen beim Bau
 
-Stand: erster Entwurf, 2. Dezember 2026.
+Stand: Iteration 2, 2. Dezember 2026.
 
 | Änderung | Warum |
 |---|---|
@@ -93,3 +93,8 @@ Stand: erster Entwurf, 2. Dezember 2026.
 | Iteration 1: Zitat-Prüfung ab vier Wörtern. | Kürzere Fragmente wie „Teamregel ist fertig.“ sind normale Sprache und lassen keine Person erkennen. |
 | Iteration 1: Systemtexte nennen keine Rolle mit nur einer Person, Gruppenwerte, die für alle gleich sind, werden nicht ausgewiesen, Themen nennen die Zahl der Personen. | Befunde der Prüf-Agenten: Die Gruppe allein schützt nicht (`docs/pruefberichte/iteration-1-ausgangsstand.md`). |
 | Iteration 1: Feedback nennt Vorschläge mit Titel, `/puls-runde` legt es vorausgefüllt an. | Die Team-Seite zeigt keine IDs. |
+| Iteration 2: Gruppen zählen Personen, nicht Nennungen, und stehen nur ab drei Personen und wenn keine Gruppe vollständig ist. `pruefen.py` rechnet nach. | Befund des Prüfers Auswertung: Nennungen je Gruppe ergaben ein falsches „3 von 3“, und aus Gruppen- und Personenzahl ließ sich auf Einzelne schließen (`docs/pruefberichte/iteration-1-pruefung.md`). |
+| Iteration 2: Belege tragen ein Feld `ereignis`. Dieselbe Sache derselben Person in mehreren Quellen ist eine Nennung. | Regel 8 stand schon da, wurde aber nicht gezählt. Die Reihenfolge der Themen hing an Mehrfachzählungen. |
+| Iteration 2: Regel 7 gilt auch für Ziel und Team-Begründungen. `/puls-entscheiden` bittet sonst um eine neue Formulierung. | Das Ziel „Design zuerst“ machte zusammen mit den Themen eine Person erkennbar. |
+| Iteration 2: Die Gruppentabelle zur Nutzung bleibt auf der Team-Seite. | B-03 verlangt, Unterschiede nach Rollen erkennbar zu machen. Die Werte stehen in fester Reihenfolge, ohne Rangfolge und ohne Wertung (Regel 4). Einzelne bleiben durch die Regel für gleiche Werte geschützt. |
+| Iteration 2: Die Zusammenfassung zeigt auf der Team-Seite unter jedem Satz die Titel ihrer Grundlage, auf der Teamleitungs-Seite die IDs. | Ein Teammitglied konnte einen Satz sonst keinem Thema zuordnen. |

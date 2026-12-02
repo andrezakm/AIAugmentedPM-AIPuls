@@ -26,9 +26,9 @@
   },
 
   "raster": {
-    "sorgen":       [{"id": "S2-1", "thema": "Neutrale Umschreibung", "nennungen": 3, "personen": 1,
-                      "gruppen": {"Entwicklung": 3},
-                      "belege": [{"quelle": "retro-slot", "runde": 2, "person": "DEV1", "zitat": "…"}]}],
+    "sorgen":       [{"id": "S2-1", "thema": "Neutrale Umschreibung", "nennungen": 3, "personen": 3,
+                      "gruppen": {"Entwicklung": 2, "Weitere": 1},
+                      "belege": [{"quelle": "retro-slot", "runde": 2, "person": "DEV1", "zitat": "…", "ereignis": "rollback"}]}],
     "probleme":     [],
     "funktioniert": [],
     "wuensche":     []
@@ -74,6 +74,9 @@
 
 - Kriterien: `nutzung`, `austausch`, `zuversicht`, `klarheit`. Ebene Fortschritt: `nutzung`, `austausch`. Ebene Stimmung: `zuversicht`, `klarheit`.
 - `thema`, `titel`, `beschreibung`, `hypothese`, `einordnung`, `tldr` enthalten keine Namen, keine Kürzel und keine wörtlichen Zitate aus `input/`. Zitate stehen nur in `belege[].zitat`.
-- Gruppen nur nach `context/team.md`. Keine Einzelrollen. Kommen alle Nennungen eines Themas von einer Person, bleibt `gruppen` leer (`{}`).
+- `nennungen`: Zahl der verschiedenen Paare aus Person und `ereignis`. Belege ohne `ereignis` zählen je einzeln. Gleiches `ereignis` bei derselben Person heißt: dieselbe Sache, in mehreren Quellen gesagt.
+- `personen`: Zahl der verschiedenen Kürzel.
+- `gruppen`: Zahl der verschiedenen Personen je Gruppe nach `context/team.md`. Bleibt leer (`{}`), wenn weniger als drei Personen das Thema nennen oder eine Gruppe vollständig vertreten ist. `scripts/pruefen.py` rechnet das nach.
+- Keine Einzelrollen, auch nicht als Arbeitsgebiet.
 - `tldr`: zwei bis fünf Sätze, jede ID in `grundlage` gibt es in dieser Runde (bei Rückblicken: die Vorschlags-ID der Vorrunde).
 - IDs: `S`, `P`, `F`, `W` für die Raster, `H` für Hypothesen, `V` für Vorschläge, jeweils `Runde-laufende Nummer`.

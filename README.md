@@ -31,18 +31,19 @@ Erfassen ──► Auswerten ──► Vorschlagen ──► Feedback ──► 
 2. `context/team.md` durch dein Team ersetzen: Kürzel, Rollen, Gruppen mit mindestens zwei Personen, Frequenz, AI-Kanal.
 3. Die Beispieldaten entfernen: `input/runde-*`, `runden/runde-*`, `output/*`, Einträge in `fragen.md`.
 4. `/puls-start` ausführen. Es erzeugt Startumfrage, Interviewleitfaden und eine Nachricht an das Team, welche Quellen einfließen. Alles landet in `input/runde-01/vorbereitung/` und wird nicht ausgewertet.
+5. Spätestens zu Beginn von Runde 2: einen AI-Kanal anlegen (`vorlagen/kanal.md`) und den Stimmungs-Check starten (`vorlagen/stimmungs-check.md`). In Runde 1 darf der Kanal fehlen, Austausch ist dann „nicht messbar“.
 
 ### Jede Runde
 
 | Schritt | Wer | Was |
 |---|---|---|
 | 1 | Teamleitung | Eingänge nach `input/runde-NN/` legen. Formate stehen in `vorlagen/`. Runde 1: Startumfrage, Interviews, Nutzung. Danach: Retro-Slot, AI-Kanal, Stimmungs-Check, Nutzung. |
-| 2 | Claude | `/puls-runde NN` wertet aus, schreibt die Zusammenfassung, macht Vorschläge und einen Zielvorschlag und legt `input/runde-NN/feedback.md` vorausgefüllt an. Hat der Kanal-Export keine Spalte `typ`, zeigt Claude zuerst eine Verschlagwortung zur Freigabe. |
-| 3 | Team | Bespricht die Seite in 15 bis 20 Minuten. Die Teamleitung ergänzt `input/runde-NN/feedback.md` (Format: `vorlagen/feedback.md`): Welche Vorschläge gehen wir an, mit Titel wie auf der Seite, welches Ziel gilt, wörtlich? |
+| 2 | Claude | `/puls-runde NN` wertet aus, schreibt die Zusammenfassung, macht Vorschläge und einen Zielvorschlag und legt `input/runde-NN/feedback.md` vorausgefüllt an. Hat der Kanal-Export keine Spalte `typ`, zeigt Claude zuerst eine Verschlagwortung zur Freigabe. Danach die Prüf-Agenten laufen lassen (siehe unten), bevor das Team die Seite sieht. |
+| 3 | Team | Bespricht `output/team.html` in 15 bis 20 Minuten. Die Teamleitung ergänzt `input/runde-NN/feedback.md` (Format: `vorlagen/feedback.md`): Welche Vorschläge gehen wir an, mit Titel wie auf der Seite, welches Ziel gilt, wörtlich? |
 | 4 | Claude | `/puls-entscheiden NN` trägt Entscheidungen und Ziel ein und baut die Seiten. |
-| 5 | Teamleitung | Prüf-Agenten laufen lassen (siehe unten), dann `output/team.html` mit dem Team teilen. |
+| 5 | Teamleitung | `python3 scripts/pruefen.py`, dann `output/team.html` mit dem Team teilen. |
 
-Fragen zwischendurch: `/puls-frage`, zum Beispiel „Warum ist Klarheit gestiegen?“. Jede Frage landet in `fragen.md`. Was jemand nachfragen muss, war auf der Seite nicht klar genug.
+Fragen zwischendurch: `/puls-frage`, zum Beispiel „Warum ist Klarheit gestiegen?“. Jede Frage landet in `fragen.md`. Was jemand nachfragen muss, war auf der Seite nicht klar genug. Claude Code läuft im Repo der Teamleitung, und dort liegen auch die Rohdaten. Fragen aus dem Team stellt deshalb die Teamleitung im Team-Modus von `/puls-frage`. Wer das Repo selbst öffnen soll, bekommt eine Kopie ohne `input/`, ohne `auswertung.md` und ohne `output/teamleitung.html`.
 
 ### Von Hand
 
@@ -80,4 +81,4 @@ Beide liefern ein Urteil je Kriterium und Befunde mit Fundstelle. Die Berichte a
 
 ## Datenschutz
 
-Die Team-Seite enthält keine Namen, keine Kürzel und keine wörtlichen Zitate. Rollen mit nur einer Person erscheinen nur in Gruppen. Die Nutzung erscheint nur für Gruppen, nie für Personen. Haben alle in einer Gruppe denselben Wert, wird er nicht ausgewiesen, weil sonst jeder Einzelwert bekannt wäre. Rollen mit nur einer Person nennt das System nie. Andere Kanäle, Direktnachrichten und E-Mails fließen nie ein. Für ein echtes Team: `input/`, `runden/` und `output/` nicht in ein öffentliches Repo committen.
+Die Team-Seite enthält keine Namen, keine Kürzel und keine wörtlichen Zitate. Rollen mit nur einer Person erscheinen nur in Gruppen. Die Nutzung erscheint nur für Gruppen, nie für Personen. Haben alle in einer Gruppe denselben Wert, wird er nicht ausgewiesen, weil sonst jeder Einzelwert bekannt wäre. Bei Themen stehen Gruppen erst ab drei Personen. Rollen mit nur einer Person nennt das System nie, auch nicht im Ziel des Teams. Andere Kanäle, Direktnachrichten und E-Mails fließen nie ein. Für ein echtes Team: `input/`, `runden/` und `output/` nicht in ein öffentliches Repo committen.

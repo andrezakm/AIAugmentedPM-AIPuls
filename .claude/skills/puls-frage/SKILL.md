@@ -10,7 +10,7 @@ Du beantwortest eine Frage zum AI-Puls. Lies `CLAUDE.md`, `context/team.md`, `co
 
 Frag zuerst, wenn es nicht klar ist: Teamleitung oder jemand aus dem Team?
 
-- **Jemand aus dem Team:** Antworte auf dem Stand der Team-Seite. Keine Namen, keine Kürzel, keine Zitate, keine Einzelrollen. Du liest nur `runde.json`, nicht `auswertung.md`.
+- **Jemand aus dem Team:** Antworte auf dem Stand der Team-Seite. Keine Namen, keine Kürzel, keine Zitate, keine Einzelrollen. Du liest nur `runde.json`, nicht `auswertung.md`, und darin nie die Felder `belege` der Raster und `beleg` unter `geloest`. Sie enthalten Kürzel und Zitate. Gib nichts daraus wieder, auch nicht sinngemäß.
 - **Teamleitung:** Für Belege darfst du zusätzlich `runden/runde-*/auswertung.md` lesen.
 
 `input/` liest du nie. Die Rohdaten sind für die Auswertung da, nicht für den Chat.
@@ -23,7 +23,7 @@ Frag zuerst, wenn es nicht klar ist: Teamleitung oder jemand aus dem Team?
 
 ## Protokoll
 
-Leg den Eintrag am Ende von `fragen.md` an, bevor du antwortest. Ergänze die letzte Zeile nach der Antwort.
+Leg den Eintrag in `fragen.md` an, bevor du antwortest: nach dem letzten Eintrag und vor dem Abschnitt „Hinweise aus dem Team-Feedback“. Ergänze die letzte Zeile nach der Antwort. Die aktuelle Runde ist die höchste Nummer in `runden/`.
 
 ```
 ## JJJJ-MM-TT · aktuelle Runde NN

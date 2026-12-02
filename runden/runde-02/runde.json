@@ -165,7 +165,7 @@
       {
         "id": "S2-1",
         "thema": "Fehler in erzeugtem Code könnten übersehen werden",
-        "nennungen": 3,
+        "nennungen": 1,
         "personen": 1,
         "gruppen": {},
         "belege": [
@@ -173,18 +173,21 @@
             "quelle": "retro-slot",
             "person": "DEV3",
             "zitat": "das hätte in Produktion gehen können",
+            "ereignis": "rollback",
             "runde": 2
           },
           {
             "quelle": "kanal",
             "person": "DEV3",
             "zitat": "Ging, aber den Rollback hat es vergessen.",
+            "ereignis": "rollback",
             "runde": 2
           },
           {
             "quelle": "stimmung",
             "person": "DEV3",
             "zitat": "Migration ohne Rollback erzeugt, zum Glück gesehen.",
+            "ereignis": "rollback",
             "runde": 2
           }
         ]
@@ -194,12 +197,12 @@
       {
         "id": "P2-1",
         "thema": "Offene Fragen, was mit Daten erlaubt ist",
-        "nennungen": 5,
+        "nennungen": 3,
         "personen": 3,
         "gruppen": {
           "Entwicklung": 1,
           "Produkt": 1,
-          "Weitere": 3
+          "Weitere": 1
         },
         "belege": [
           {
@@ -218,18 +221,21 @@
             "quelle": "kanal",
             "person": "DS",
             "zitat": "Darf ich Screenshots aus Nutzertests verwenden, wenn keine Gesichter drauf sind?",
+            "ereignis": "nutzertests",
             "runde": 2
           },
           {
             "quelle": "stimmung",
             "person": "DS",
             "zitat": "Unsicher, was ich mit Nutzertests darf.",
+            "ereignis": "nutzertests",
             "runde": 2
           },
           {
             "quelle": "retro-slot",
             "person": "DS",
             "zitat": "Ich warte auf die Teamregel, vorher fasse ich Nutzertests nicht an.",
+            "ereignis": "nutzertests",
             "runde": 2
           }
         ]
@@ -237,7 +243,7 @@
       {
         "id": "P2-2",
         "thema": "Das Review von erzeugtem Code kostet viel Zeit",
-        "nennungen": 3,
+        "nennungen": 1,
         "personen": 1,
         "gruppen": {},
         "belege": [
@@ -245,18 +251,21 @@
             "quelle": "retro-slot",
             "person": "DEV1",
             "zitat": "Das Review von AI-Code dauert länger als bei Code von Menschen",
+            "ereignis": "review",
             "runde": 2
           },
           {
             "quelle": "stimmung",
             "person": "DEV1",
             "zitat": "Review von AI-Code dauert ewig.",
+            "ereignis": "review",
             "runde": 2
           },
           {
             "quelle": "stimmung",
             "person": "DEV1",
             "zitat": "Review kostet mehr Zeit, als die AI spart.",
+            "ereignis": "review",
             "runde": 2
           }
         ]
@@ -264,7 +273,7 @@
       {
         "id": "P2-3",
         "thema": "Ergebnisse sind generisch",
-        "nennungen": 3,
+        "nennungen": 1,
         "personen": 1,
         "gruppen": {},
         "belege": [
@@ -272,18 +281,21 @@
             "quelle": "retro-slot",
             "person": "PM2",
             "zitat": "Die Ergebnisse klingen wie aus einem Ratgeber.",
+            "ereignis": "generisch",
             "runde": 2
           },
           {
             "quelle": "stimmung",
             "person": "PM2",
             "zitat": "Wieder generische Ergebnisse.",
+            "ereignis": "generisch",
             "runde": 2
           },
           {
             "quelle": "kanal",
             "person": "PM2",
             "zitat": "Hat jemand eine Idee, wie man Ergebnisse weniger generisch bekommt?",
+            "ereignis": "generisch",
             "runde": 2
           }
         ]
@@ -291,7 +303,7 @@
       {
         "id": "P2-4",
         "thema": "Erzeugte Dokumentation braucht viel Nacharbeit",
-        "nennungen": 3,
+        "nennungen": 1,
         "personen": 1,
         "gruppen": {},
         "belege": [
@@ -299,18 +311,21 @@
             "quelle": "kanal",
             "person": "DEV2",
             "zitat": "Musste viel nacharbeiten, aber das Gerüst war da.",
+            "ereignis": "doku",
             "runde": 2
           },
           {
             "quelle": "retro-slot",
             "person": "DEV2",
             "zitat": "Die Doku war mehr Arbeit als gedacht.",
+            "ereignis": "doku",
             "runde": 2
           },
           {
             "quelle": "stimmung",
             "person": "DEV2",
             "zitat": "Viel Nacharbeit bei der Doku.",
+            "ereignis": "doku",
             "runde": 2
           }
         ]
@@ -320,23 +335,25 @@
       {
         "id": "F2-1",
         "thema": "Code und Fehlermeldungen erklären lassen",
-        "nennungen": 5,
+        "nennungen": 3,
         "personen": 3,
         "gruppen": {
-          "Entwicklung": 3,
-          "Weitere": 2
+          "Entwicklung": 2,
+          "Weitere": 1
         },
         "belege": [
           {
             "quelle": "kanal",
             "person": "DEV2",
             "zitat": "Fehlermeldung aus dem Log erklären lassen. Hat mir die richtige Stelle im Code gezeigt.",
+            "ereignis": "log",
             "runde": 2
           },
           {
             "quelle": "stimmung",
             "person": "DEV2",
             "zitat": "Erklärung vom Log hat mich direkt zur Stelle geführt.",
+            "ereignis": "log",
             "runde": 2
           },
           {
@@ -349,12 +366,14 @@
             "quelle": "stimmung",
             "person": "WS",
             "zitat": "Code erklären mit dem Tipp aus dem Kanal klappt.",
+            "ereignis": "tipp",
             "runde": 2
           },
           {
             "quelle": "retro-slot",
             "person": "WS",
             "zitat": "Code erklären lassen, mit dem Tipp aus dem Kanal. Das hat geholfen.",
+            "ereignis": "tipp",
             "runde": 2
           }
         ]
@@ -362,35 +381,36 @@
       {
         "id": "F2-2",
         "thema": "Ticketbeschreibungen und Zusammenfassungen",
-        "nennungen": 4,
+        "nennungen": 2,
         "personen": 2,
-        "gruppen": {
-          "Produkt": 2,
-          "Weitere": 2
-        },
+        "gruppen": {},
         "belege": [
           {
             "quelle": "kanal",
             "person": "PM1",
             "zitat": "Ticketbeschreibung aus einer Slack-Diskussion zusammenfassen lassen. Spart mir jeden Morgen eine Viertelstunde.",
+            "ereignis": "tickets",
             "runde": 2
           },
           {
             "quelle": "retro-slot",
             "person": "PM1",
             "zitat": "Das spart mir jeden Tag Zeit.",
+            "ereignis": "tickets",
             "runde": 2
           },
           {
             "quelle": "kanal",
             "person": "TL",
             "zitat": "alte Notizen zusammenfassen lassen. Hat gut funktioniert.",
+            "ereignis": "notizen",
             "runde": 2
           },
           {
             "quelle": "retro-slot",
             "person": "TL",
             "zitat": "Zusammenfassungen.",
+            "ereignis": "notizen",
             "runde": 2
           }
         ]
@@ -398,7 +418,7 @@
       {
         "id": "F2-3",
         "thema": "Tests mit AI schreiben",
-        "nennungen": 2,
+        "nennungen": 1,
         "personen": 1,
         "gruppen": {},
         "belege": [
@@ -406,12 +426,14 @@
             "quelle": "kanal",
             "person": "DEV1",
             "zitat": "Tests für den Export-Service mit Claude Code geschrieben. 40 Minuten statt geschätzt zwei Stunden.",
+            "ereignis": "tests",
             "runde": 2
           },
           {
             "quelle": "stimmung",
             "person": "DEV1",
             "zitat": "Tests in der Hälfte der Zeit.",
+            "ereignis": "tests",
             "runde": 2
           }
         ]
@@ -419,7 +441,7 @@
       {
         "id": "F2-4",
         "thema": "Validierungslogik erzeugen lassen",
-        "nennungen": 2,
+        "nennungen": 1,
         "personen": 1,
         "gruppen": {},
         "belege": [
@@ -427,12 +449,14 @@
             "quelle": "kanal",
             "person": "DEV3",
             "zitat": "Hat beim ersten Mal gestimmt, Tests dazu auch.",
+            "ereignis": "iban",
             "runde": 2
           },
           {
             "quelle": "stimmung",
             "person": "DEV3",
             "zitat": "IBAN-Regex hat beim ersten Mal gestimmt.",
+            "ereignis": "iban",
             "runde": 2
           }
         ]
@@ -440,7 +464,7 @@
       {
         "id": "F2-5",
         "thema": "Muster in Interviewnotizen finden",
-        "nennungen": 2,
+        "nennungen": 1,
         "personen": 1,
         "gruppen": {},
         "belege": [
@@ -448,12 +472,14 @@
             "quelle": "kanal",
             "person": "PM1",
             "zitat": "Interviewnotizen ohne Namen in den Chat gegeben und nach Mustern gefragt.",
+            "ereignis": "muster",
             "runde": 2
           },
           {
             "quelle": "stimmung",
             "person": "PM1",
             "zitat": "Interviewmuster gefunden, eins war erfunden. Trotzdem hilfreich.",
+            "ereignis": "muster",
             "runde": 2
           }
         ]
@@ -461,7 +487,7 @@
       {
         "id": "F2-6",
         "thema": "Der Kanal macht sichtbar, wer was ausprobiert",
-        "nennungen": 2,
+        "nennungen": 1,
         "personen": 1,
         "gruppen": {},
         "belege": [
@@ -469,12 +495,14 @@
             "quelle": "stimmung",
             "person": "TL",
             "zitat": "Kanal ist gestartet, gute Idee.",
+            "ereignis": "kanal",
             "runde": 2
           },
           {
             "quelle": "retro-slot",
             "person": "TL",
             "zitat": "Ich sehe jetzt, wer was macht.",
+            "ereignis": "kanal",
             "runde": 2
           }
         ]
@@ -499,23 +527,14 @@
       {
         "id": "W2-1",
         "thema": "Abläufe Schritt für Schritt sehen, nicht nur Ergebnisse",
-        "nennungen": 2,
-        "personen": 2,
-        "gruppen": {
-          "Entwicklung": 1,
-          "Produkt": 1
-        },
+        "nennungen": 1,
+        "personen": 1,
+        "gruppen": {},
         "belege": [
           {
             "quelle": "retro-slot",
             "person": "PM2",
             "zitat": "Ich würde gern mal sehen, wie jemand das Schritt für Schritt macht",
-            "runde": 2
-          },
-          {
-            "quelle": "kanal",
-            "person": "DEV3",
-            "zitat": "Das will ich auch. Machst du das mit einem festen Prompt?",
             "runde": 2
           }
         ]
@@ -581,7 +600,7 @@
       "vorher": 2.1,
       "nachher": 3.3,
       "bewegt": "ja",
-      "einordnung": "Klarheit ist deutlich gestiegen. Die Messung hat gewechselt, und drei Fragen sind noch offen."
+      "einordnung": "Klarheit ist deutlich gestiegen, drei Fragen sind noch offen. Ob die Teamregel den Anstieg bewirkt hat, lässt sich wegen des Messwechsels nicht trennen."
     },
     {
       "vorschlag": "V1-3",
@@ -630,11 +649,11 @@
   ],
   "zielvorschlag": {
     "text": "Das Ziel beibehalten und ergänzen: Jede Rolle hat mindestens einen Ablauf mit AI, der im Alltag funktioniert.",
-    "begruendung": "Der Entwurf der Teamregel klärt viele Datenfragen, drei liegen bei der zuständigen Stelle. Im Kanal sieht man, wer was ausprobiert. Offen ist, dass die Beispiele fast nur aus der Entwicklung kommen."
+    "begruendung": "Der Entwurf der Teamregel klärt viele Datenfragen, drei liegen bei der zuständigen Stelle. Im Kanal sieht man, wer was ausprobiert. Offen ist, dass zwei Drittel der geteilten Beispiele aus der Entwicklung kommen."
   },
   "tldr": [
     {
-      "satz": "Der neue Kanal funktioniert: Austausch ist zum ersten Mal messbar, und die meisten Fragen bekommen eine Antwort.",
+      "satz": "Der neue Kanal wird genutzt: Austausch ist zum ersten Mal messbar, 3 von 5 Fragen bekamen eine Antwort.",
       "grundlage": [
         "V1-1",
         "austausch",
@@ -652,7 +671,7 @@
       "vermutung": false
     },
     {
-      "satz": "Neu als Problem genannt wird der Aufwand, erzeugten Code zu prüfen.",
+      "satz": "Neu ist der Zeitaufwand beim Prüfen von erzeugtem Code. Die Sorge, Fehler darin zu übersehen, bestand schon in Runde 1.",
       "grundlage": [
         "P2-2",
         "S2-1",
@@ -661,7 +680,7 @@
       "vermutung": false
     },
     {
-      "satz": "Die geteilten Beispiele kommen fast nur aus der Entwicklung. Vermutlich fehlen passende Beispiele für andere Arbeit.",
+      "satz": "Zwei Drittel der geteilten Beispiele kommen aus der Entwicklung. Vermutlich fehlen passende Beispiele für andere Arbeit.",
       "grundlage": [
         "H2-1",
         "W2-2"

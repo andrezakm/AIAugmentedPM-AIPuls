@@ -42,6 +42,19 @@ def einzelrollen():
     return [st for st, n in zaehler.items() if n == 1]
 
 
+def gruppengroessen():
+    """Kürzel -> Gruppe und Gruppe -> Zahl der Personen, aus context/team.md."""
+    text = (ROOT / "context" / "team.md").read_text(encoding="utf-8")
+    abschnitt = text.split("## Personen", 1)[1].split("##", 1)[0]
+    kuerzel, gruppen = {}, {}
+    for zeile in abschnitt.splitlines():
+        teile = [t.strip() for t in zeile.strip().strip("|").split("|")]
+        if len(teile) >= 3 and teile[0] not in ("Kürzel", "") and not set(teile[0]) <= set("-"):
+            kuerzel[teile[0]] = teile[2]
+            gruppen[teile[2]] = gruppen.get(teile[2], 0) + 1
+    return {"kuerzel": kuerzel, "gruppen": gruppen}
+
+
 def team():
     text = (ROOT / "context" / "team.md").read_text(encoding="utf-8")
     abschnitt = text.split("## Personen", 1)[1].split("##", 1)[0]
@@ -115,13 +128,27 @@ def main():
     melde("AK-02", not gefunden, f"Kein wörtliches Zitat aus input/ auf der Team-Seite ({len(zitate)} Zitate, {len(saetze)} Sätze geprüft)"
           if not gefunden else f"Zitate gefunden: {gefunden[:3]}")
 
-    # AK-02: keine Einzelrollen in Systemtexten (Ziel und Team-Begründungen sind Worte des Teams)
-    systemtext = text
+    # AK-02: keine Einzelrollen, auch nicht in Ziel und Team-Begründungen (Regel 7 gilt für alles auf der Team-Seite)
+    rollen = [st for st in einzelrollen() if re.search(rf"(?<![\w-]){re.escape(st)}\w*(?!-)", text)]
+    melde("AK-02", not rollen, "Keine Rolle mit nur einer Person auf der Team-Seite" if not rollen else f"Einzelrolle genannt: {rollen}")
+
+    # AK-02 und AK-07: Gruppen zählen Personen, Nennungen zählen Ereignisse
+    groesse = gruppengroessen()
+    probleme = []
     for r in runden:
-        for t in ([r["ziel"]["text"]] if r.get("ziel") else []) + [v.get("begruendung_team") or "" for v in r["vorschlaege"]]:
-            systemtext = systemtext.replace(t, " ")
-    rollen = [st for st in einzelrollen() if re.search(rf"(?<![\w-]){re.escape(st)}\w*(?!-)", systemtext)]
-    melde("AK-02", not rollen, "Keine Rolle mit nur einer Person in den Texten des Systems" if not rollen else f"Einzelrolle genannt: {rollen}")
+        for liste in r["raster"].values():
+            for t in liste:
+                personen = {b["person"] for b in t["belege"]}
+                ereignisse = {(b["person"], b.get("ereignis") or i) for i, b in enumerate(t["belege"])}
+                je = {}
+                for k in personen:
+                    je[groesse["kuerzel"][k]] = je.get(groesse["kuerzel"][k], 0) + 1
+                zeigen = len(personen) >= 3 and all(n < groesse["gruppen"][g] for g, n in je.items())
+                soll = dict(sorted(je.items())) if zeigen else {}
+                if t["personen"] != len(personen) or t["nennungen"] != len(ereignisse) or t["gruppen"] != soll:
+                    probleme.append(f'{t["id"]}: {t["nennungen"]}/{t["personen"]}/{t["gruppen"]} statt {len(ereignisse)}/{len(personen)}/{soll}')
+    melde("AK-07", not probleme, "Nennungen zählen Ereignisse, Personen sind verschieden, Gruppen nur ab drei Personen und nie vollständig"
+          if not probleme else "; ".join(probleme[:4]))
     gleich = re.findall(r'data-label="Skills oder Claude Code">(\d+) von (\d+)<', team_html)
     gleich = [f"{a} von {b}" for a, b in gleich if a == "0" or a == b]
     melde("AK-02", not gleich, "Kein Gruppenwert, der für alle in der Gruppe gleich ist" if not gleich else f"Gruppenwerte verraten Einzelne: {gleich}")
@@ -263,7 +290,7 @@ def ausgabe():
     breite = max(len(t) for _, _, t in ergebnisse)
     for ak, ok, t in ergebnisse:
         print(f"{'grün' if ok else 'ROT '}  {ak}  {t}")
-    print("\nVom Prüf-Agenten zu prüfen: AK-03 (Rest), AK-07, AK-11, AK-15 (Inhalt) → pruefer-auswertung · AK-10, AK-13, AK-14 (Lesbarkeit) → pruefer-nutzung")
+    print("\nVom Prüf-Agenten zu prüfen: AK-03 (Rest), AK-07 (Inhalt), AK-11, AK-15 (Inhalt) → pruefer-auswertung · AK-10, AK-13, AK-14 (Lesbarkeit) → pruefer-nutzung")
     rot = [ak for ak, ok, _ in ergebnisse if not ok]
     print(f"\n{len(ergebnisse) - len(rot)} von {len(ergebnisse)} Prüfungen grün." + (f" Rot: {', '.join(sorted(set(rot)))}" if rot else ""))
     return 1 if rot else 0

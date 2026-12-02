@@ -4,11 +4,11 @@ Zeitraum: 2026-09-21 bis 2026-10-02. Erstellt mit `/puls-runde`, Entscheidungen 
 
 ## Zusammenfassung
 
-- Das Gewicht verschiebt sich deutlich zu dem, was funktioniert: keine Sorgen in dieser Runde, drei Probleme, sieben funktionierende Abläufe. · Grundlage: F3-1, F3-2, P3-1
-- Was wirkt, wird geteilt: eine gemeinsame Review-Checkliste, Abläufe aus den Pairing-Stunden und Anweisungen im Team-Ordner. · Grundlage: F3-1, F3-2, F3-4, V2-1, V2-2
-- Die Datenfragen sind geklärt, die Teamregel ist fertig. · Grundlage: F3-3, klarheit
-- Offen bleibt ein Teil der Arbeit außerhalb von Code und Produkt, für den die bekannten Abläufe noch nicht passen. · Grundlage: P3-1, W3-1, H3-3
+- Das Gewicht verschiebt sich zu dem, was funktioniert: keine Sorgen, zwei Probleme, sieben Themen unter „Was funktioniert“. Die meisten Nennungen haben die Review-Checkliste und die Pairing-Stunden. · Grundlage: F3-1, F3-2, F3-3, F3-4, F3-5, F3-6, F3-7, P3-1, P3-2
+- Was wirkt, wird geteilt: die Checkliste, Abläufe aus den Pairing-Stunden und Anweisungen im Team-Ordner. Die Datenfragen sind geklärt, die Teamregel ist fertig. · Grundlage: F3-1, F3-2, F3-4, F3-3, V2-1, V2-2, klarheit
+- Offen bleibt ein Teil der Aufgaben im Team, für den die bekannten Abläufe noch nicht passen. · Grundlage: P3-1, W3-1, H3-3
 - Woran der Anstieg der Zuversicht liegt, lässt sich nicht trennen: Checkliste, Pairing-Stunden und geklärte Datenfragen kamen gleichzeitig. · Grundlage: H3-1, zuversicht
+- Der Rücklauf des Stimmungs-Checks sinkt von 39 auf 30 Prozent. Die Zuversicht beruht damit auf weniger Antworten. · Grundlage: H3-2, zuversicht
 
 ## Quellen
 
@@ -36,25 +36,21 @@ Keine Nennungen in dieser Runde.
 
 ## Probleme
 
-**P3-1 · Für einen Teil der Arbeit außerhalb von Code und Produkt passen die bekannten Abläufe noch nicht** · 4 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
+**P3-1 · Für einen Teil der Aufgaben im Team passen die bekannten Abläufe noch nicht** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
 - DS, retro-slot: „Für Varianten, die zum Design-System passen, habe ich noch nichts gefunden.“
 - DS, stimmung: „Pairing hat geholfen, für Design passt es aber noch nicht ganz.“
 - DS, stimmung: „Immer noch viel Nacharbeit bei Design-Texten.“
 - DS, kanal: „Gibt es Beispiele, wie man AI für Varianten nutzt, die zum Design-System passen?“
 
-**P3-2 · Wenig Zeit zum Ausprobieren** · 2 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
+**P3-2 · Wenig Zeit zum Ausprobieren** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
 - TL, stimmung: „Zu viel los diese Woche, kaum genutzt.“
 - TL, retro-slot: „Weniger als sonst, zu viel los.“
-
-**P3-3 · Der Stimmungs-Check wird vergessen** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
-- PM2, retro-slot: „Der Stimmungs-Check nervt mich nicht, aber ich vergesse ihn.“
 
 
 ## Was funktioniert
 
-**F3-1 · Die Review-Checkliste für erzeugten Code** · 9 Nennungen von 4 Personen (Entwicklung 8, Weitere 1)
+**F3-1 · Die Review-Checkliste für erzeugten Code** · 6 Nennungen von 4 Personen (Gruppe nicht ausgewiesen)
 - DEV2, kanal: „Review-Checkliste für AI-Code steht, neun Punkte.“
-- DEV1, kanal: „Punkt 4, Rollback prüfen, hätte uns letzte Runde geholfen.“
 - DEV2, stimmung: „Checkliste fürs Review hilft.“
 - DEV1, stimmung: „Review geht mit der Checkliste schneller.“
 - DEV1, retro-slot: „Die Checkliste macht mein Review schneller.“
@@ -63,7 +59,7 @@ Keine Nennungen in dieser Runde.
 - DEV3, kanal: „Zum ersten Mal Claude Code für einen ganzen Bugfix genutzt, mit der Checkliste reviewt.“
 - WS, kanal: „Eigene Tests für meine Aufgabe mit AI geschrieben und mit der Checkliste geprüft.“
 
-**F3-2 · Abläufe aus der Pairing-Stunde übernommen** · 7 Nennungen von 3 Personen (Entwicklung 2, Produkt 5)
+**F3-2 · Pairing-Stunden: Abläufe gemeinsam ausprobiert, einer wird seitdem selbst genutzt** · 4 Nennungen von 3 Personen (Entwicklung 2, Produkt 1)
 - DEV1, kanal: „Ergebnis gegen 20 Tickets von Hand geprüft, passte.“
 - PM2, kanal: „Der Trick war, vorher drei Beispiele zu geben, wie ein Thema aussehen soll.“
 - PM2, kanal: „Diesmal nichts erfunden, weil ich die Quellen mitgeben lasse.“
@@ -72,22 +68,22 @@ Keine Nennungen in dieser Runde.
 - PM2, retro-slot: „Das erste Mal, dass ich es wirklich nutze.“
 - DEV3, kanal: „Code-Erklärung für das Abrechnungsmodul. Hat uns beiden geholfen.“
 
-**F3-3 · Die Teamregel zu Daten ist fertig und im Onboarding** · 4 Nennungen von 2 Personen (Produkt 3, Weitere 1)
+**F3-3 · Die Teamregel zu Daten ist fertig und im Onboarding** · 2 Nennungen von 2 Personen (Gruppe nicht ausgewiesen)
 - TL, kanal: „Teamregel als eine Seite ins Onboarding gelegt.“
 - PM1, kanal: „Logs ohne IDs ok, Screenshots ohne Gesichter ok.“
 - PM1, stimmung: „Datenschutz hat geantwortet, jetzt ist es klar.“
 - PM1, retro-slot: „Teamregel ist fertig.“
 
-**F3-4 · Geteilte Projekte und Anweisungen** · 3 Nennungen von 2 Personen (Entwicklung 1, Produkt 2)
+**F3-4 · Geteilte Projekte und Anweisungen** · 2 Nennungen von 2 Personen (Gruppe nicht ausgewiesen)
 - PM1, kanal: „Anweisungen liegen jetzt im Team-Ordner.“
 - DEV3, kanal: „Läuft bei mir. Habe noch einen Abschnitt für Akzeptanzkriterien ergänzt.“
 - PM1, retro-slot: „Ticketbeschreibungen laufen“
 
-**F3-5 · Updates und Release Notes entwerfen** · 2 Nennungen von 2 Personen (Entwicklung 1, Produkt 1)
+**F3-5 · Updates und Release Notes entwerfen** · 2 Nennungen von 2 Personen (Gruppe nicht ausgewiesen)
 - DEV1, kanal: „Release Notes aus den Commits erzeugen lassen.“
 - PM1, kanal: „Stakeholder-Update aus dem Sprint-Board entworfen. Zehn Minuten statt einer halben Stunde.“
 
-**F3-6 · Kurze Texte für Oberflächen** · 2 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
+**F3-6 · Kurze Texte in mehreren Varianten entwerfen** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
 - DS, kanal: „Texte für leere Zustände in drei Varianten erzeugt. Eine habe ich fast so übernommen.“
 - DS, retro-slot: „Texte für leere Zustände gehen gut.“
 
@@ -97,9 +93,8 @@ Keine Nennungen in dieser Runde.
 
 ## Wünsche
 
-**W3-1 · Beispiele für Arbeit außerhalb von Code und Produkt, auch von außerhalb des Teams** · 2 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
+**W3-1 · Passende Beispiele für diese Aufgaben, auch von außerhalb des Teams** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
 - DS, retro-slot: „Für Design braucht es eigene Beispiele. Vielleicht von außerhalb des Teams.“
-- DS, kanal: „Hat jemand Erfahrung mit AI für Nutzertest-Auswertung?“
 
 **W3-2 · Wiederkehrende Abläufe als eigene Skills** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
 - DEV2, kanal: „Lohnt es sich, für die Checkliste einen eigenen Skill zu bauen?“
@@ -115,12 +110,12 @@ Hypothese: Welcher dieser Schritte die Zuversicht bewegt hat, lässt sich aus de
 Prüfung: Im Retro-Slot fragen, was in den letzten vier Wochen am meisten geholfen hat.
 
 **H3-2** · Beobachtung: Der Rücklauf des Stimmungs-Checks sinkt von 39 auf 30 Prozent. Eine Person sagt im Retro-Slot, der Check nerve nicht, werde aber vergessen.
-Hypothese: Der Check wird eher vergessen als abgelehnt.
-Prüfung: Im nächsten Check eine freiwillige Zusatzfrage mit einem Klick: Wenn du nicht antwortest, warum? (vergessen · will nicht · anderes).
+Hypothese: Gestützt auf die Aussage einer Person: Der Check wird eher vergessen als abgelehnt.
+Prüfung: Im Retro-Slot anonym auf Zetteln fragen: Wenn du den Check auslässt, warum? (vergessen · will nicht · anderes). Ohne Erinnerung, ohne Namen.
 
-**H3-3** · Beobachtung: Kurze Texte für Oberflächen funktionieren, längere Texte und Varianten für einen Teil der Arbeit außerhalb von Code und Produkt brauchen noch viel Nacharbeit. Für diese Arbeit wird nach Beispielen von außen gefragt.
-Hypothese: Für diese Arbeit fehlt ein passender Ablauf, nicht die Bereitschaft.
-Prüfung: Den ersten Ablauf-Steckbrief für diese Arbeit schreiben und in Runde 4 zählen, ob er genutzt wird.
+**H3-3** · Beobachtung: Eine Art kurzer Texte gelingt. Bei anderen Texten und bei Varianten für einen Teil der Aufgaben ist noch viel Nacharbeit nötig, und es wird nach Beispielen gefragt.
+Hypothese: Für diese Aufgaben fehlt noch ein passender Ablauf.
+Prüfung: Den ersten Ablauf-Steckbrief für diese Aufgaben schreiben und in Runde 4 zählen, ob er genutzt wird.
 
 **H3-4** · Beobachtung: Von 3 inhaltlichen Fragen im Kanal wurden 2 beantwortet, von zwei verschiedenen Personen. Erlaubnis-Fragen gab es keine.
 Hypothese: Der Kanal wird zur festen Stelle für Fragen.
@@ -151,8 +146,8 @@ Entscheidung des Teams: abgelehnt. Der Check soll freiwillig bleiben, ohne Erinn
 
 ## Ziel
 
-Zielvorschlag des Systems: Das bisherige Ziel ist weitgehend erreicht, offen ist ein Ablauf für eine Rolle. Neu: Bis Mitte November hat jede Rolle einen aufgeschriebenen Ablauf mit AI, den andere übernehmen können. (Die Teamregel ist fertig, im Kanal sieht man, wer was ausprobiert, und für die meisten Rollen gibt es einen Ablauf. Für eine Rolle fehlt er noch.)
+Zielvorschlag des Systems: Das bisherige Ziel ist weitgehend erreicht. Neu: Bis Mitte November hat jede Rolle einen aufgeschriebenen Ablauf mit AI, den andere übernehmen können. (Die Teamregel ist fertig, im Kanal sieht man, wer was ausprobiert, und für die meisten Aufgaben gibt es einen Ablauf. Für einen Teil fehlt er noch.)
 
-**Ziel des Teams** (entschieden am 2026-10-05, angepasst, Vorziel: erreicht):
+**Ziel des Teams** (entschieden am 2026-10-06, angepasst, Vorziel: erreicht):
 
-> Bis Mitte November hat jede Rolle einen aufgeschriebenen Ablauf mit AI, den andere übernehmen können. Design zuerst.
+> Bis Mitte November hat jede Rolle einen aufgeschriebenen Ablauf mit AI, den andere übernehmen können. Wir fangen dort an, wo noch keiner läuft.

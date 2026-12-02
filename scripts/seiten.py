@@ -19,12 +19,12 @@ KRIT = {
     "klarheit": ("Klarheit", "stimmung"),
 }
 RASTER = {"sorgen": "Sorgen", "probleme": "Probleme", "funktioniert": "Was funktioniert", "wuensche": "Wünsche"}
-PFEIL = {"steigt": "↑", "sinkt": "↓", "gleich": "→", "erstmals gemessen": "neu", "nicht messbar": "–"}
+PFEIL = {"steigt": "↑", "sinkt": "↓", "gleich": "→", "erstmals gemessen": "", "nicht messbar": "–"}
 ZIELVORSCHLAG = {"übernommen": "Das Team hat den Zielvorschlag des Systems übernommen",
                  "angepasst": "Das Team hat den Zielvorschlag des Systems angepasst",
                  "eigenes": "Das Team hat ein eigenes Ziel gesetzt"}
 VORZIEL = {"erstes Ziel": "Erstes Ziel", "beibehalten": "Ziel der Vorrunde beibehalten", "ergänzt": "Ziel der Vorrunde ergänzt",
-           "erreicht": "Ziel der Vorrunde erreicht", "ersetzt": "Ziel der Vorrunde ersetzt"}
+           "erreicht": "Das Team bewertet das Ziel der Vorrunde als erreicht", "ersetzt": "Ziel der Vorrunde ersetzt"}
 ENTSCHEIDUNG = {"angenommen": "angenommen", "abgelehnt": "abgelehnt", "zurückgestellt": "zurückgestellt", None: "offen"}
 
 
@@ -89,7 +89,7 @@ h3{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:up
 .karte{border:1px solid var(--rule);padding:12px 14px;background:var(--paper)}
 .karte .n{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
 .karte .w{font-family:var(--display);font-weight:900;font-size:44px;line-height:1}
-.karte .w small{font-size:15px;font-family:var(--mono);font-weight:600;color:var(--mute);margin-left:6px}
+.karte .w small{white-space:nowrap;font-size:15px;font-family:var(--mono);font-weight:600;color:var(--mute);margin-left:6px}
 .karte.nm .w{font-size:22px;color:var(--mute)}
 .bar{height:6px;background:var(--soft);margin:8px 0}.bar i{display:block;height:100%;background:var(--blue)}
 .stimmung .bar i{background:var(--red)}
@@ -127,7 +127,7 @@ footer{margin-top:40px;border-top:2px solid var(--ink);padding-top:12px;font-fam
 .kurve.fortschritt .linie{stroke:var(--blue)}.kurve.fortschritt .punkt{fill:var(--blue)}
 .kurve.stimmung .linie{stroke:var(--red)}.kurve.stimmung .punkt{fill:var(--red)}
 .kurve .linie.wechsel{stroke-dasharray:4 4}
-.kurve .leer-punkt{fill:var(--paper);stroke:var(--mute);stroke-width:1.5;stroke-dasharray:2 2}
+.kurve .nm{font-style:italic}
 .kurve text{font-family:var(--mono);font-size:11px;fill:var(--ink)}
 .kurve text.achse{fill:var(--mute);font-size:10px}
 .kurve .wahl{fill:var(--soft);opacity:0}.kurve .wahl.on{opacity:1}
@@ -138,6 +138,7 @@ footer{margin-top:40px;border-top:2px solid var(--ink);padding-top:12px;font-fam
 .tldr li{margin:3px 0}
 .tldr .verm{font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--mute);color:var(--mute);padding:0 5px;margin-left:6px;white-space:nowrap}
 .tldr .grund{font-family:var(--mono);font-size:10.5px;color:var(--mute);margin-left:6px}
+.tldr .grund-t{display:block;font-size:12px;color:var(--mute);margin-top:2px}
 .karte .wechsel{display:inline-block;margin-top:4px;font-family:var(--mono);font-size:10.5px;color:var(--mute);border:1px dashed var(--mute);padding:1px 6px}
 @media (max-width:640px){
  table.karten-mobil thead{display:none}
@@ -179,7 +180,7 @@ def karte(key, k):
                 f'<div class="w">nicht messbar</div><ul><li>{e(k.get("grund", ""))}</li></ul></div>')
     vt = ""
     if ver:
-        vt = f'<small>{PFEIL.get(ver["richtung"], "")} {"von " + zahl(ver["vorher"]) if ver["vorher"] is not None else ver["richtung"]}</small>'
+        vt = f'<small>{(PFEIL.get(ver["richtung"], "") + " von " + zahl(ver["vorher"])) if ver["vorher"] is not None else ver["richtung"]}</small>'
     belege = "".join(f'<li>{e(b["text"])} · Runde {b["runde"]}</li>' for b in k["belege"])
     return (f'<div class="karte" data-kriterium="{key}"><div class="n">{e(name)}</div>'
             f'<div class="w">{zahl(k["wert"])}{vt}</div>'
@@ -187,7 +188,8 @@ def karte(key, k):
             + f'<div class="bar"><i style="width:{(k["wert"] - 1) / 4 * 100:.0f}%"></i></div><ul>{belege}</ul></div>')
 
 
-LEGENDE = '<p class="legende">Zahl der Nennungen · von wie vielen Personen · aus welchen Gruppen. Kommt ein Thema von einer Person, steht keine Gruppe dabei.</p>'
+LEGENDE = ('<p class="legende">Nennungen · Personen · Personen je Gruppe. Mehrere Nennungen einer Person zum selben Ereignis zählen einmal. '
+           'Gruppen stehen nur dabei, wenn mindestens drei Personen ein Thema nennen und keine Gruppe vollständig vertreten ist.</p>')
 
 
 def themen(liste, detail):
@@ -196,7 +198,8 @@ def themen(liste, detail):
     out = ['<ul class="themen">']
     for t in liste:
         teile = [f'{t["nennungen"]}×', f'{t["personen"]} ' + ("Person" if t["personen"] == 1 else "Personen")]
-        teile += [f"{g} {n}" for g, n in t["gruppen"].items()]
+        if t["gruppen"]:
+            teile.append(", ".join(f"{g} {n}" for g, n in t["gruppen"].items()))
         zeile = f'{e(t["thema"])} <span class="c">{e(" · ".join(teile))}</span>'
         if detail:
             zitate = "".join(f'<blockquote>„{e(b["zitat"])}“ · {e(b["person"])}, {e(b["quelle"])}</blockquote>' for b in t["belege"])
@@ -235,8 +238,41 @@ def wirkung(v, naechste):
     return "kein Rückblick"
 
 
+def titel_zu(r):
+    """Lesbarer Name zu jeder ID der Grundlage, damit auch die Team-Seite zeigt, worauf ein Satz beruht."""
+    namen = {k: v[0] for k, v in KRIT.items()}
+    for key, liste in r["raster"].items():
+        for t in liste:
+            namen[t["id"]] = f'{RASTER[key]}: {t["thema"]}'
+    for h in r["hypothesen"]:
+        namen[h["id"]] = f'Offene Frage: {h["hypothese"]}'
+    for v in r["vorschlaege"]:
+        namen[v["id"]] = f'Vorschlag: {v["titel"]}'
+    for x in r["rueckblick"]:
+        namen[x["vorschlag"]] = f'Vorschlag der Vorrunde: {x["titel"]}'
+    return namen
+
+
+def grundlage_lesbar(r, ids, namen):
+    """Titel der Grundlage. Drei oder mehr Themen aus einem Raster werden zu „Raster: n Themen“ zusammengefasst."""
+    je_raster = {key: [t["id"] for t in liste if t["id"] in ids] for key, liste in r["raster"].items()}
+    teile, erledigt = [], set()
+    for g in ids:
+        if g in erledigt:
+            continue
+        key = next((k for k, v in je_raster.items() if g in v), None)
+        if key and len(je_raster[key]) >= 3:
+            teile.append(f'{RASTER[key]}: {len(je_raster[key])} Themen')
+            erledigt.update(je_raster[key])
+        else:
+            teile.append(namen.get(g, g))
+            erledigt.add(g)
+    return teile
+
+
 def tldr_html(r, detail):
     saetze = r.get("tldr") or []
+    namen = titel_zu(r)
     if not saetze:
         return '<div class="tldr" data-tldr="0"><div class="eyebrow">Kurz gesagt</div><p class="leer">Noch keine Zusammenfassung.</p></div>'
     li = ""
@@ -246,9 +282,11 @@ def tldr_html(r, detail):
             li += '<span class="verm">Vermutung</span>'
         if detail:
             li += f'<span class="grund">{e(", ".join(t["grundlage"]))}</span>'
+        else:
+            li += f'<span class="grund-t">Grundlage: {e(" · ".join(grundlage_lesbar(r, t["grundlage"], namen)))}</span>'
         li += "</li>"
     return (f'<div class="tldr" data-tldr="{len(saetze)}"><div class="eyebrow">Kurz gesagt · Runde {r["runde"]} · '
-            f'Zusammenfassung des Agenten, jeder Satz stützt sich auf die Auswertung unten</div><ul>{li}</ul></div>')
+            f'Zusammenfassung des Agenten. Unter jedem Satz steht, worauf er beruht.</div><ul>{li}</ul></div>')
 
 
 def runde_html(r, alle, detail):
@@ -275,7 +313,7 @@ def runde_html(r, alle, detail):
                  f'{gruppentabelle(r)}'
                  f'<h3>Was funktioniert</h3>{LEGENDE}{themen(funkt, detail)}'
                  f'<h3>Gelöst</h3><div class="pflanze">{pflanze(geloest_bis)}<div>'
-                 f'<p class="klein">{geloest_bis} gelöste Themen seit Runde 1</p>'
+                 f'<p class="klein">{geloest_bis} {"gelöstes Thema" if geloest_bis == 1 else "gelöste Themen"} seit Runde 1</p>'
                  f'<ul class="themen">{geloest or "<li class=leer>In dieser Runde nichts gelöst.</li>"}</ul></div></div></div>')
 
     # Stimmung
@@ -351,8 +389,7 @@ def kurve(key, alle):
             t.append(f'<line class="{kl}" x1="{xs[i - 1]:.1f}" y1="{y(werte[i - 1]):.1f}" x2="{xs[i]:.1f}" y2="{y(werte[i]):.1f}"/>')
     for i, (x, v) in enumerate(zip(xs, werte)):
         if v is None:
-            t.append(f'<circle class="leer-punkt" data-punkt="leer" cx="{x:.1f}" cy="{y(1):.1f}" r="4"/>'
-                     f'<text class="achse" x="{x:.1f}" y="{y(2):.1f}" text-anchor="middle">n. m.</text>')
+            t.append(f'<text class="achse nm" data-punkt="leer" x="{x:.1f}" y="{h - unten - 6}" text-anchor="middle">n. m.</text>')
         else:
             t.append(f'<circle class="punkt" data-punkt="{zahl(v)}" cx="{x:.1f}" cy="{y(v):.1f}" r="4"/>'
                      f'<text x="{x:.1f}" y="{y(v) - 8:.1f}" text-anchor="middle">{zahl(v)}</text>')
@@ -366,9 +403,9 @@ def monitoring(alle):
     kurven = "".join(kurve(k, alle) for k in KRIT)
     return ('<section class="monitor" id="monitoring"><h2>Monitoring</h2>'
             '<p class="klein">Die vier Kriterien über alle Runden, Skala 1 bis 5. Blau: Fortschritt, Rot: Stimmung. '
-            'Die gewählte Runde ist hinterlegt.</p>'
+            'Die gewählte Runde ist grau hinterlegt.</p>'
             f'<div class="kurven">{kurven}</div>'
-            '<p class="legende">n. m. = nicht messbar, die Kurve hat dort eine Lücke · gestrichelt = Messung geändert, Vergleich mit Vorsicht</p></section>')
+            '<p class="legende">n. m. = nicht messbar, dort gibt es keinen Punkt und die Kurve hat eine Lücke · gestrichelt = Messung geändert, Vergleich mit Vorsicht</p></section>')
 
 
 def verlauf(alle):

@@ -23,9 +23,11 @@ Diese Regeln gelten für jeden Skill. Sie sind wichtiger als eine flüssige Ausw
 6. **Eigener Einflussbereich.** Vorschläge muss das Team selbst umsetzen können, ohne Erlaubnis von oben.
 7. **Datenschutz.** Die Team-Seite enthält keine Namen, keine Kürzel und keine wörtlichen Zitate. Kanäle außer dem AI-Kanal, Direktnachrichten und E-Mails werden nie gelesen. Eine Gruppe schützt nur, wenn man aus ihr nicht auf Einzelne schließen kann. Deshalb gilt für alle Texte, die das System schreibt:
    - Rollen mit nur einer Person werden nie genannt, auch nicht als Arbeitsgebiet („Design“, wenn es nur eine Designerin gibt).
+   - Das gilt auch für Ziel und Begründungen des Teams, denn sie stehen auf der Team-Seite. Nennt das Team eine solche Rolle, bittet `/puls-entscheiden` um eine andere Formulierung.
    - Haben alle Personen einer Gruppe denselben Wert (0 von 3, 3 von 3), wird er für diese Gruppe nicht ausgewiesen.
-   - Stammen alle Nennungen eines Themas von einer Person, wird keine Gruppe dazu genannt.
-8. **Zählen ehrlich halten.** Mehrere Nennungen derselben Person zu einem Ereignis sind ein Ereignis. Jedes Thema nennt, von wie vielen Personen es kommt. „Gelöst“ nur mit einem Beleg, dass das Thema nicht mehr besteht, und ohne Gegenbeleg in derselben Runde. Eine Verbesserung ist kein „gelöst“.
+   - Gruppen zählen Personen, nicht Nennungen. Zu einem Thema stehen Gruppen nur, wenn es von mindestens drei Personen kommt und keine Gruppe vollständig vertreten ist. Sonst ließe sich aus Gruppenzahl und Personenzahl auf Einzelne schließen.
+   - Eine Hypothese stellt keine einzelne Gruppe heraus und verknüpft keine Gruppe mit einer Quelle, aus der nur wenige Personen stammen (etwa die Interviews).
+8. **Zählen ehrlich halten.** Mehrere Nennungen derselben Person zum selben Ereignis oder zum selben Anliegen in einer Runde sind eine Nennung (Feld `ereignis` im Beleg). Ein Zitat gehört nur dann in ein Raster, wenn es dort hineinpasst: Eine Frage ist kein Wunsch, eine Annahme („hätte geholfen“) ist keine Nutzung. Jedes Thema nennt, von wie vielen Personen es kommt. „Gelöst“ nur mit einem Beleg, dass das Thema nicht mehr besteht, und ohne Gegenbeleg in derselben Runde. Eine Verbesserung ist kein „gelöst“.
 
 ## Ablauf einer Runde
 

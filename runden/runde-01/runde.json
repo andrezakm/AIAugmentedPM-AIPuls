@@ -119,10 +119,7 @@
         "thema": "Falsche oder erfundene Inhalte in AI-Ergebnissen",
         "nennungen": 4,
         "personen": 4,
-        "gruppen": {
-          "Entwicklung": 2,
-          "Produkt": 2
-        },
+        "gruppen": {},
         "belege": [
           {
             "quelle": "startumfrage",
@@ -153,7 +150,7 @@
       {
         "id": "S1-2",
         "thema": "Die eigene Arbeit könnte durch AI an Wert verlieren",
-        "nennungen": 2,
+        "nennungen": 1,
         "personen": 1,
         "gruppen": {},
         "belege": [
@@ -161,36 +158,29 @@
             "quelle": "startumfrage",
             "person": "DS",
             "zitat": "Ich habe Sorge, dass Design-Arbeit dadurch weniger wert wird.",
+            "ereignis": "wert",
             "runde": 1
           },
           {
             "quelle": "interview-02",
             "person": "DS",
             "zitat": "die Erwartung ist, dass Design einfach weniger Zeit braucht",
+            "ereignis": "wert",
             "runde": 1
           }
         ]
       },
       {
         "id": "S1-3",
-        "thema": "Angst, beim Ausprobieren etwas falsch zu machen",
-        "nennungen": 2,
-        "personen": 2,
-        "gruppen": {
-          "Produkt": 1,
-          "Weitere": 1
-        },
+        "thema": "Sorge, beim Ausprobieren etwas falsch zu machen",
+        "nennungen": 1,
+        "personen": 1,
+        "gruppen": {},
         "belege": [
           {
             "quelle": "startumfrage",
             "person": "WS",
             "zitat": "Ich will nichts falsch machen.",
-            "runde": 1
-          },
-          {
-            "quelle": "interview-01",
-            "person": "PM2",
-            "zitat": "Dass es okay sein sollte, wenn etwas nicht klappt.",
             "runde": 1
           }
         ]
@@ -200,13 +190,9 @@
       {
         "id": "P1-1",
         "thema": "Unklar, was mit Kunden-, Nutzer- und Produktionsdaten erlaubt ist",
-        "nennungen": 7,
+        "nennungen": 6,
         "personen": 6,
-        "gruppen": {
-          "Entwicklung": 2,
-          "Produkt": 2,
-          "Weitere": 3
-        },
+        "gruppen": {},
         "belege": [
           {
             "quelle": "startumfrage",
@@ -224,6 +210,7 @@
             "quelle": "startumfrage",
             "person": "DS",
             "zitat": "Ich habe keine Ahnung, was für Design erlaubt ist, etwa bei Nutzerfotos.",
+            "ereignis": "fotos",
             "runde": 1
           },
           {
@@ -248,42 +235,13 @@
             "quelle": "interview-02",
             "person": "DS",
             "zitat": "Bei allem mit Nutzerfotos aus der Forschung.",
+            "ereignis": "fotos",
             "runde": 1
           }
         ]
       },
       {
         "id": "P1-2",
-        "thema": "Ergebnisse sind generisch und brauchen viel Nacharbeit",
-        "nennungen": 3,
-        "personen": 2,
-        "gruppen": {
-          "Produkt": 2,
-          "Weitere": 1
-        },
-        "belege": [
-          {
-            "quelle": "startumfrage",
-            "person": "PM2",
-            "zitat": "Die Ergebnisse sind oft generisch. Ich verliere Zeit beim Nacharbeiten.",
-            "runde": 1
-          },
-          {
-            "quelle": "interview-01",
-            "person": "PM2",
-            "zitat": "Das hat länger gedauert, als wenn ich gleich selbst angefangen hätte.",
-            "runde": 1
-          },
-          {
-            "quelle": "interview-02",
-            "person": "DS",
-            "zitat": "Das sah alles gleich aus und hatte mit unserem Design-System nichts zu tun.",
-            "runde": 1
-          }
-        ]
-      },
-      {
-        "id": "P1-3",
         "thema": "Unklar, wofür und mit welchen Werkzeugen AI genutzt werden soll",
         "nennungen": 3,
         "personen": 3,
@@ -314,14 +272,40 @@
         ]
       },
       {
+        "id": "P1-3",
+        "thema": "Ergebnisse sind generisch und brauchen viel Nacharbeit",
+        "nennungen": 2,
+        "personen": 2,
+        "gruppen": {},
+        "belege": [
+          {
+            "quelle": "startumfrage",
+            "person": "PM2",
+            "zitat": "Die Ergebnisse sind oft generisch. Ich verliere Zeit beim Nacharbeiten.",
+            "ereignis": "nacharbeit",
+            "runde": 1
+          },
+          {
+            "quelle": "interview-01",
+            "person": "PM2",
+            "zitat": "Das hat länger gedauert, als wenn ich gleich selbst angefangen hätte.",
+            "ereignis": "nacharbeit",
+            "runde": 1
+          },
+          {
+            "quelle": "interview-02",
+            "person": "DS",
+            "zitat": "Das sah alles gleich aus und hatte mit unserem Design-System nichts zu tun.",
+            "runde": 1
+          }
+        ]
+      },
+      {
         "id": "P1-4",
         "thema": "Es gibt keine feste Stelle, an der man Fragen stellen kann",
         "nennungen": 2,
         "personen": 2,
-        "gruppen": {
-          "Produkt": 1,
-          "Weitere": 1
-        },
+        "gruppen": {},
         "belege": [
           {
             "quelle": "interview-01",
@@ -371,43 +355,10 @@
       },
       {
         "id": "F1-2",
-        "thema": "Texte und erste Entwürfe",
-        "nennungen": 3,
-        "personen": 2,
-        "gruppen": {
-          "Produkt": 2,
-          "Weitere": 1
-        },
-        "belege": [
-          {
-            "quelle": "startumfrage",
-            "person": "PM2",
-            "zitat": "Ab und zu für E-Mails.",
-            "runde": 1
-          },
-          {
-            "quelle": "interview-01",
-            "person": "PM2",
-            "zitat": "Einmal für eine E-Mail an einen Stakeholder",
-            "runde": 1
-          },
-          {
-            "quelle": "interview-02",
-            "person": "DS",
-            "zitat": "Das ging gut.",
-            "runde": 1
-          }
-        ]
-      },
-      {
-        "id": "F1-3",
         "thema": "Zusammenfassungen von Gesprächen und Threads",
         "nennungen": 2,
         "personen": 2,
-        "gruppen": {
-          "Produkt": 1,
-          "Weitere": 1
-        },
+        "gruppen": {},
         "belege": [
           {
             "quelle": "startumfrage",
@@ -422,17 +373,32 @@
             "runde": 1
           }
         ]
+      },
+      {
+        "id": "F1-3",
+        "thema": "Texte und erste Entwürfe",
+        "nennungen": 1,
+        "personen": 1,
+        "gruppen": {},
+        "belege": [
+          {
+            "quelle": "interview-02",
+            "person": "DS",
+            "zitat": "Das ging gut.",
+            "runde": 1
+          }
+        ]
       }
     ],
     "wuensche": [
       {
         "id": "W1-1",
         "thema": "Sehen, was andere im Team ausprobieren, mit Beispielen aus dem Alltag",
-        "nennungen": 5,
+        "nennungen": 4,
         "personen": 4,
         "gruppen": {
           "Entwicklung": 1,
-          "Produkt": 2,
+          "Produkt": 1,
           "Weitere": 2
         },
         "belege": [
@@ -446,6 +412,7 @@
             "quelle": "startumfrage",
             "person": "PM2",
             "zitat": "Beispiele von Kolleginnen und Kollegen, die wirklich im Alltag funktionieren.",
+            "ereignis": "beispiele",
             "runde": 1
           },
           {
@@ -458,6 +425,7 @@
             "quelle": "interview-01",
             "person": "PM2",
             "zitat": "Ich bräuchte Beispiele, die wirklich in unserem Alltag funktionieren.",
+            "ereignis": "beispiele",
             "runde": 1
           },
           {
@@ -473,9 +441,7 @@
         "thema": "Eine klare Regel, welche Daten in welches Werkzeug dürfen",
         "nennungen": 2,
         "personen": 2,
-        "gruppen": {
-          "Produkt": 2
-        },
+        "gruppen": {},
         "belege": [
           {
             "quelle": "startumfrage",
@@ -493,21 +459,29 @@
       },
       {
         "id": "W1-3",
-        "thema": "Zeit zum Ausprobieren ohne Ergebnisdruck",
+        "thema": "Zeit und Raum zum Ausprobieren, auch wenn etwas nicht klappt",
         "nennungen": 2,
-        "personen": 1,
+        "personen": 2,
         "gruppen": {},
         "belege": [
           {
             "quelle": "startumfrage",
             "person": "DS",
             "zitat": "Zeit, um in Ruhe auszuprobieren, ohne dass es gleich ein Ergebnis braucht.",
+            "ereignis": "zeit",
             "runde": 1
           },
           {
             "quelle": "interview-02",
             "person": "DS",
             "zitat": "Ich bräuchte Zeit, um es auszuprobieren",
+            "ereignis": "zeit",
+            "runde": 1
+          },
+          {
+            "quelle": "interview-01",
+            "person": "PM2",
+            "zitat": "Dass es okay sein sollte, wenn etwas nicht klappt.",
             "runde": 1
           }
         ]
@@ -571,11 +545,11 @@
       "id": "H1-2",
       "beobachtung": "Fünf Nennungen wünschen sich, voneinander zu sehen, was funktioniert. Austausch ist in dieser Runde nicht messbar, weil es keinen AI-Kanal gibt.",
       "hypothese": "Im Team wird schon mehr ausprobiert, als sichtbar ist.",
-      "pruefung": "Einen AI-Kanal eröffnen und in Runde 2 zählen, wie viele Beispiele geteilt werden."
+      "pruefung": "Einen AI-Kanal eröffnen und in Runde 2 zählen, wie viele Beispiele geteilt werden. Im Retro-Slot zusätzlich fragen, was ausprobiert, aber nicht geteilt wurde."
     },
     {
       "id": "H1-3",
-      "beobachtung": "Die Gruppe Weitere ist im Mittel an 2,7 von 10 Tagen aktiv. Im Interview fällt der Satz, AI sei kein reines Entwicklerthema.",
+      "beobachtung": "Was schon funktioniert, sind vor allem Tests und Code verstehen. Gewünscht werden Beispiele, die im eigenen Alltag funktionieren, von vier Personen aus allen Gruppen.",
       "hypothese": "Die bekannten Beispiele passen kaum zur Arbeit außerhalb der Entwicklung.",
       "pruefung": "Im AI-Kanal beobachten, aus welchen Gruppen Beispiele kommen."
     }
@@ -641,6 +615,13 @@
       "grundlage": [
         "W1-1",
         "austausch"
+      ],
+      "vermutung": false
+    },
+    {
+      "satz": "Die größte Sorge ist, dass falsche oder erfundene Inhalte unbemerkt bleiben. Sie kommt von vier Personen.",
+      "grundlage": [
+        "S1-1"
       ],
       "vermutung": false
     },

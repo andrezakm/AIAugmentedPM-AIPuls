@@ -27,7 +27,7 @@ Geh jeden Text in den Eingängen durch: Umfrage-Freitexte, Interviews, Retro-Slo
 
 1. Ordne jede Aussage einem der vier Raster zu (Sorgen, Probleme, Was funktioniert, Wünsche) oder keinem. Eine Aussage gehört in ein Raster, wenn ihr Wortlaut es trägt, nicht weil du einen Grund vermutest.
 2. Fasse gleiche Aussagen zu einem Thema zusammen. Der Thementitel ist eine neutrale Umschreibung, nie ein Zitat und nie ein Name.
-3. Zähle Nennungen, Personen und Gruppen. Mehrere Aussagen einer Person zum selben Ereignis sind ein Ereignis: Schreib dann im Thema nichts, was nach mehreren Fällen klingt. Ordne die Themen jedes Rasters nach Nennungen.
+3. Zähle Nennungen, Personen und Gruppen nach `schema.md`. Sagt eine Person in mehreren Quellen dasselbe zum selben Ereignis oder Anliegen, gib diesen Belegen dasselbe `ereignis`: Sie zählen als eine Nennung. Schreib dann im Thema nichts, was nach mehreren Fällen klingt. Gruppen zählen Personen und stehen nur ab drei Personen, wenn keine Gruppe vollständig ist. Ordne die Themen jedes Rasters nach Nennungen, bei Gleichstand nach Personen.
 4. Jede Nennung bekommt einen Beleg: Quelle, Runde, Kürzel, wörtliches Zitat. Die Belege sieht nur die Teamleitung.
 5. Zähle in den Freitexten positive, negative und neutrale Äußerungen zur Arbeit mit AI und vermerke, welche Texte du wie gezählt hast (`stimmung.texte`).
 6. **Gelöst:** Stand ein Thema einer früheren Runde unter Sorgen oder Problemen, gibt es jetzt einen Beleg, dass es nicht mehr besteht, und keinen Gegenbeleg in dieser Runde, trag es unter `geloest` ein. Eine Verbesserung ist kein „gelöst“. Im Zweifel nicht gelöst.

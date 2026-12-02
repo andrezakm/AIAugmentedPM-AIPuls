@@ -7,6 +7,7 @@ Zeitraum: 2026-08-24 bis 2026-09-04. Erstellt mit `/puls-runde`, Entscheidungen 
 - Die häufigste Unsicherheit ist, was mit Daten erlaubt ist. Sie kommt aus allen Gruppen. · Grundlage: P1-1, klarheit
 - Wer AI schon nutzt, nutzt sie vor allem für Tests, Texte und Zusammenfassungen. Eigene Abläufe mit Skills oder Claude Code sind selten. · Grundlage: F1-1, F1-2, F1-3, nutzung
 - Der häufigste Wunsch ist, voneinander zu sehen, was funktioniert. Einen Ort dafür gibt es noch nicht, deshalb ist Austausch nicht messbar. · Grundlage: W1-1, austausch
+- Die größte Sorge ist, dass falsche oder erfundene Inhalte unbemerkt bleiben. Sie kommt von vier Personen. · Grundlage: S1-1
 - Vermutlich wird im Team mehr ausprobiert, als sichtbar ist. (Vermutung) · Grundlage: H1-2
 
 ## Quellen
@@ -30,24 +31,23 @@ Freitexte: 1 positiv, 4 negativ, 3 neutral. Der Mittelwert von 2,6 und die über
 
 ## Sorgen
 
-**S1-1 · Falsche oder erfundene Inhalte in AI-Ergebnissen** · 4 Nennungen von 4 Personen (Entwicklung 2, Produkt 2)
+**S1-1 · Falsche oder erfundene Inhalte in AI-Ergebnissen** · 4 Nennungen von 4 Personen (Gruppe nicht ausgewiesen)
 - PM1, startumfrage: „bei Analysen traue ich dem Ergebnis noch nicht“
 - DEV1, startumfrage: „Sorgen macht mir, dass niemand prüft, was die AI an Code erzeugt.“
 - DEV2, startumfrage: „manchmal baut es Dinge, die es nicht gibt“
 - PM2, interview-01: „standen da zwei Themen drin, die es in den Tickets gar nicht gab“
 
-**S1-2 · Die eigene Arbeit könnte durch AI an Wert verlieren** · 2 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
+**S1-2 · Die eigene Arbeit könnte durch AI an Wert verlieren** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
 - DS, startumfrage: „Ich habe Sorge, dass Design-Arbeit dadurch weniger wert wird.“
 - DS, interview-02: „die Erwartung ist, dass Design einfach weniger Zeit braucht“
 
-**S1-3 · Angst, beim Ausprobieren etwas falsch zu machen** · 2 Nennungen von 2 Personen (Produkt 1, Weitere 1)
+**S1-3 · Sorge, beim Ausprobieren etwas falsch zu machen** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
 - WS, startumfrage: „Ich will nichts falsch machen.“
-- PM2, interview-01: „Dass es okay sein sollte, wenn etwas nicht klappt.“
 
 
 ## Probleme
 
-**P1-1 · Unklar, was mit Kunden-, Nutzer- und Produktionsdaten erlaubt ist** · 7 Nennungen von 6 Personen (Entwicklung 2, Produkt 2, Weitere 3)
+**P1-1 · Unklar, was mit Kunden-, Nutzer- und Produktionsdaten erlaubt ist** · 6 Nennungen von 6 Personen (Gruppe nicht ausgewiesen)
 - TL, startumfrage: „Bei Kundendaten bin ich mir nicht sicher, was die Firmenvorgabe genau meint.“
 - PM1, startumfrage: „Ich weiß nicht, ob ich Interviewtranskripte hochladen darf.“
 - DS, startumfrage: „Ich habe keine Ahnung, was für Design erlaubt ist, etwa bei Nutzerfotos.“
@@ -56,17 +56,17 @@ Freitexte: 1 positiv, 4 negativ, 3 neutral. Der Mittelwert von 2,6 und die über
 - PM2, interview-01: „Ich weiß nicht, ob ich die Transkripte hochladen darf.“
 - DS, interview-02: „Bei allem mit Nutzerfotos aus der Forschung.“
 
-**P1-2 · Ergebnisse sind generisch und brauchen viel Nacharbeit** · 3 Nennungen von 2 Personen (Produkt 2, Weitere 1)
-- PM2, startumfrage: „Die Ergebnisse sind oft generisch. Ich verliere Zeit beim Nacharbeiten.“
-- PM2, interview-01: „Das hat länger gedauert, als wenn ich gleich selbst angefangen hätte.“
-- DS, interview-02: „Das sah alles gleich aus und hatte mit unserem Design-System nichts zu tun.“
-
-**P1-3 · Unklar, wofür und mit welchen Werkzeugen AI genutzt werden soll** · 3 Nennungen von 3 Personen (Entwicklung 1, Produkt 1, Weitere 1)
+**P1-2 · Unklar, wofür und mit welchen Werkzeugen AI genutzt werden soll** · 3 Nennungen von 3 Personen (Entwicklung 1, Produkt 1, Weitere 1)
 - PM2, startumfrage: „Unklar, wofür ich es überhaupt nutzen soll, außer für Texte.“
 - DEV3, startumfrage: „Nicht klar, ob das Team will, dass wir es nutzen.“
 - WS, startumfrage: „Ich weiß nicht, ob ich als Werkstudent die gleichen Werkzeuge nutzen darf.“
 
-**P1-4 · Es gibt keine feste Stelle, an der man Fragen stellen kann** · 2 Nennungen von 2 Personen (Produkt 1, Weitere 1)
+**P1-3 · Ergebnisse sind generisch und brauchen viel Nacharbeit** · 2 Nennungen von 2 Personen (Gruppe nicht ausgewiesen)
+- PM2, startumfrage: „Die Ergebnisse sind oft generisch. Ich verliere Zeit beim Nacharbeiten.“
+- PM2, interview-01: „Das hat länger gedauert, als wenn ich gleich selbst angefangen hätte.“
+- DS, interview-02: „Das sah alles gleich aus und hatte mit unserem Design-System nichts zu tun.“
+
+**P1-4 · Es gibt keine feste Stelle, an der man Fragen stellen kann** · 2 Nennungen von 2 Personen (Gruppe nicht ausgewiesen)
 - PM2, interview-01: „Aber ich will ihm nicht ständig die Zeit stehlen.“
 - DS, interview-02: „Niemanden eigentlich. Ich suche im Internet.“
 
@@ -78,32 +78,31 @@ Freitexte: 1 positiv, 4 negativ, 3 neutral. Der Mittelwert von 2,6 und die über
 - DEV2, startumfrage: „Tests und Doku.“
 - WS, startumfrage: „Für Recherche und um Code zu verstehen.“
 
-**F1-2 · Texte und erste Entwürfe** · 3 Nennungen von 2 Personen (Produkt 2, Weitere 1)
-- PM2, startumfrage: „Ab und zu für E-Mails.“
-- PM2, interview-01: „Einmal für eine E-Mail an einen Stakeholder“
-- DS, interview-02: „Das ging gut.“
-
-**F1-3 · Zusammenfassungen von Gesprächen und Threads** · 2 Nennungen von 2 Personen (Produkt 1, Weitere 1)
+**F1-2 · Zusammenfassungen von Gesprächen und Threads** · 2 Nennungen von 2 Personen (Gruppe nicht ausgewiesen)
 - TL, startumfrage: „Zusammenfassungen von langen Threads und Vorbereitung für Termine.“
 - PM1, startumfrage: „Interviews zusammenfassen, erste Entwürfe für Tickets.“
+
+**F1-3 · Texte und erste Entwürfe** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
+- DS, interview-02: „Das ging gut.“
 
 
 ## Wünsche
 
-**W1-1 · Sehen, was andere im Team ausprobieren, mit Beispielen aus dem Alltag** · 5 Nennungen von 4 Personen (Entwicklung 1, Produkt 2, Weitere 2)
+**W1-1 · Sehen, was andere im Team ausprobieren, mit Beispielen aus dem Alltag** · 4 Nennungen von 4 Personen (Entwicklung 1, Produkt 1, Weitere 2)
 - TL, startumfrage: „Dass wir voneinander sehen, wer was ausprobiert.“
 - PM2, startumfrage: „Beispiele von Kolleginnen und Kollegen, die wirklich im Alltag funktionieren.“
 - DEV2, startumfrage: „Dass wir mehr darüber reden, was funktioniert und was nicht.“
 - PM2, interview-01: „Ich bräuchte Beispiele, die wirklich in unserem Alltag funktionieren.“
 - DS, interview-02: „es wäre gut zu sehen, wie andere Designer das machen“
 
-**W1-2 · Eine klare Regel, welche Daten in welches Werkzeug dürfen** · 2 Nennungen von 2 Personen (Produkt 2)
+**W1-2 · Eine klare Regel, welche Daten in welches Werkzeug dürfen** · 2 Nennungen von 2 Personen (Gruppe nicht ausgewiesen)
 - PM1, startumfrage: „Eine klare Regel, welche Daten in welches Werkzeug dürfen.“
 - PM2, interview-01: „eine klare Aussage, was mit Kundendaten geht“
 
-**W1-3 · Zeit zum Ausprobieren ohne Ergebnisdruck** · 2 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
+**W1-3 · Zeit und Raum zum Ausprobieren, auch wenn etwas nicht klappt** · 2 Nennungen von 2 Personen (Gruppe nicht ausgewiesen)
 - DS, startumfrage: „Zeit, um in Ruhe auszuprobieren, ohne dass es gleich ein Ergebnis braucht.“
 - DS, interview-02: „Ich bräuchte Zeit, um es auszuprobieren“
+- PM2, interview-01: „Dass es okay sein sollte, wenn etwas nicht klappt.“
 
 **W1-4 · Jemand zeigt einen Ablauf, der für die eigene Arbeit funktioniert** · 1 Nennungen von 1 Person (Gruppe nicht ausgewiesen)
 - DEV3, startumfrage: „Jemand zeigt mir einen Ablauf, der für unsere Codebasis funktioniert.“
@@ -126,9 +125,9 @@ Prüfung: Im ersten Retro-Slot fragen, wie Ergebnisse von AI heute geprüft werd
 
 **H1-2** · Beobachtung: Fünf Nennungen wünschen sich, voneinander zu sehen, was funktioniert. Austausch ist in dieser Runde nicht messbar, weil es keinen AI-Kanal gibt.
 Hypothese: Im Team wird schon mehr ausprobiert, als sichtbar ist.
-Prüfung: Einen AI-Kanal eröffnen und in Runde 2 zählen, wie viele Beispiele geteilt werden.
+Prüfung: Einen AI-Kanal eröffnen und in Runde 2 zählen, wie viele Beispiele geteilt werden. Im Retro-Slot zusätzlich fragen, was ausprobiert, aber nicht geteilt wurde.
 
-**H1-3** · Beobachtung: Die Gruppe Weitere ist im Mittel an 2,7 von 10 Tagen aktiv. Im Interview fällt der Satz, AI sei kein reines Entwicklerthema.
+**H1-3** · Beobachtung: Was schon funktioniert, sind vor allem Tests und Code verstehen. Gewünscht werden Beispiele, die im eigenen Alltag funktionieren, von vier Personen aus allen Gruppen.
 Hypothese: Die bekannten Beispiele passen kaum zur Arbeit außerhalb der Entwicklung.
 Prüfung: Im AI-Kanal beobachten, aus welchen Gruppen Beispiele kommen.
 

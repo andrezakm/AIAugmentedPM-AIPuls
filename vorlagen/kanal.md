@@ -14,4 +14,4 @@ Ein offener Kanal nur für AI im Team: Fragen, Beispiele, Experimente. Er ersetz
 | `frage-erlaubnis` | Eine Frage, ob etwas erlaubt ist („Darf ich …?“) |
 | `sonstiges` | Alles andere |
 
-Fehlt die Spalte `typ` im Export, verschlagwortet `/puls-runde` die Nachrichten und legt die Liste der Teamleitung zur Prüfung vor.
+Ein Export aus Slack oder Teams enthält Namen. Ersetze sie vor dem Ablegen durch die Kürzel aus `context/team.md` (Suchen und Ersetzen reicht), auch Namen im Text. Fehlt die Spalte `typ` im Export, verschlagwortet `/puls-runde` die Nachrichten und legt die Liste der Teamleitung zur Prüfung vor.

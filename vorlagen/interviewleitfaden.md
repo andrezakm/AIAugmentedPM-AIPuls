@@ -13,4 +13,4 @@ Nicht fragen: wie andere Personen AI nutzen. Das Interview handelt von der eigen
 
 ## Eingangsformat
 
-`input/runde-NN/interview-NN.md`: Kopf mit Datum und Kürzel, darunter das Transkript mit Sprecherkennung (`I:` für Interviewer, Kürzel für die befragte Person).
+`input/runde-NN/interview-01.md`, `interview-02.md` und so weiter, laufend nummeriert (die Nummer ist nicht die Runde): Kopf mit Datum und Kürzel, darunter das Transkript mit Sprecherkennung (`I:` für Interviewer, Kürzel für die befragte Person).
