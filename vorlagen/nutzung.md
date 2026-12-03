@@ -14,4 +14,4 @@ Einmal pro Runde, von Hand oder aus einem Export der Werkzeuge. Zeitraum: die ze
 | `skills` | 1, wenn eigene Skills oder Projekte genutzt wurden, sonst 0 |
 | `claude_code` | 1, wenn Claude Code genutzt wurde, sonst 0 |
 
-Die Seiten zeigen die Nutzung nur für das ganze Team und für Gruppen, nie für einzelne Personen.
+Die Seiten zeigen Zahlen zur Nutzung nur für das ganze Team, nie für Gruppen oder einzelne Personen.

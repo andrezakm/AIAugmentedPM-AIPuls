@@ -2,15 +2,24 @@
 
 Ein Claude-Code-Projekt, das alle paar Wochen sichtbar macht, wo das eigene Team beim Thema AI steht. Entstanden als Lösung zum Abschluss-Workshop von Kohorte 4 des Kurses „AI-Augmented Product Management“ (überproduct academy). Wie es entstanden ist, steht in [docs/making-of.html](docs/making-of.html).
 
-Der AI-Puls ist als Nebensache gedacht: Jemand im Team sammelt nebenbei ein paar Daten, drückt vor der Retro auf „Auswerten“ und spricht mit dem Team eine Viertelstunde über Hürden bei der AI-Nutzung. Was fehlt, fehlt. Das System hält nie an, nur wenn der Datenschutz verletzt wäre.
+Der AI-Puls ist als Nebensache gedacht: Jemand im Team sammelt nebenbei ein paar Daten, lässt sie vor der Retro auswerten und spricht mit dem Team eine Viertelstunde über Hürden bei der AI-Nutzung. Was fehlt, fehlt. Das System hält nie an, nur wenn der Datenschutz verletzt wäre.
 
 Es ist ein Beispiel, keine fertige Anwendung. Report und Teamseite sind Claude-Artefakte, weil das der einfachste Weg ist, es zu zeigen. Wer es als eigene Anwendung bauen will, kann das tun.
 
+## Ausprobieren
+
+1. Repo herunterladen und den Ordner in Claude Code in der Claude-App (Desktop) öffnen.
+2. Irgendetwas schreiben, etwa „Hallo“. Claude führt dich von da an: richtet den Puls ein, öffnet die beiden Seiten und erklärt sie.
+3. Mit „nächste Woche“ (sagen oder Knopf im Report) holst du die nächste Runde. Claude wertet sie aus, das dauert ein paar Minuten. Es gibt vier Runden.
+
+Die App fragt unterwegs ein paarmal um Erlaubnis, etwa um ein Skript auszuführen oder eine Nachricht aus dem Report an Claude zu senden.
+
 ## Was im Repo liegt
 
-- **Ein Ergebnis:** Das erfundene Team „Lager“ mit vier ausgewerteten Runden. Öffne `output/team-einfach.html` im Browser, um die Teamseite zu sehen.
-- **Testdaten zum Nachspielen:** `testdaten/` enthält den Steckbrief des Teams und die Rohdaten der Runden 1 bis 4, so wie eine Teamleitung sie bekäme.
+- **Eine Demo:** Das erfundene Team „Lager“, Runde 1 ausgewertet. Die Daten der Runden 2 bis 4 liegen in `testdaten/`, Claude holt sie mit „nächste Woche“.
+- **Unser Ergebnis nach vier Runden:** `beispiel/teamseite-nach-4-runden.html` im Browser öffnen. Deine Auswertung der Runden 2 bis 4 wird ähnlich, aber nicht gleich aussehen.
 - **Der Code:** Skills, Agenten und Skripte, die auswerten, prüfen und die Seiten bauen.
+- **Wie es gebaut wurde und warum so:** `docs/`, vor allem das Making-of.
 
 ## Voraussetzungen
 
@@ -18,20 +27,9 @@ Es ist ein Beispiel, keine fertige Anwendung. Report und Teamseite sind Claude-A
 - Python 3.9 oder neuer, ohne Zusatzpakete.
 - Keine API-Kosten, kein Server.
 
-## Selbst durchspielen
-
-1. Repo herunterladen und den Ordner in Claude Code öffnen.
-2. Neu anfangen: `input/runde-*`, `runden/runde-*` und die Einträge in `fragen.md` löschen. `context/team.md` beschreibt schon das Team „Lager“.
-3. In der Sitzung `puls-einrichten` aufrufen. Claude veröffentlicht den Report (deine Seite mit Knöpfen) und die Teamseite als zwei Artefakte.
-4. Report neben der Sitzung öffnen, die Dateien aus `testdaten/runde-01/` hinzufügen und **Auswerten** drücken. Nach etwa fünf Minuten ist der Report aktualisiert.
-5. Optional: unter **Entscheidungen** eintragen, was das Team sich vornimmt, und **Festhalten** drücken. Oder im Überblick eine Frage stellen.
-6. Runden 2 bis 4 genauso.
-
-Wer nicht neu anfangen will, überspringt Schritt 2 und schaut sich nach Schritt 3 die vier vorhandenen Runden an.
-
 ## Für dein eigenes Team
 
-Wie für das Durchspielen, aber mit deinem Team in `context/team.md` (Kürzel, Rollen, Gruppen mit mindestens zwei Personen) und deinen eigenen Daten. Die Formate stehen in `vorlagen/`. Wie die Teamleitung den Puls bedient, steht in [docs/anleitung-teamleitung.md](docs/anleitung-teamleitung.md).
+Die Ordner `input/runde-*`, `runden/runde-*`, `testdaten/` und `beispiel/` löschen, in `fragen.md` die datierten Einträge löschen und `context/team.md` mit deinem Team füllen (Kürzel, Rollen, Gruppen mit mindestens zwei Personen). Die Daten einer Runde legst du nach `input/runde-NN/` und sagst in der Sitzung „auswerten“. Die Formate stehen in `vorlagen/`, die Bedienung in [docs/anleitung-teamleitung.md](docs/anleitung-teamleitung.md).
 
 Für ein echtes Team: `input/`, `runden/` und `output/` nicht in ein öffentliches Repo committen.
 
@@ -41,30 +39,31 @@ Report und Teamseite haben dieselben fünf Tabs: **Überblick**, **Hürden**, **
 
 | Knopf | Was passiert |
 |---|---|
-| Auswerten | Claude liest die hochgeladenen Dateien, wertet die neue Runde aus, holt einen Blick von außen ein, prüft und aktualisiert beide Seiten. |
-| Festhalten | Claude übernimmt wörtlich, was das Team sich vornimmt. Leer ist in Ordnung. |
+| Nächste Woche | Nur in der Demo: Claude holt die Daten der nächsten Runde aus `testdaten/`, wertet sie aus, holt einen Blick von außen ein, prüft und aktualisiert beide Seiten. |
+| Festhalten | Claude übernimmt wörtlich, was das Team sich vornimmt. Leer ist in Ordnung. Ohne Eintrag nimmt die Demo das Vorhaben des Beispielteams. |
 | Fragen | Claude beantwortet die Frage aus den Runden, mit Grundlage, und protokolliert sie in `fragen.md`. |
 
 ## Aufbau
 
 | Ort | Inhalt |
 |---|---|
-| `CLAUDE.md` | Auswertungsregeln und was bei jedem Knopf passiert |
+| `CLAUDE.md` | Demo-Führung, Auswertungsregeln und was bei jedem Knopf passiert |
 | `context/` | Team und Kriterien |
 | `vorlagen/` | Formate der Eingänge |
-| `testdaten/` | Rohdaten des Teams „Lager“, Runden 1 bis 4 |
+| `testdaten/` | Rohdaten des Teams „Lager“, Runden 1 bis 4, mit dem, was es sich jeweils vorgenommen hat, und `LIESMICH.md` |
+| `beispiel/` | Unsere Auswertung aller vier Runden zum Vergleich |
 | `input/runde-NN/` | Rohdaten einer Runde |
 | `runden/runde-NN/` | `zahlen.json` (Skript), `runde.json` (Auswertung), `auswertung.md` (lesbar) |
 | `.claude/skills/` | `puls-einrichten`, `puls-runde`, `puls-frage`, dazu `puls-start` und `puls-entscheiden` aus der ersten Fassung |
 | `.claude/agents/` | `teamentwickler` (Blick von außen), `pruefer-auswertung`, `pruefer-nutzung` |
 | `scripts/` | `zaehlen.py` (Zahlen), `seiten_einfach.py` (Report und Teamseite), `pruefen.py` (19 Prüfungen), `ohne_belege.py` (was der Blick von außen sehen darf), `seiten.py` (Seiten der ersten Fassung) |
-| `output/` | Die Seiten |
+| `output/` | `report.html` und `teamseite.html` (die beiden Artefakte), `team-einfach.html` (Teamseite zum Öffnen im Browser), `team.html` und `teamleitung.html` (erste Fassung) |
 | `docs/` | Making-of, Anforderungen, Entscheidungen, Spezifikation, Prüfberichte, Anwendungslauf, Anleitung |
 
 ## Von Hand
 
 ```bash
-python3 scripts/zaehlen.py 04      # Zahlen einer Runde rechnen
+python3 scripts/zaehlen.py 01      # Zahlen einer Runde rechnen (Nummer einer vorhandenen Runde)
 python3 scripts/seiten_einfach.py  # Report und Teamseite bauen
 python3 scripts/pruefen.py         # Prüfungen
 ```

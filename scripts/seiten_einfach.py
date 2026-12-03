@@ -2,7 +2,8 @@
 """Einfache Seiten des AI-Puls (Entwurf nach docs/vereinfachung.md).
 
 Aufruf: python3 scripts/seiten_einfach.py
-Schreibt output/team-einfach.html (für das Team) und output/report.html
+Schreibt output/teamseite.html (für das Team, als Claude-Artefakt), dieselbe Seite als
+output/team-einfach.html (eigenständig, zum Öffnen im Browser) und output/report.html
 (Teamleitung: dasselbe plus Belege und Bedienung, als Claude-Artefakt).
 Liest nur die letzte Runde und die davor. Kein LLM, kein Internet.
 """
@@ -95,36 +96,18 @@ footer{border-top:2px solid var(--ink);padding-top:10px;font-family:var(--mono);
 JS = r"""
 (() => {
   const $ = (id) => document.getElementById(id);
-  let room = null, assets = null;
-  const KEY = 'puls-dateien';
-  const liste = () => { try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch { return []; } };
-  const merke = (l) => { try { localStorage.setItem(KEY, JSON.stringify(l)); } catch {} };
+  let room = null;
   const melde = (id, t, art) => { const m = $(id); m.textContent = t; m.className = 'meldung ' + (art || ''); };
-  const zeige = () => { const l = liste(); $('dateien').textContent = l.length ? 'Bereit zum Auswerten: ' + l.map((d) => d.name).join(', ') : 'Noch keine neuen Dateien.'; };
-  function sende(daten, mid, danach) {
-    if (!room) { melde(mid, 'Öffne den Report in der Claude-App neben der Puls-Sitzung.', 'fehler'); return; }
+  function sende(daten, mid) {
+    if (!room) { melde(mid, 'Öffne diese Seite in der Claude-App neben der Sitzung im AI-Puls-Ordner.', 'fehler'); return; }
     room.sendToClaudeSession(daten, { deliver: 'send', attachPresence: false })
-      .then(() => { melde(mid, 'Gesendet. Claude arbeitet daneben.', 'ok'); if (danach) danach(); })
-      .catch(() => melde(mid, 'Nicht gesendet. Ist die Puls-Sitzung daneben offen?', 'fehler'));
+      .then(() => melde(mid, 'Gesendet. Claude arbeitet daneben in der Sitzung.', 'ok'))
+      .catch(() => melde(mid, 'Nicht gesendet. Ist die Sitzung daneben offen?', 'fehler'));
   }
-  $('wahl').addEventListener('change', async () => {
-    if (!assets) { melde('m-ausw', 'Hochladen geht nur in der Claude-App.', 'fehler'); return; }
-    const l = liste();
-    for (const f of $('wahl').files) {
-      if (!/\.(csv|md)$/i.test(f.name)) continue;
-      try {
-        const r = await assets.upload(new Blob([await f.arrayBuffer()], { type: /\.csv$/i.test(f.name) ? 'text/csv' : 'text/markdown' }));
-        const i = l.findIndex((d) => d.name === f.name); const x = { name: f.name, id: r.id };
-        if (i >= 0) l[i] = x; else l.push(x);
-      } catch { melde('m-ausw', f.name + ' ließ sich nicht hochladen.', 'fehler'); }
-    }
-    merke(l); $('wahl').value = ''; zeige();
-  });
-  $('k-ausw').addEventListener('click', () => sende({ label: 'Auswerten', aktion: 'auswerten', dateien: liste().slice(0, 20) }, 'm-ausw', () => merke([])));
+  $('k-weiter')?.addEventListener('click', () => sende({ label: 'Nächste Woche', aktion: 'naechste_woche' }, 'm-weiter'));
   $('k-frage')?.addEventListener('click', () => { const t = $('frage').value.trim(); if (!t) { melde('m-frage', 'Schreib zuerst eine Frage.', 'fehler'); return; } sende({ label: 'Frage', aktion: 'frage', text: t }, 'm-frage'); });
   $('k-vor')?.addEventListener('click', () => { const t = $('vor').value.trim(); sende({ label: 'Was wir uns vornehmen', aktion: 'vornehmen', text: t }, 'm-vor'); });
-  zeige();
-  (async () => { room = await window.claude?.use?.('room'); assets = await window.claude?.use?.('assets'); })();
+  (async () => { room = await window.claude?.use?.('room'); })();
 })();
 """
 
@@ -171,17 +154,21 @@ def wertkarte(key, k):
             f'<ul class="belege">{bel}</ul></div>')
 
 
+def demo_knopf(n):
+    """Knopf „Nächste Woche“: holt die nächste Runde aus testdaten/. Gibt es keine mehr, endet die Demo."""
+    if (ROOT / "testdaten" / f"runde-{n + 1:02d}").is_dir():
+        return ('<div class="bedien oben"><div class="zeile">'
+                f'<span class="eyebrow">Runde {n} · Beispielteam, die Daten der nächsten Woche liegen bereit</span>'
+                '<button type="button" class="knopf" id="k-weiter">Nächste Woche</button></div>'
+                '<p class="meldung" id="m-weiter" role="status"></p></div>')
+    if n and (ROOT / "testdaten" / f"runde-{n:02d}").is_dir():
+        return f'<div class="bedien oben"><span class="eyebrow">Runde {n} · Das war die letzte Runde der Demo</span></div>'
+    return ""
+
+
 def startseite(tl):
-    bedien = ""
-    if tl:
-        bedien = ('<div class="bedien oben"><div class="zeile"><span class="eyebrow">Noch keine Runde ausgewertet</span>'
-                  '<label class="knopf leise" for="wahl" style="cursor:pointer">Dateien hinzufügen</label>'
-                  '<input type="file" id="wahl" multiple accept=".csv,.md" style="position:absolute;opacity:0;width:1px;height:1px">'
-                  '<button type="button" class="knopf" id="k-ausw">Auswerten</button></div>'
-                  '<p class="klein" id="dateien" style="margin:0"></p><p class="meldung" id="m-ausw" role="status"></p></div>')
-        text = 'Füge die Dateien der ersten Runde hinzu und drücke „Auswerten“. Nach etwa fünf Minuten steht hier die Auswertung.'
-    else:
-        text = 'Hier erscheint die Auswertung, sobald die erste Runde ausgewertet ist.'
+    bedien = demo_knopf(0) if tl else ""
+    text = 'Hier erscheint die Auswertung, sobald die erste Runde ausgewertet ist.'
     return (f'<header><div class="eyebrow">{e(seiten.teamname())}</div><h1>AI-<span>Puls</span></h1></header>{bedien}'
             f'<p>{e(text)}</p><footer>Vorschläge macht das System, was ihr euch vornehmt, entscheidet ihr.</footer>')
 
@@ -260,13 +247,7 @@ def seite(alle, tl):
 
     knoepfe = "".join(f'<a role="tab" href="#{i}" id="tab-{i}" aria-controls="{i}">{e(n)}</a>' for i, n in TABS)
     panels = "".join(f'<section class="panel" id="{i}" role="tabpanel" aria-labelledby="tab-{i}">{p[i]}</section>' for i, _ in TABS)
-    bedien = ""
-    if tl:
-        bedien = ('<div class="bedien oben"><div class="zeile"><span class="eyebrow">Zuletzt ausgewertet: ' + e(zeitraum) + '</span>'
-                  '<label class="knopf leise" for="wahl" style="cursor:pointer">Dateien hinzufügen</label>'
-                  '<input type="file" id="wahl" multiple accept=".csv,.md" style="position:absolute;opacity:0;width:1px;height:1px">'
-                  '<button type="button" class="knopf" id="k-ausw">Auswerten</button></div>'
-                  '<p class="klein" id="dateien" style="margin:0"></p><p class="meldung" id="m-ausw" role="status"></p></div>')
+    bedien = demo_knopf(r["runde"]) if tl else ""
     kopf = (f'<header><div class="eyebrow">{e(seiten.teamname())} · {e(zeitraum)}{" · Teamleitung, mit Belegen, nicht teilen" if tl else ""}</div>'
             '<h1>AI-<span>Puls</span></h1></header>')
     return kopf + bedien + f'<nav class="tabs" role="tablist" aria-label="Bereiche">{knoepfe}</nav>' + panels + \

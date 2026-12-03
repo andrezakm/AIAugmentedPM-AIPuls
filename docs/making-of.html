@@ -91,7 +91,7 @@
     <div class="eyebrow">Kohorte 04 · Abschluss-Workshop · Making-of</div>
     <h1>Wie der <span>AI-Puls</span> entsteht</h1>
     <p class="lede">Im Abschluss-Workshop am 18. November hat die Gruppe ein Werkzeug beschrieben, das Runde für Runde zeigt, wo das eigene Team mit AI steht, ein Ziel festhält und Anpassungen vorschlägt. Hier ist Schritt für Schritt festgehalten, wie Markus und Claude daraus ein System bauen. Die Seite wächst mit dem Bau.</p>
-    <div class="status"><span>Stand: <b>2. Dezember 2026</b></span><span>Schritt <b>7 von 8</b> in Arbeit</span><span>Repo: AIAugmentedPM-AIPuls</span></div>
+    <div class="status"><span>Stand: <b>3. Dezember 2026</b></span><span>Schritt <b>7 von 8</b> in Arbeit</span><span>Repo: AIAugmentedPM-AIPuls</span></div>
   </header>
 
   <div class="loop" aria-label="Der Loop, den das System umsetzt">
@@ -238,6 +238,7 @@
         <div class="why"><span class="lbl">Ein falsches „geht nicht“</span>Claude hatte behauptet, ein Artefakt könne Claude nicht anstoßen, höchstens über Umwege wie einen Dienst, der ständig nachfragt. Markus widersprach: Er nutzt längst Artefakte, die Skills aufrufen. Ein kleiner Durchstich mit einem Testknopf hat es in wenigen Minuten belegt. Die Lehre: Eine Behauptung über das eigene Werkzeug erst ausprobieren, bevor man darum herum plant.</div>
         <p style="margin-top:14px"><b>Wirrungen in der Oberfläche.</b> Der erste Umbau machte aus der Seite der Teamleitung ein Cockpit mit Rundenwahl und Schrittanzeige. Es zeigte trotz Auswahl immer alle Wochen, und eine doppelt vergebene CSS-Klasse blies den aktiven Schritt auf ein Vielfaches auf. Claudes nächster Vorschlag, nur noch eine Seite für alle zu bauen, ging am Problem vorbei: Die Komplexität lag in Inhalt und Bedienung, nicht in der Zahl der Seiten. Gelöst hat es Markus' Idee, die Aspekte auf Tabs zu verteilen. Beide Seiten haben jetzt dieselben fünf Tabs, die der Teamleitung zusätzlich Belege und drei Knöpfe.</p>
         <ul class="facts"><li><b>5</b> Tabs</li><li><b>3</b> Knöpfe: Auswerten, Festhalten, Fragen</li><li>etwa <b>5</b> Minuten je Runde</li><li>Skript <b>19 von 19</b> grün</li></ul>
+        <p><b>Ein zweites Beispielteam.</b> Für einen Anwendungslauf kam ein neues erfundenes Team dazu: „Lager“, sechs Personen in zwei Gruppen, drei Rollen mit nur einer Person. Claude führte die Schritte aus, Markus spielte das Team, so wie eine Scrum Masterin das System benutzen würde (<code>docs/anwendungslauf.md</code>). Dieses Team liegt heute im Repo, mit vier ausgewerteten Runden und den Rohdaten in <code>testdaten/</code>. Das erste Team mit acht Personen ist nicht mehr dabei. Die Prüfberichte beziehen sich noch auf dieses erste Team.</p>
         <p><b>Probe mit Runde 4.</b> Eine Runde über Weihnachten: Die Retro fiel aus, der Kanal kam ohne Einordnung, es gab nur acht Stimmungsantworten. Das System lief ohne Rückfrage durch und nannte am Ende seine Annahmen. Das Vorhaben des Teams wurde wörtlich übernommen, eine Frage der Teamleitung mit Grundlagen beantwortet. Dabei fiel auf: Ein nicht gemessener Wert sah im Report aus wie ein Anstieg. Das steht jetzt als Hinweis im Fragenprotokoll.</p>
         <div class="why"><span class="lbl">Lehre</span>Jede Sicherung war einzeln begründet. Zusammen haben sie das System für den gedachten Gebrauch unbrauchbar gemacht. Was ein Skript prüfen kann, prüft es weiter, aber im Hintergrund. Die Person, die das System bedient, sieht nur die Auswertung und drei Knöpfe.</div>
         <div class="files">docs/vereinfachung.md · scripts/seiten_einfach.py · .claude/skills/puls-einrichten · Anleitung für die Teamleitung</div>
@@ -256,37 +257,36 @@
   </ol>
 
   <section id="fragen" class="fragen">
-    <div class="eyebrow">Stand 2. Dezember 2026</div>
-    <h2 class="sec">Offene Fragen und Befunde</h2>
-    <p class="sub">Was beim Bauen, beim Prüfen und im Anwendungslauf mit einem erfundenen Team offen geblieben ist. Die ersten drei Fragen haben wir bewusst nicht entschieden. Sie gehen an euch.</p>
+    <div class="eyebrow">Stand 3. Dezember 2026</div>
+    <h2 class="sec">Wie wir entschieden haben und warum</h2>
+    <p class="sub">Bei vier Fragen ziehen zwei berechtigte Anforderungen in verschiedene Richtungen. Für diese Umsetzung haben wir uns entschieden, und so würden wir es wieder bauen. Für ein anderes Team kann eine andere Entscheidung richtig sein. Darunter stehen die bekannten Lücken.</p>
 
     <div class="q">
-      <div class="from">Frage an die Kohorte · aus dem Bauen</div>
-      <h3>Gehören die Gruppenwerte zur Nutzung auf die Team-Seite?</h3>
-      <p>Die Team-Seite zeigt aktive Tage und Beispiele im Kanal je Gruppe nebeneinander. Ein Prüfer liest das als Vergleich: Man sieht sofort, welche Gruppe am wenigsten nutzt. Der Workshop wollte zugleich, dass Unterschiede nach Rollen erkennbar sind. Beide Regeln sind richtig und ziehen in verschiedene Richtungen.</p>
-      <p class="ask">Gruppenwerte auf die Seite für alle, nur auf die Seite der Teamleitung, oder für alle nur als Veränderung gegenüber der eigenen Vorrunde?</p>
+      <div class="from">Entscheidung · aus dem Bauen</div>
+      <h3>Keine Werte nach Gruppen, nur für das ganze Team</h3>
+      <p>In der ersten Fassung zeigte die Team-Seite aktive Tage und Beispiele im Kanal je Gruppe nebeneinander. Ein Prüfer las das als Vergleich: Man sieht sofort, welche Gruppe am wenigsten nutzt. Der Workshop wollte zugleich, dass Unterschiede nach Rollen erkennbar sind. Beide Anforderungen sind berechtigt.</p>
+      <p class="ask">Entschieden: Report und Teamseite zeigen Zahlen nur für das ganze Team. Worüber das Team sprechen soll, darf eine Gruppe nennen, etwa die Frage nach Runde 4: „Wer außerhalb der Entwicklung probiert im Januar die Testfall-Vorlage aus?“ Der Preis: Unterschiede zwischen Rollen stehen nicht als Zahl da, nur in Worten. Wer sie braucht, könnte Gruppenwerte nur im Report zeigen oder nur als Veränderung gegenüber der eigenen Vorrunde.</p>
     </div>
 
     <div class="q">
-      <div class="from">Frage an die Kohorte · aus der Anwendung</div>
-      <h3>Wann trägt der Datenschutz noch?</h3>
-      <p>Ob eine Aussage auf eine Person führt, hängt kaum an der Teamgröße, sondern daran, wie viele Rollen nur eine Person haben. Im Team „Lager“ sind es drei von sechs, dazu eine Gruppe aus zwei Personen. Fast alles, was diese Hälfte sagt, wird verallgemeinert oder ausgeblendet.</p>
-      <p>Er trägt ab etwa acht Personen, wenn sich Rollen wiederholen und jede Gruppe mindestens drei hat. Über mehrere Teams hinweg trägt er gut, dafür ist das System aber nicht gebaut. In kleinen Teams mit vielen Einzelrollen schützt die Team-Seite wenig und verliert viel. Jeder weiß, wer die einzige Testerin ist.</p>
-      <p class="ask">Für kleine Teams wäre ein anderes Versprechen ehrlicher: nicht „niemand kann zuordnen“, sondern „auf der Seite steht nur, was du auch in der Retro sagen würdest“. Zustimmung statt Anonymität. Wie seht ihr das?</p>
+      <div class="from">Entscheidung · aus der Anwendung</div>
+      <h3>Datenschutz durch weniger Angaben</h3>
+      <p>Ob eine Aussage auf eine Person führt, hängt kaum an der Teamgröße, sondern daran, wie viele Rollen nur eine Person haben. Im Team „Lager“ sind es drei von sechs, dazu eine Gruppe aus zwei Personen. Jeder weiß, wer die einzige Testerin ist.</p>
+      <p class="ask">Entschieden: Wir bleiben beim Versprechen „niemand kann zuordnen“ und zeigen dafür weniger: keine Kürzel, keine Zitate, keine Rollen mit nur einer Person, bei Themen keine Gruppen. Ausnahme ist nur ein Arbeitsgebiet, dem das Team und die betroffene Person zugestimmt haben. Der Preis: In kleinen Teams verliert die Teamseite viel. Für ein solches Team wäre ein anderes Versprechen denkbar: „Auf der Seite steht nur, was du auch in der Retro sagen würdest.“ Zustimmung statt Anonymität.</p>
     </div>
 
     <div class="q">
-      <div class="from">Frage an die Kohorte · aus dem Bauen</div>
-      <h3>Wie nutzt ein Teammitglied das System selbst?</h3>
-      <p>Claude Code läuft im Repo der Teamleitung, dort liegen auch die Rohdaten. Fragen aus dem Team stellt deshalb die Teamleitung, im Team-Modus von <code>/puls-frage</code>. Ein eigenes Paket für das Team mit gefilterten Daten wäre möglich, haben wir aber zurückgestellt, weil es den Aufbau deutlich komplizierter macht.</p>
-      <p class="ask">Reicht es, wenn die Teamleitung Fragen weitergibt, oder braucht das Team einen eigenen Zugang?</p>
+      <div class="from">Entscheidung · aus dem Bauen</div>
+      <h3>Alles läuft bei der Teamleitung</h3>
+      <p>Claude Code läuft im Ordner der Teamleitung, dort liegen auch die Rohdaten. Ein eigener Zugang für das Team mit gefilterten Daten wäre möglich, macht den Aufbau aber deutlich komplizierter.</p>
+      <p class="ask">Entschieden: Das Team sieht die Teamseite. Fragen aus dem Team stellt die Teamleitung über das Fragefeld im Report. Der Preis: Das Team kann nicht selbst nachfragen.</p>
     </div>
 
     <div class="q">
-      <div class="from">Frage an die Kohorte · aus der Anwendung</div>
-      <h3>Braucht das Ziel eine Begründung?</h3>
-      <p>Zu jedem Vorschlag hält das Team fest, warum es ihn annimmt oder ablehnt, und der Satz steht wörtlich auf der Seite. Für das Ziel gibt es diesen Ort nicht. Im Anwendungslauf hat das Team sein Ziel mit einem Termin versehen, „um es als Experiment zu begrenzen“. Diese Absicht steht nur im Feedback. Weder die Seite noch die nächste Runde erfahren, dass das Ziel ein befristeter Versuch ist und danach bewertet werden soll.</p>
-      <p class="ask">Soll das Team auch sein Ziel begründen, und soll die nächste Runde prüfen, ob das Experiment getragen hat?</p>
+      <div class="from">Entscheidung · aus der Anwendung</div>
+      <h3>Vorhaben ohne Begründung</h3>
+      <p>Nach der Retro hält die Teamleitung wörtlich fest, was sich das Team vornimmt. Die nächste Auswertung schaut nach, ob sich dazu etwas getan hat. Im Anwendungslauf hat das Team sein Vorhaben mit einem Termin versehen, „um es als Experiment zu begrenzen“.</p>
+      <p class="ask">Entschieden: kein Feld für Begründung oder Frist, damit das Festhalten zwei Minuten dauert. Der Preis: Die nächste Runde weiß nicht, warum sich das Team etwas vorgenommen hat und ob es ein befristeter Versuch war. Wer das braucht, ergänzt ein zweites Feld „Warum und bis wann“.</p>
     </div>
 
     <h3 class="eyebrow" style="margin:32px 0 6px">Bekannte Lücken</h3>

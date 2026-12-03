@@ -104,10 +104,12 @@ def main():
     team_html = (ROOT / "output" / "team.html").read_text(encoding="utf-8")
     tl_html = (ROOT / "output" / "teamleitung.html").read_text(encoding="utf-8")
     text = sichtbarer_text(team_html)
-    # Die einfache Teamseite zeigt zusätzlich frage und vorhaben_rueckblick: Datenschutz gilt für beide Seiten
-    einfach = ROOT / "output" / "team-einfach.html"
-    if einfach.exists():
-        text += " " + sichtbarer_text(einfach.read_text(encoding="utf-8"))
+    # Die einfache Teamseite zeigt zusätzlich frage und vorhaben_rueckblick: Datenschutz gilt für alle Teamseiten,
+    # auch für teamseite.html, die als Artefakt veröffentlicht wird
+    for name in ("team-einfach.html", "teamseite.html"):
+        einfach = ROOT / "output" / name
+        if einfach.exists():
+            text += " " + sichtbarer_text(einfach.read_text(encoding="utf-8"))
     kuerzel, namen = team()
     nummern, sektionen = abschnitte(team_html)
 

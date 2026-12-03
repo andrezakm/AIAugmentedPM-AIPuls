@@ -33,7 +33,6 @@ Das Arbeitsgebiet einer Rolle mit nur einer Person wird nie genannt (Regel 7). A
 
 | Arbeitsgebiet | Entschieden | Beleg |
 |---|---|---|
-| Test | 2026-11-30, Team mit Zustimmung der Person | `input/runde-02/feedback.md` |
 
 ## Rahmen
 

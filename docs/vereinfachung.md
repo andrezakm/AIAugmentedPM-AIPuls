@@ -10,7 +10,7 @@ Die Kernfunktionen bleiben: Daten zählen, Stimmung und Fortschritt getrennt zei
 
 ## Was die Person tut
 
-1. **Daten ablegen, wenn welche kommen.** Sie zieht die Dateien in den Report. Was fehlt, fehlt eben.
+1. **Daten ablegen, wenn welche kommen.** Sie lädt die Dateien im Report mit „Dateien hinzufügen“ hoch. Was fehlt, fehlt eben.
 2. **Vor der Retro auf „Auswerten“ drücken.**
 3. **In der Retro mit dem Team auf die Seite schauen.**
 4. **Danach in ein Feld schreiben, was das Team sich vornimmt.** Kein Pflichtfeld. Schreibt sie nichts, gibt es eben keine Entscheidung.

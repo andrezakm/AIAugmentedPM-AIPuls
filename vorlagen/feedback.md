@@ -1,35 +1,19 @@
 # Feedback des Teams
 
-`/puls-runde` legt diese Datei als `input/runde-NN/feedback.md` an und setzt Vorschläge und Zielvorschlag ein. Die Teamleitung ergänzt sie im Gespräch mit dem Team, 15 bis 20 Minuten. `/puls-entscheiden` liest sie.
+Diese Datei schreibt Claude, wenn die Teamleitung nach der Retro im Report „Festhalten“ drückt (Aktion `vornehmen` in `CLAUDE.md`). Sie liegt als `input/runde-NN/feedback.md` bei der Runde. Von Hand muss niemand etwas eintragen.
 
-Vorschläge mit ihrem Titel nennen, so wie sie auf der Team-Seite stehen. Das Ziel als Zitat, wörtlich so, wie das Team es beschlossen hat. Die Begründung direkt hinter der Entscheidung erscheint wörtlich auf der Team-Seite: ohne Namen, ohne Kürzel, ohne Rollen mit nur einer Person. Wer was übernimmt, gehört in eine Zeile „Notiz:“ darunter. Sie erscheint nicht auf der Seite. Korrekturen kommen als Nachtrag mit Datum ans Ende, das Original bleibt stehen.
+Was das Team sich vornimmt, steht wörtlich als Zitat darin, ohne Namen, ohne Kürzel, ohne Rollen mit nur einer Person, denn es erscheint auf der Teamseite. Wird später etwas korrigiert, kommt ein Nachtrag mit Datum ans Ende, das Original bleibt stehen.
 
 ```
-# Feedback des Teams zu Runde NN
+# Feedback Runde NN
 
-Datum: JJJJ-MM-TT · Anlass, Dauer · anwesend: x von y · Notizen: Kürzel
+Datum: JJJJ-MM-TT
 
-## Zu den Vorschlägen
+## Was wir uns vornehmen
 
-- **<Titel des Vorschlags>:** angenommen | abgelehnt | zurückgestellt. Begründung für die Seite.
-  Notiz: Wer was übernimmt (erscheint nicht auf der Seite).
-- …
-
-## Zum Blick von außen
-
-- **<Titel der Idee 1>:** aufgegriffen oder nicht aufgegriffen.
-- **<Titel der Idee 2>:** …
-- **<Titel der Idee 3>:** …
-
-Eine aufgegriffene Idee wird damit nicht automatisch zum Vorschlag des Systems. `/puls-entscheiden` vermerkt sie, die Seite zeigt es an der Idee, und der Agent sieht es in der nächsten Runde.
-
-## Zum Ziel
-
-Der Vorschlag des Systems war: „<Zielvorschlag>“. Was das Team daraus macht.
-
-> **<Ziel, wörtlich>**
-
-## Zur Auswertung
-
-- Was fehlte, was war unklar?
+> <Vorhaben, wörtlich>
 ```
+
+Hat das Team nichts beschlossen, steht dort „Nichts festgehalten.“
+
+Die erste Fassung des AI-Puls hatte hier ausführliche Abschnitte zu jedem Vorschlag, zum Blick von außen und zum Ziel, die `/puls-entscheiden` gelesen hat. Die Runden des Beispielteams aus dieser Zeit (`input/runde-01` bis `runde-03`) sind noch in diesem Format.
